@@ -1,6 +1,17 @@
-# ליגת השירות בבנק | מטלה 3
+# AI Systems Engineering · Assignments 3 and 4
 
-[דוח](Report_HE.md) · [19 בדיקות קבלה](evidence.json) · [תוצאות להדגמה בלבד](team_service_results.jsonl) · [הנחיות למטלה 4 בתג שלה](https://github.com/haimatiya-hase/ai-systems-bank/tree/assignment-4/Bank4)
+| Assignment | Code and setup | Report | Tagged version |
+| --- | --- | --- | --- |
+| 3 · Bank service league | [Repository root, instructions below](#bank3) | [Report 3](Report_HE.md) | [assignment-3](https://github.com/haimatiya-hase/ai-systems-bank/tree/assignment-3) |
+| 4 · Customer retention | [Bank4](Bank4/README.md) | [Report 4](Bank4/Report_HE.pdf) | [assignment-4](https://github.com/haimatiya-hase/ai-systems-bank/tree/assignment-4/Bank4) |
+
+Assignment 4 uses the infrastructure from Assignment 3. Start in `Bank4/` for the retention app. The instructions below cover Assignment 3. The tags preserve the original snapshots, while `main` includes later revisions.
+
+<a id="bank3"></a>
+
+## ליגת השירות בבנק | מטלה 3
+
+[דוח](Report_HE.md) · [19 בדיקות קבלה](evidence.json) · [תוצאות להדגמה בלבד](team_service_results.jsonl)
 
 הפרויקט מבוסס על [סדנת המרצה](https://github.com/paulavrahami/kafka-python-lesson/tree/fe0271cdbbaa769a50a448cbe0f8aa450ca86b4e/iceberg_workshop). בגרסה זו מחברות הבנק הן 07 ו־08 ומחברת הלוח היא 10. קובצי הבנייה, תצורת Superset ואתחול PostgreSQL הותאמו מהסדנה. חבילת המקרים המקורית נמצאת ב־cases.json. כל המספרים, האנשים וההערכות הם נתוני הדגמה. אישור רשמי של הליגה שמור למרצה.
 
