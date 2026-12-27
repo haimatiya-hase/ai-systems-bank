@@ -5,7 +5,7 @@
 | 3 · Bank service league | [Repository root, instructions below](#bank3) | [Report 3](Report_HE.md) | [assignment-3](https://github.com/haimatiya-hase/ai-systems-bank/tree/assignment-3) |
 | 4 · Customer retention | [Bank4](Bank4/README.md) | [Report 4](Bank4/Report_HE.pdf) | [assignment-4](https://github.com/haimatiya-hase/ai-systems-bank/tree/assignment-4/Bank4) |
 
-Assignment 4 uses the infrastructure from Assignment 3. Start in `Bank4/` for the retention app. The instructions below cover Assignment 3. The tags preserve the original snapshots, while `main` includes later revisions.
+Assignment 4 uses the infrastructure from Assignment 3. Start in `Bank4/` for the retention app. The instructions below cover Assignment 3. The original tags preserve the first snapshots. [Assignment 3 with the live OpenAI checks](https://github.com/haimatiya-hase/ai-systems-bank/tree/bank3-openai) matches Bank3.zip. See the [API results](proof/openai_live.json) and the [Gradio test](proof/openai_ui.json).
 
 <a id="bank3"></a>
 
