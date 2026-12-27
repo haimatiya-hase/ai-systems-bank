@@ -1,0 +1,17 @@
+{
+  "disclosure": "Automated Gradio test, rolled back. No human approvals.",
+  "cases": [
+    {
+      "customer": "C001",
+      "service": "P01",
+      "expected": "CHANGE_SCHEDULED",
+      "actual": "CHANGE_SCHEDULED"
+    },
+    {
+      "customer": "C003",
+      "service": "P02",
+      "expected": "CUSTOMER_DECLINED",
+      "actual": "CUSTOMER_DECLINED"
+    }
+  ]
+}

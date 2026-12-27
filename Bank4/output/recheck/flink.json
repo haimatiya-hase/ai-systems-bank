@@ -1,0 +1,33 @@
+{
+  "mode": "bounded test fixture",
+  "kafka": {
+    "topic": "bank4.fixture.8ff752931a",
+    "partition": 0,
+    "start": 0,
+    "end": 1198,
+    "distinct": 599,
+    "duplicates": 599
+  },
+  "actual": {
+    "BILL_CALCULATED": 90,
+    "REP_APPROVED": 2,
+    "CUSTOMER_DECLINED": 1,
+    "CUSTOMER_ACCEPTED": 1,
+    "SERVICE_PURCHASE_RECORDED": 500,
+    "OFFER_CREATED": 2,
+    "CHANGE_APPLIED": 1,
+    "RETENTION_CASE_CREATED": 1,
+    "CHANGE_SCHEDULED": 1
+  },
+  "expected": {
+    "OFFER_CREATED": 2,
+    "SERVICE_PURCHASE_RECORDED": 500,
+    "CHANGE_SCHEDULED": 1,
+    "BILL_CALCULATED": 90,
+    "RETENTION_CASE_CREATED": 1,
+    "CHANGE_APPLIED": 1,
+    "CUSTOMER_DECLINED": 1,
+    "CUSTOMER_ACCEPTED": 1,
+    "REP_APPROVED": 2
+  }
+}

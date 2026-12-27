@@ -48,6 +48,7 @@ Run from an activated virtual environment in a separate terminal. Use a fresh de
 python -m bank.team
 python tests/ui_smoke.py
 python tests/ui_sandbox.py
+python tests/ui_en_sandbox.py
 python -m bank.fixture setup
 docker compose -f compose.yaml -f fixture.yaml up -d --wait fixturegraph
 python -m bank.fixture
@@ -77,3 +78,9 @@ Stop the UI with Control+C and use `docker compose -f compose.yaml -f fixture.ya
 The two earlier benchmark logs are preserved under output/comparison_v1.json and output/comparison_v2.json. The current version presents actual restrictions to Qwen and removes OFFER from the permitted outputs when an eligibility condition fails. It does not pass the expected label or server verdict to the model. The benchmark measures constrained choices on the same six development scenarios, not generalization. Tools are counted at the business-operation level. Stored evidence IDs identify the available records and do not independently verify the model's reasoning.
 
 The separate UI sandbox exercises both roles through an isolated local Gradio server and a transaction rolled back in full. Run it only before any operational approvals. It neither signs in to the interactive server nor commits decisions. Please never include .private, .env or generated passwords in a package.
+
+## Independent verification
+
+Assignment 4 version 2.0 requires Google ADK, retrieval, Ontop and the same language model across the three configurations. It does not prescribe an OpenAI endpoint. All 18 conversations used local Qwen3:14B. The optional OpenAI demonstration in the parent directory belongs to Assignment 3 only. No API credits or key are needed for Assignment 4.
+
+Run `python verify_recheck.py` from this directory to validate the [second capture](output/recheck/) offline. This checks recorded outputs and does not call a model. See [verification details](ACCEPTANCE.md) for the isolation procedure and the model's classification error.

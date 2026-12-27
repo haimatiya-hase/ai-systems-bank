@@ -20,3 +20,11 @@ The [test log](output/tests.log) records the final regression suite. Fixture dat
 | 14 | Future labels are excluded. Obsolete or inconsistent content cannot substantiate a price. | test_retrieval, [12 retrieval checks](output/retrieval.json), [features](output/frozen.json) |
 
 Run the capture regression before replacing the recorded outputs with your own role-play. The chat-entry receipts describe this specific run. Future manual UI decisions use the normal server audit. They must not reuse the original receipt IDs.
+
+## Second verification run
+
+The [27 tests](output/recheck/pytest.log) passed. The [ADK comparison](output/recheck/comparison.json) used six scenarios and three configurations on the baseline test database. All 18 server states matched the expected outcomes. The language model selected the expected reason in 17 cases. For C007 in A it returned LOW_RISK. The server enforced CONTACT_BLOCKED. Both B and C selected CONTACT_BLOCKED.
+
+The authenticated [smoke test](output/recheck/ui_smoke.json) ran on port 57864. Both [Hebrew](output/recheck/ui_sandbox.json) and [English](output/recheck/ui_en_sandbox.json) suites used a clean bank4_tests baseline with rollback. The verification harness redirected the database connection and smoke port for isolation. The operational Ontop endpoint supplied the baseline graph. The [concurrent fixture](output/recheck/evidence.json) used a separate database and an Ontop instance on 58086. [Kafka and Flink](output/recheck/flink.json) processed 599 distinct events and 599 duplicates. No automated test decisions count as human approvals.
+
+The [period check](output/recheck/period_check.json) used the existing human decisions. The [90 historical bills](output/recheck/billing.json), [12 retrieval cases](output/recheck/retrieval.json), [graph queries](output/recheck/graph.json) and [10 predictions](output/recheck/predictions.json) were checked again. The frozen classifier was reused without retuning on the test split.

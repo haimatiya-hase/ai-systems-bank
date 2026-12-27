@@ -1,0 +1,636 @@
+{
+  "total_ils": "4115.00",
+  "verified": 90,
+  "bills": [
+    {
+      "billing_id": "BILL-C001-P01-2026-09",
+      "assignment_id": "CP-C001-P01-001",
+      "quantity": 8,
+      "plan_id": "PAYG",
+      "total_charge_ils": "64.00"
+    },
+    {
+      "billing_id": "BILL-C001-P01-2026-10",
+      "assignment_id": "CP-C001-P01-001",
+      "quantity": 8,
+      "plan_id": "PAYG",
+      "total_charge_ils": "64.00"
+    },
+    {
+      "billing_id": "BILL-C001-P01-2026-11",
+      "assignment_id": "CP-C001-P01-001",
+      "quantity": 8,
+      "plan_id": "PAYG",
+      "total_charge_ils": "64.00"
+    },
+    {
+      "billing_id": "BILL-C001-P02-2026-09",
+      "assignment_id": "CP-C001-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C001-P02-2026-10",
+      "assignment_id": "CP-C001-P02-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "25.00"
+    },
+    {
+      "billing_id": "BILL-C001-P02-2026-11",
+      "assignment_id": "CP-C001-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C001-P03-2026-09",
+      "assignment_id": "CP-C001-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C001-P03-2026-10",
+      "assignment_id": "CP-C001-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C001-P03-2026-11",
+      "assignment_id": "CP-C001-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C002-P01-2026-09",
+      "assignment_id": "CP-C002-P01-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "32.00"
+    },
+    {
+      "billing_id": "BILL-C002-P01-2026-10",
+      "assignment_id": "CP-C002-P01-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "32.00"
+    },
+    {
+      "billing_id": "BILL-C002-P01-2026-11",
+      "assignment_id": "CP-C002-P01-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "32.00"
+    },
+    {
+      "billing_id": "BILL-C002-P02-2026-09",
+      "assignment_id": "CP-C002-P02-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "30.00"
+    },
+    {
+      "billing_id": "BILL-C002-P02-2026-10",
+      "assignment_id": "CP-C002-P02-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "35.00"
+    },
+    {
+      "billing_id": "BILL-C002-P02-2026-11",
+      "assignment_id": "CP-C002-P02-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "30.00"
+    },
+    {
+      "billing_id": "BILL-C002-P03-2026-09",
+      "assignment_id": "CP-C002-P03-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C002-P03-2026-10",
+      "assignment_id": "CP-C002-P03-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C002-P03-2026-11",
+      "assignment_id": "CP-C002-P03-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "84.00"
+    },
+    {
+      "billing_id": "BILL-C003-P01-2026-09",
+      "assignment_id": "CP-C003-P01-001",
+      "quantity": 1,
+      "plan_id": "PAYG",
+      "total_charge_ils": "8.00"
+    },
+    {
+      "billing_id": "BILL-C003-P01-2026-10",
+      "assignment_id": "CP-C003-P01-001",
+      "quantity": 2,
+      "plan_id": "PAYG",
+      "total_charge_ils": "16.00"
+    },
+    {
+      "billing_id": "BILL-C003-P01-2026-11",
+      "assignment_id": "CP-C003-P01-001",
+      "quantity": 2,
+      "plan_id": "PAYG",
+      "total_charge_ils": "16.00"
+    },
+    {
+      "billing_id": "BILL-C003-P02-2026-09",
+      "assignment_id": "CP-C003-P02-001",
+      "quantity": 12,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C003-P02-2026-10",
+      "assignment_id": "CP-C003-P02-001",
+      "quantity": 12,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C003-P02-2026-11",
+      "assignment_id": "CP-C003-P02-001",
+      "quantity": 12,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C003-P03-2026-09",
+      "assignment_id": "CP-C003-P03-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "36.00"
+    },
+    {
+      "billing_id": "BILL-C003-P03-2026-10",
+      "assignment_id": "CP-C003-P03-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "36.00"
+    },
+    {
+      "billing_id": "BILL-C003-P03-2026-11",
+      "assignment_id": "CP-C003-P03-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "36.00"
+    },
+    {
+      "billing_id": "BILL-C004-P01-2026-09",
+      "assignment_id": "CP-C004-P01-001",
+      "quantity": 8,
+      "plan_id": "PAYG",
+      "total_charge_ils": "64.00"
+    },
+    {
+      "billing_id": "BILL-C004-P01-2026-10",
+      "assignment_id": "CP-C004-P01-001",
+      "quantity": 8,
+      "plan_id": "PAYG",
+      "total_charge_ils": "64.00"
+    },
+    {
+      "billing_id": "BILL-C004-P01-2026-11",
+      "assignment_id": "CP-C004-P01-001",
+      "quantity": 8,
+      "plan_id": "PAYG",
+      "total_charge_ils": "64.00"
+    },
+    {
+      "billing_id": "BILL-C004-P02-2026-09",
+      "assignment_id": "CP-C004-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C004-P02-2026-10",
+      "assignment_id": "CP-C004-P02-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "25.00"
+    },
+    {
+      "billing_id": "BILL-C004-P02-2026-11",
+      "assignment_id": "CP-C004-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C004-P03-2026-09",
+      "assignment_id": "CP-C004-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C004-P03-2026-10",
+      "assignment_id": "CP-C004-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C004-P03-2026-11",
+      "assignment_id": "CP-C004-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C005-P01-2026-09",
+      "assignment_id": "CP-C005-P01-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C005-P01-2026-10",
+      "assignment_id": "CP-C005-P01-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C005-P01-2026-11",
+      "assignment_id": "CP-C005-P01-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C005-P02-2026-09",
+      "assignment_id": "CP-C005-P02-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "25.00"
+    },
+    {
+      "billing_id": "BILL-C005-P02-2026-10",
+      "assignment_id": "CP-C005-P02-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "25.00"
+    },
+    {
+      "billing_id": "BILL-C005-P02-2026-11",
+      "assignment_id": "CP-C005-P02-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "30.00"
+    },
+    {
+      "billing_id": "BILL-C005-P03-2026-09",
+      "assignment_id": "CP-C005-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C005-P03-2026-10",
+      "assignment_id": "CP-C005-P03-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C005-P03-2026-11",
+      "assignment_id": "CP-C005-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C006-P01-2026-09",
+      "assignment_id": "CP-C006-P01-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "56.00"
+    },
+    {
+      "billing_id": "BILL-C006-P01-2026-10",
+      "assignment_id": "CP-C006-P01-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "56.00"
+    },
+    {
+      "billing_id": "BILL-C006-P01-2026-11",
+      "assignment_id": "CP-C006-P01-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "56.00"
+    },
+    {
+      "billing_id": "BILL-C006-P02-2026-09",
+      "assignment_id": "CP-C006-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C006-P02-2026-10",
+      "assignment_id": "CP-C006-P02-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "25.00"
+    },
+    {
+      "billing_id": "BILL-C006-P02-2026-11",
+      "assignment_id": "CP-C006-P02-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "25.00"
+    },
+    {
+      "billing_id": "BILL-C006-P03-2026-09",
+      "assignment_id": "CP-C006-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C006-P03-2026-10",
+      "assignment_id": "CP-C006-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C006-P03-2026-11",
+      "assignment_id": "CP-C006-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    },
+    {
+      "billing_id": "BILL-C007-P01-2026-09",
+      "assignment_id": "CP-C007-P01-001",
+      "quantity": 9,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C007-P01-2026-10",
+      "assignment_id": "CP-C007-P01-001",
+      "quantity": 9,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C007-P01-2026-11",
+      "assignment_id": "CP-C007-P01-001",
+      "quantity": 9,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C007-P02-2026-09",
+      "assignment_id": "CP-C007-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C007-P02-2026-10",
+      "assignment_id": "CP-C007-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C007-P02-2026-11",
+      "assignment_id": "CP-C007-P02-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "20.00"
+    },
+    {
+      "billing_id": "BILL-C007-P03-2026-09",
+      "assignment_id": "CP-C007-P03-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "36.00"
+    },
+    {
+      "billing_id": "BILL-C007-P03-2026-10",
+      "assignment_id": "CP-C007-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C007-P03-2026-11",
+      "assignment_id": "CP-C007-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C008-P01-2026-09",
+      "assignment_id": "CP-C008-P01-001",
+      "quantity": 2,
+      "plan_id": "PAYG",
+      "total_charge_ils": "16.00"
+    },
+    {
+      "billing_id": "BILL-C008-P01-2026-10",
+      "assignment_id": "CP-C008-P01-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "24.00"
+    },
+    {
+      "billing_id": "BILL-C008-P01-2026-11",
+      "assignment_id": "CP-C008-P01-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "24.00"
+    },
+    {
+      "billing_id": "BILL-C008-P02-2026-09",
+      "assignment_id": "CP-C008-P02-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "15.00"
+    },
+    {
+      "billing_id": "BILL-C008-P02-2026-10",
+      "assignment_id": "CP-C008-P02-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "15.00"
+    },
+    {
+      "billing_id": "BILL-C008-P02-2026-11",
+      "assignment_id": "CP-C008-P02-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "15.00"
+    },
+    {
+      "billing_id": "BILL-C008-P03-2026-09",
+      "assignment_id": "CP-C008-P03-001",
+      "quantity": 11,
+      "plan_id": "PAYG",
+      "total_charge_ils": "132.00"
+    },
+    {
+      "billing_id": "BILL-C008-P03-2026-10",
+      "assignment_id": "CP-C008-P03-001",
+      "quantity": 11,
+      "plan_id": "PAYG",
+      "total_charge_ils": "132.00"
+    },
+    {
+      "billing_id": "BILL-C008-P03-2026-11",
+      "assignment_id": "CP-C008-P03-001",
+      "quantity": 11,
+      "plan_id": "PAYG",
+      "total_charge_ils": "132.00"
+    },
+    {
+      "billing_id": "BILL-C009-P01-2026-09",
+      "assignment_id": "CP-C009-P01-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "24.00"
+    },
+    {
+      "billing_id": "BILL-C009-P01-2026-10",
+      "assignment_id": "CP-C009-P01-001",
+      "quantity": 3,
+      "plan_id": "PAYG",
+      "total_charge_ils": "24.00"
+    },
+    {
+      "billing_id": "BILL-C009-P01-2026-11",
+      "assignment_id": "CP-C009-P01-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "32.00"
+    },
+    {
+      "billing_id": "BILL-C009-P02-2026-09",
+      "assignment_id": "CP-C009-P02-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "35.00"
+    },
+    {
+      "billing_id": "BILL-C009-P02-2026-10",
+      "assignment_id": "CP-C009-P02-001",
+      "quantity": 8,
+      "plan_id": "PAYG",
+      "total_charge_ils": "40.00"
+    },
+    {
+      "billing_id": "BILL-C009-P02-2026-11",
+      "assignment_id": "CP-C009-P02-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "35.00"
+    },
+    {
+      "billing_id": "BILL-C009-P03-2026-09",
+      "assignment_id": "CP-C009-P03-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C009-P03-2026-10",
+      "assignment_id": "CP-C009-P03-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C009-P03-2026-11",
+      "assignment_id": "CP-C009-P03-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "72.00"
+    },
+    {
+      "billing_id": "BILL-C010-P01-2026-09",
+      "assignment_id": "CP-C010-P01-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "40.00"
+    },
+    {
+      "billing_id": "BILL-C010-P01-2026-10",
+      "assignment_id": "CP-C010-P01-001",
+      "quantity": 6,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C010-P01-2026-11",
+      "assignment_id": "CP-C010-P01-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "40.00"
+    },
+    {
+      "billing_id": "BILL-C010-P02-2026-09",
+      "assignment_id": "CP-C010-P02-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "35.00"
+    },
+    {
+      "billing_id": "BILL-C010-P02-2026-10",
+      "assignment_id": "CP-C010-P02-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "35.00"
+    },
+    {
+      "billing_id": "BILL-C010-P02-2026-11",
+      "assignment_id": "CP-C010-P02-001",
+      "quantity": 7,
+      "plan_id": "PAYG",
+      "total_charge_ils": "35.00"
+    },
+    {
+      "billing_id": "BILL-C010-P03-2026-09",
+      "assignment_id": "CP-C010-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C010-P03-2026-10",
+      "assignment_id": "CP-C010-P03-001",
+      "quantity": 4,
+      "plan_id": "PAYG",
+      "total_charge_ils": "48.00"
+    },
+    {
+      "billing_id": "BILL-C010-P03-2026-11",
+      "assignment_id": "CP-C010-P03-001",
+      "quantity": 5,
+      "plan_id": "PAYG",
+      "total_charge_ils": "60.00"
+    }
+  ]
+}
