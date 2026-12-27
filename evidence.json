@@ -1,5 +1,5 @@
 {
-  "scope": "Synthetic local demonstration. No official approval or hosted OpenAI call.",
+  "scope": "Synthetic league. No official approval. Hosted evidence is verified separately by test_openai_evidence.py.",
   "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
   "snapshots": {
     "audit": 7523619628367384038,

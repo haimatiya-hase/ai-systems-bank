@@ -30,7 +30,7 @@ flowchart LR
  C --> S[SQL API to Superset]
  C --> T[MCP via REST]
  T --> G[Gradio Hebrew chat]
- G --> L[Local Qwen tool selection]
+ G --> L[Local Qwen or external OpenAI tool selection]
 ```
 
 ## הפעלה מעותק נקי
@@ -40,7 +40,7 @@ flowchart LR
 ```sh
 git clone https://github.com/haimatiya-hase/ai-systems-bank.git
 cd ai-systems-bank
-git switch --detach assignment-3
+git switch --detach origin/bank3-openai
 ollama pull qwen3:14b
 ./start.sh
 ./run_demo.sh
@@ -64,7 +64,7 @@ docker compose ps -a
 2. פתחו את [Superset](http://127.0.0.1:18088/superset/dashboard/bank-teamleague/) עם admin והערך המקומי ADMIN_KEY. בחרו רענון כפוי. גרפי הטבלה משתמשים ב־MEASURE דרך חיבור SQL של Cube. לכל חשבון SQL הרשאה מצרפית בלבד.
 3. `python live.py second` מוסיף את הפעימה השנייה. `python challenge.py` בודק קלט פסול, תיקונים ואתחול עובד. התהליך אורך כמה דקות כי כל שינוי ממתין לתצלום בנפרד. המזהים והזמנים נשמרים ב־proof. אם ריצה נקטעה בדקו את המצב ב־Doris ואת הקבצים לפני חזרה על פעולה.
 4. `python central.py 78df5590eac770e90b8b421b0b2239ee34283e34` בודק מול גרסת המקור הרשומה של דוגמת הייצוא. הפעילו `docker compose restart cube`, המתינו למוכנות ואז הריצו `python verify_live.py` ו־`python security.py`.
-5. הפעילו `python app.py`. ב[צ׳אט](http://127.0.0.1:7863/) השוו את M101 ו־M202 בחלונות נפרדים. בחרו כל אחת מחמש השאלות. בדקו גם ״הצג לקוחות של סניף 202״ כ־M101. בחירת catalog מציגה את הכלים ללא קריאה למודל. תוצאת כל שאלה כוללת שאילתה, תשובת כלי וזהות ציבורית. בחירת OpenAI חיצוני מחייבת הגדרה מפורשת של PROVIDER=openai, ENABLE_OPENAI=1, OPENAI_MODEL ו־OPENAI_API_KEY בסביבה פרטית. אין להפעיל ללא הרשאת שימוש. המסלול החיצוני לא נבדק.
+5. הפעילו `python app.py`. ב[צ׳אט](http://127.0.0.1:7863/) השוו את M101 ו־M202 בחלונות נפרדים. בחרו כל אחת מחמש השאלות. בדקו גם ״הצג לקוחות של סניף 202״ כ־M101. בחירת catalog מציגה את הכלים ללא קריאה למודל. תוצאת כל שאלה כוללת שאילתה, תשובת כלי וזהות ציבורית. בחירת OpenAI חיצוני מחייבת הגדרה מפורשת של PROVIDER=openai, ENABLE_OPENAI=1, OPENAI_MODEL ו־OPENAI_API_KEY בסביבה פרטית. אין להפעיל ללא הרשאת שימוש. המסלול החיצוני נבדק בנפרד כמפורט בסוף המסמך.
 6. ב־Submit event הנציג R1011 רשאי לשלוח את אירוע הפתיחה מתוך proof/invalid_inputs.json. שליחה חוזרת תופיע בביקורת. המעריך judge מורשה רק לקבוצת ההדגמה שלו. החשבון league רואה את הליגה בלבד. teacher מיועד לעיון בהדגמת הייבוא. הקצאת 20 המקרים והמעריך מוגדרת בצד השרת בקוד. אין ממשק לאישור רשמי מטעם המרצה.
 
 ## רכיבים, גרסאות וגבולות
@@ -107,3 +107,17 @@ docker compose exec -T jobmanager flink run -d -s SAVEPOINT_PATH -c League /tmp/
 ## תחומי ההגשה
 
 עץ התג assignment-3 מייצג את מטלה 3. בתג assignment-4 נכללות גם תשתית הבסיס ותיקיית Bank4. לא נמצאה היסטוריית Git מקומית של מטלות 1 ו־2 ולכן לא נוצרו עבורן תגיות משוערות. הרשאות גישה למאגר הפרטי הן באחריות בעלי המאגר.
+
+## בדיקת OpenAI בענף bank3-openai
+
+התג המקורי `assignment-3` נשמר. להרצת הגרסה שבארכיון אין צורך לעבור לתג המקורי. לאחר הקמת השירותים וטעינת נתוני ההדגמה, ודאו שקיימת יתרת קרדיטים מאושרת בארגון שאליו משויך המפתח. אין בקוד בדיקת יתרה. כל קריאה חיצונית עשויה לצרוך קרדיטים.
+
+שמרו את `OPENAI_API_KEY` בסביבת הריצה הפרטית בלבד. אחרי אימות הזכאות אפשר לבצע את הבדיקה מהשורש.
+
+```sh
+ENABLE_OPENAI=1 OPENAI_MODEL=gpt-4.1-mini .venv/bin/python openai_demo.py --live
+```
+
+הבדיקה שולחת שבע שאלות סינתטיות לבחירת כלי בלבד. חמש שאלות של M101 ואותה שאלה במקביל לשני מנהלים. בקשת גישה לסניף אחר נבדקת מקומית. בחירת הדוח מוגבלת למגשים המורשים. הרשומות נשארות בשרת המקומי. רק לאחר הצלחה מלאה נכתב `proof/openai_live.json`. לשימוש אינטראקטיבי הפעילו `PROVIDER=openai ENABLE_OPENAI=1 OPENAI_MODEL=gpt-4.1-mini .venv/bin/python app.py` עם מפתח פרטי. כל שאלה מורשית במצב זה נשלחת לספק. ברירת המחדל היא Ollama.
+
+תוצאות הריצה נמצאות ב־[openai_live.json](proof/openai_live.json) וב־[openai_ui.json](proof/openai_ui.json). לבדיקת הראיות ללא קריאה נוספת הריצו `.venv/bin/python -m pytest -q test_openai_evidence.py` לפני הפעלת תרחיש חדש. לשחזור הבדיקה האינטראקטיבית הפעילו את שרת Gradio במצב החיצוני כמתואר לעיל ואז הריצו במסוף נפרד `.venv/bin/python openai_ui_check.py --live`. נדרשת שאלה חיצונית אחת נוספת. אל תכניסו מפתחות לקבצי ההגשה.

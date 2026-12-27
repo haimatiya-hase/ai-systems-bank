@@ -1,0 +1,118 @@
+{
+  "route": "/ask",
+  "catalog": {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "trays": [
+      "Customers",
+      "Representatives",
+      "Service",
+      "ServiceEvents",
+      "ServiceQuality",
+      "TeamLeague"
+    ],
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ]
+  },
+  "result": {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "TeamLeague"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "league"
+        }
+      ]
+    ],
+    "question": "מי מוביל בליגה ומה שיעור ההשלמה?",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "provider": "openai",
+    "usage": {
+      "completion_tokens": 6,
+      "prompt_tokens": 189,
+      "total_tokens": 195,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      }
+    },
+    "report": "league",
+    "answer": "קבוצה T01 · דירוג 1 · ציון ליגה 95.250000 · שיעור השלמה 1.00 · מקרים מאושרים 20\n\nקבוצה T02 · דירוג 2 · ציון ליגה 92.500000 · שיעור השלמה 1.00 · מקרים מאושרים 20\n\nקבוצה T03 · דירוג 3 · ציון ליגה 47.500000 · שיעור השלמה 0.50 · מקרים מאושרים 10\n\nקבוצה T04 · דירוג 4 · ציון ליגה 0.000000 · שיעור השלמה 0.00 · מקרים מאושרים 0",
+    "query": {
+      "dimensions": [
+        "TeamLeague.team_id"
+      ],
+      "measures": [
+        "TeamLeague.standing",
+        "TeamLeague.league_score",
+        "TeamLeague.completion_rate",
+        "TeamLeague.approved_cases"
+      ],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "TeamLeague.team_id": "T04",
+        "TeamLeague.standing": "4",
+        "TeamLeague.league_score": "0.000000",
+        "TeamLeague.completion_rate": "0.00",
+        "TeamLeague.approved_cases": "0"
+      },
+      {
+        "TeamLeague.team_id": "T03",
+        "TeamLeague.standing": "3",
+        "TeamLeague.league_score": "47.500000",
+        "TeamLeague.completion_rate": "0.50",
+        "TeamLeague.approved_cases": "10"
+      },
+      {
+        "TeamLeague.team_id": "T02",
+        "TeamLeague.standing": "2",
+        "TeamLeague.league_score": "92.500000",
+        "TeamLeague.completion_rate": "1.00",
+        "TeamLeague.approved_cases": "20"
+      },
+      {
+        "TeamLeague.team_id": "T01",
+        "TeamLeague.standing": "1",
+        "TeamLeague.league_score": "95.250000",
+        "TeamLeague.completion_rate": "1.00",
+        "TeamLeague.approved_cases": "20"
+      }
+    ]
+  }
+}
