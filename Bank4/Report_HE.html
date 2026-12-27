@@ -9,7 +9,7 @@ h1{font-size:30px;line-height:1.15}h2{font-size:21px;color:#00685f;margin-bottom
 p{margin:7px 0 14px}table{border-collapse:collapse;width:100%}th,td{text-align:right;border-bottom:1px solid #dae4e9;padding:8px}
 th{background:#133246;color:white}aside{padding:13px 18px;border-right:4px solid #0e8375;background:#e9f7f3}
 code,bdi{direction:ltr;unicode-bidi:isolate}code{font-size:14px}small{color:#486071}a{color:#026e61}
-@media print{@page{size:A4;margin:17mm}body{background:white;font-size:11pt}main,section{margin:0;padding:0}section{break-after:page;padding-top:5mm}section:last-child{break-after:auto}}
+@media print{@page{size:A4;margin:17mm}body{background:white;font-size:10.5pt;line-height:1.4}main,section{margin:0;padding:0}section{break-after:page;padding-top:5mm}section:last-child{break-after:auto}}
 @media(max-width:600px){section{padding:20px}table{font-size:14px}}
 </style><main>
 <section><header><span>הנדסת מערכות AI · מטלה 4</span><span>דוח ניסוי · 1 / 4</span></header>
@@ -29,7 +29,7 @@ code,bdi{direction:ltr;unicode-bidi:isolate}code{font-size:14px}small{color:#486
 <p>הרגרסיה הלוגיסטית משתמשת בששת מאפייני המילון בלבד. החציון להשלמת חסרים והתקנון הותאמו באימון. עלות החמצה הונחה כשווה לשלוש פניות מיותרות משום שבתרגיל ההתרעה נבדקת קודם בידי נציג. זוהי הנחה לימודית. הסף שנבחר באימות הוא 0.29, ונשמר לפני הערכת המבחן.</p>
 <table><tr><th>מודל</th><th>דיוק חיובי</th><th>כיסוי</th><th>Average Precision</th><th>TN / FP / FN / TP</th></tr>
 <tr><td>בסיס לפי שכיחות</td><td>0*</td><td>0%</td><td>0.238</td><td><bdi>183 / 0 / 57 / 0</bdi></td></tr>
-<tr><td>רגרסיה לוגיסטית</td><td>46.15%</td><td>63.16%</td><td>0.492</td><td><bdi>141 / 42 / 21 / 46</bdi></td></tr></table>
+<tr><td>רגרסיה לוגיסטית</td><td>46.15%</td><td>63.16%</td><td>0.492</td><td><bdi>141 / 42 / 21 / 36</bdi></td></tr></table>
 <p>מבין 78 ההתרעות, 36 היו סגירות בפועל. המודל זיהה 36 מתוך 57 הסגירות. המדד האחרון מסכם את הדיוק החיובי על פני רמות כיסוי. *מודל הבסיס לא הפיק התרעות בסף שנבחר, ולכן הוחזר 0 לפי מוסכמת החישוב.</p>
 <p>כל עשרת ציוני ההדגמה נמצאו מתחת לסף. הגבוה ביותר היה כ־19.2% אצל C005. ציונים על נתונים סינתטיים אינם מוכיחים יכולת חיזוי בבנק אמיתי. אין להסיק שמחיר גרם לסגירה או שהחלפה תמנע אותה.</p>
 <h2>Ontop ושליפה</h2>
@@ -61,6 +61,6 @@ code,bdi{direction:ltr;unicode-bidi:isolate}code{font-size:14px}small{color:#486
 <p>שאילתת profile ב־Ontop והחישוב במסד אישרו ל־C001 את PAYG בדצמבר ואת TRANSFER8 בינואר. בנתונים התפעוליים אין פעולות חדשות בשני החודשים. לפיכך חישוב דצמבר נתן אפס וינואר 35 ₪ דמי חבילה. אלו חישובים לפי תוקף עתידי. ההזמנה ממתינה למועד הביצוע. כל 90 החיובים ההיסטוריים נבדקו שוב.</p>
 <h2>בדיקת מעבר נתונים</h2>
 <p>בתצלום עקבי נקראו 598 אירועי Outbox ו־60 רשומות משישה מגשים. Kafka קיבל גם עותק נוסף. Flink כתב 658 רשומות ייחודיות ל־Iceberg דרך Polaris ו־MinIO. קריאת Doris הושוותה לכל רשומות המקור. חישוב חוזר דרך Cube תאם למאפיינים ולתחזיות של עשרת הלקוחות. לוח Superset הציג שתי הצעות, שינוי מתוזמן אחד, אפס שינויים שבוצעו, 90 חיובים ותיק אחד.</p>
-<aside>העדכון האנליטי הוא פעימה יזומה. עד לרענון, נתוני הפעולות החדשות זמינים במסד התפעולי בלבד. אין להסיק מההדגמה שהצעה מפחיתה נטישה בפועל.</aside>
+<aside>העדכון האנליטי הוא פעימה יזומה. עד לרענון, נתוני הפעולות החדשות זמינים במסד התפעולי בלבד. שיעור הקבלה בהדגמה היה 50% (אחת משתי הצעות). זהו מדד משני בתרחישים שנבחרו מראש. אין להסיק ממנו שהצעה מפחיתה נטישה בפועל.</aside>
 <p><a href="output/operational/decisions.json">החלטות</a> · <a href="output/operational/period_check.json">תוקף וחיוב</a> · <a href="output/operational/lake.json">מעבר נתונים</a> · <a href="output/operational/dashboard.json">מדדי הלוח</a></p>
 </section></main></html>
