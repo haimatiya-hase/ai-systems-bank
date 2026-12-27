@@ -1,0 +1,129 @@
+{
+  "query": {
+    "dimensions": [
+      "RiskTray.customer_id",
+      "RiskTray.as_of",
+      "RiskTray.version",
+      "RiskTray.loaded_at",
+      "RiskTray.model_version",
+      "RiskTray.assessment_id"
+    ],
+    "measures": [
+      "RiskTray.risk_score",
+      "RiskTray.threshold",
+      "RiskTray.source_rows"
+    ]
+  },
+  "data": [
+    {
+      "customer_id": "C005",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C005-logit-v1-20261201",
+      "risk_score": "0.19220108278419",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C003",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C003-logit-v1-20261201",
+      "risk_score": "0.10593676778856",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C010",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C010-logit-v1-20261201",
+      "risk_score": "0.09842166710887",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C009",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C009-logit-v1-20261201",
+      "risk_score": "0.09715328392519",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C007",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C007-logit-v1-20261201",
+      "risk_score": "0.09682083698278",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C006",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C006-logit-v1-20261201",
+      "risk_score": "0.09650858921026",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C001",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C001-logit-v1-20261201",
+      "risk_score": "0.09562162434129",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C004",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C004-logit-v1-20261201",
+      "risk_score": "0.09562162434129",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C002",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C002-logit-v1-20261201",
+      "risk_score": "0.09500493987192",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C008",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "model_version": "logit-v1",
+      "assessment_id": "risk-C008-logit-v1-20261201",
+      "risk_score": "0.08755098142003",
+      "threshold": "0.29000000000000",
+      "source_rows": "1"
+    }
+  ]
+}

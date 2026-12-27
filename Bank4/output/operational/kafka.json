@@ -1,0 +1,8 @@
+{
+  "topic": "bank4.events.v1",
+  "partition": 0,
+  "start": 0,
+  "end": 598,
+  "distinct": 598,
+  "duplicates": 0
+}

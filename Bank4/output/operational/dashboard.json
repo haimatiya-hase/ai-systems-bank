@@ -1,0 +1,17 @@
+{
+  "Offers and cases": [
+    {
+      "updated_at": "2026-12-27T14:04:38.161",
+      "offers": 2.0,
+      "cases_opened": 1.0
+    }
+  ],
+  "Changes and billing": [
+    {
+      "updated_at": "2026-12-27T14:04:38.161",
+      "scheduled": 1.0,
+      "applied": 0.0,
+      "bills": 90.0
+    }
+  ]
+}

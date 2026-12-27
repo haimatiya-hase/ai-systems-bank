@@ -1,0 +1,2 @@
+retention_case_id,customer_id,branch_id,assigned_retention_rep_id,offer_id,offer_version,reason_code,decline_reason,case_status,follow_up_permission,do_not_contact,preferred_channel,requested_callback_at,due_at,created_at,updated_at,service_summary,risk_assessment_id
+RC-OF-84ecf29365d045fe,C003,B001,R002,OF-84ecf29365d045fe,1,CUSTOMER_DECLINED,,WAITING_CONTACT_PERMISSION,UNKNOWN,f,PORTAL,,,2026-12-02 10:00:00+00,2026-12-02 10:00:00+00,"PAYG → DOC10, 12 units (November 2026), ILS 20.00 estimated saving. Customer declined.",MOCK-C003

@@ -1,0 +1,9 @@
+SELECT ?product ?plan ?fee ?included ?rate ?terms WHERE {
+  @C :belongsTo @B ; :account_status "ACTIVE" .
+  ?a :holder @C ; :assignedProduct ?product ; :effective_from ?start .
+  OPTIONAL { ?a :effective_to ?end }
+  FILTER(?start <= @AT && (!bound(?end) || @AT < ?end))
+  ?plan :covers ?product ; :valid_from ?from ; :valid_to ?to ; :active true ;
+        :monthly_fee_ils ?fee ; :included_quantity ?included ; :overage_unit_price_ils ?rate ; :terms_version ?terms .
+  FILTER(?from <= @DAY && ?to >= @DAY)
+} ORDER BY ?plan

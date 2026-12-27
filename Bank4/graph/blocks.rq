@@ -1,0 +1,8 @@
+SELECT ?marketing ?case ?required WHERE {
+  @C :belongsTo @B ; :marketing_consent ?marketing .
+  OPTIONAL {
+    ?case :openedBy @C ; :opened_at ?opened ; :requires_resolution_before_marketing ?required .
+    OPTIONAL { ?case :resolved_at ?resolved }
+    FILTER(?opened < @AT && (!bound(?resolved) || ?resolved >= @AT))
+  }
+}

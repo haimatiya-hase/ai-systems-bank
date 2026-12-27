@@ -1,0 +1,118 @@
+{
+  "query": {
+    "dimensions": [
+      "BillingTray.customer_id",
+      "BillingTray.as_of",
+      "BillingTray.version",
+      "BillingTray.loaded_at"
+    ],
+    "measures": [
+      "BillingTray.charges_last_month_ils",
+      "BillingTray.charges_prev_month_ils",
+      "BillingTray.bill_count",
+      "BillingTray.source_rows"
+    ]
+  },
+  "data": [
+    {
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "charges_prev_month_ils": "171.00",
+      "charges_last_month_ils": "171.00",
+      "customer_id": "C008",
+      "source_rows": "1",
+      "bill_count": "6"
+    },
+    {
+      "bill_count": "6",
+      "source_rows": "1",
+      "as_of": "2026-12-01T00:00:00.000",
+      "charges_prev_month_ils": "139.00",
+      "charges_last_month_ils": "146.00",
+      "customer_id": "C002",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab"
+    },
+    {
+      "charges_last_month_ils": "144.00",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "bill_count": "6",
+      "charges_prev_month_ils": "137.00",
+      "customer_id": "C004",
+      "as_of": "2026-12-01T00:00:00.000",
+      "source_rows": "1"
+    },
+    {
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_prev_month_ils": "137.00",
+      "customer_id": "C001",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "bill_count": "6",
+      "charges_last_month_ils": "144.00",
+      "source_rows": "1"
+    },
+    {
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "141.00",
+      "bill_count": "6",
+      "source_rows": "1",
+      "charges_prev_month_ils": "141.00",
+      "customer_id": "C006",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab"
+    },
+    {
+      "charges_prev_month_ils": "140.00",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "bill_count": "6",
+      "customer_id": "C007",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "140.00",
+      "source_rows": "1"
+    },
+    {
+      "charges_prev_month_ils": "136.00",
+      "customer_id": "C009",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "charges_last_month_ils": "139.00",
+      "bill_count": "6",
+      "source_rows": "1",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    },
+    {
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "138.00",
+      "customer_id": "C005",
+      "bill_count": "6",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "source_rows": "1",
+      "charges_prev_month_ils": "145.00"
+    },
+    {
+      "source_rows": "1",
+      "bill_count": "6",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "customer_id": "C010",
+      "charges_last_month_ils": "135.00",
+      "charges_prev_month_ils": "131.00",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    },
+    {
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "bill_count": "6",
+      "customer_id": "C003",
+      "source_rows": "1",
+      "charges_prev_month_ils": "112.00",
+      "charges_last_month_ils": "112.00"
+    }
+  ]
+}

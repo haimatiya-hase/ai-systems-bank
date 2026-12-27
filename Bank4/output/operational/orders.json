@@ -1,0 +1,24 @@
+[
+  {
+    "change_order_id": "CH-OF-a310357135b64a90",
+    "operation_id": "OP-OF-a310357135b64a90",
+    "customer_id": "C001",
+    "product_id": "P01",
+    "old_assignment_id": "CP-C001-P01-001",
+    "new_assignment_id": "CP-OF-a310357135b64a90",
+    "old_plan_id": "PAYG",
+    "new_plan_id": "TRANSFER8",
+    "offer_id": "OF-a310357135b64a90",
+    "offer_version": 1,
+    "customer_acceptance_reference": "DEC-0dac7b0320e54b588fbff60dec6e1cef",
+    "actor_rep_id": "R001",
+    "effective_at": "2027-01-01 00:00:00+00:00",
+    "status": "SCHEDULED",
+    "requested_at": "2026-12-02 10:00:00+00:00",
+    "applied_at": null,
+    "idempotency_key": "change:OF-a310357135b64a90:1",
+    "catalog_version": "2026.09.1",
+    "terms_version": "2026.09.1",
+    "expected_assignment_version": 1
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "query": {
+    "dimensions": [
+      "ServiceTray.customer_id",
+      "ServiceTray.as_of",
+      "ServiceTray.version",
+      "ServiceTray.loaded_at"
+    ],
+    "measures": [
+      "ServiceTray.open_service_cases_at_cutoff",
+      "ServiceTray.source_rows"
+    ]
+  },
+  "data": [
+    {
+      "customer_id": "C005",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C008",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C003",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C006",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C001",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C010",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C009",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C007",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C002",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C004",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "open_service_cases_at_cutoff": "0.00000000000000",
+      "source_rows": "1"
+    }
+  ]
+}

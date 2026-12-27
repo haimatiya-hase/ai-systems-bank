@@ -1,0 +1,49 @@
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Dec 27, 2026 1:46:01 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /opt/flink/.flink-sql-history
+Flink SQL> [34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> [34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> [34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> [34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> -- Flink Kafka source, to be attached to the assignment 3 catalog.
+> CREATE TABLE bank4_events (
+>  event_id STRING, kind STRING, payload STRING, created_at STRING,
+>  kafka_offset BIGINT METADATA FROM 'offset' VIRTUAL,
+>  partition_id INT METADATA FROM 'partition' VIRTUAL
+> ) WITH (
+>  'connector'='kafka','topic'='bank4.fixture.92778ae544',
+>  'properties.bootstrap.servers'='kafka:19092','properties.group.id'='bank4_flink',
+>  'scan.startup.mode'='earliest-offset','scan.bounded.mode'='latest-offset','format'='json'
+> )[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> 
+> SELECT kind, count(*) AS event_count FROM
+> (SELECT kind,event_id,ROW_NUMBER() OVER (PARTITION BY event_id ORDER BY kafka_offset) AS rn FROM bank4_events)+---------------------------+-------------+
+|                      kind | event_count |
++---------------------------+-------------+
+|           BILL_CALCULATED |          90 |
+|         CUSTOMER_ACCEPTED |           1 |
+|              REP_APPROVED |           2 |
+|         CUSTOMER_DECLINED |           1 |
+| SERVICE_PURCHASE_RECORDED |         500 |
+|             OFFER_CREATED |           2 |
+|            CHANGE_APPLIED |           1 |
+|    RETENTION_CASE_CREATED |           1 |
+|          CHANGE_SCHEDULED |           1 |
++---------------------------+-------------+
+9 rows in set (2.84 seconds)
+
+Flink SQL> 
+Shutting down the session...
+done.

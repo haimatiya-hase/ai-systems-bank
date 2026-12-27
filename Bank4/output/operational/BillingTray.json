@@ -1,0 +1,118 @@
+{
+  "query": {
+    "dimensions": [
+      "BillingTray.customer_id",
+      "BillingTray.as_of",
+      "BillingTray.version",
+      "BillingTray.loaded_at"
+    ],
+    "measures": [
+      "BillingTray.charges_last_month_ils",
+      "BillingTray.charges_prev_month_ils",
+      "BillingTray.bill_count",
+      "BillingTray.source_rows"
+    ]
+  },
+  "data": [
+    {
+      "customer_id": "C008",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "171.00000000000000",
+      "charges_prev_month_ils": "171.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C002",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "146.00000000000000",
+      "charges_prev_month_ils": "139.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C001",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "144.00000000000000",
+      "charges_prev_month_ils": "137.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C004",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "144.00000000000000",
+      "charges_prev_month_ils": "137.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C006",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "141.00000000000000",
+      "charges_prev_month_ils": "141.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C007",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "140.00000000000000",
+      "charges_prev_month_ils": "140.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C009",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "139.00000000000000",
+      "charges_prev_month_ils": "136.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C005",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "138.00000000000000",
+      "charges_prev_month_ils": "145.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C010",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "135.00000000000000",
+      "charges_prev_month_ils": "131.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C003",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "charges_last_month_ils": "112.00000000000000",
+      "charges_prev_month_ils": "112.00000000000000",
+      "bill_count": "6.00000000000000",
+      "source_rows": "1"
+    }
+  ]
+}

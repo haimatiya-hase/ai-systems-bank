@@ -1,0 +1,80 @@
+name: bank4
+services:
+  pg:
+    image: postgres:16-alpine
+    ports: ["127.0.0.1:55434:5432"]
+    environment:
+      POSTGRES_USER: bank
+      POSTGRES_DB: bank4
+      POSTGRES_PASSWORD: ${PG_SECRET:?run python -m bank.common}
+    volumes: [bankdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U bank -d bank4"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  ontop:
+    image: ontop/ontop:5.3.0
+    platform: linux/amd64
+    depends_on:
+      pg: {condition: service_healthy}
+    ports: ["127.0.0.1:58084:8080"]
+    environment:
+      ONTOP_ONTOLOGY_FILE: /opt/ontop/input/bank.owl
+      ONTOP_MAPPING_FILE: /opt/ontop/input/bank.obda
+      ONTOP_PROPERTIES_FILE: /opt/ontop/config/db.properties
+      ONTOP_DEV_MODE: "false"
+    volumes:
+      - ./graph:/opt/ontop/input:ro
+      - ./.private/db.properties:/opt/ontop/config/db.properties:ro
+      - ./.private/pg.jar:/opt/ontop/jdbc/pg.jar:ro
+  cube:
+    image: cubejs/cube:v1.3.35
+    depends_on:
+      pg: {condition: service_healthy}
+    ports: ["127.0.0.1:54004:4000"]
+    environment:
+      CUBEJS_DB_TYPE: postgres
+      CUBEJS_DB_HOST: pg
+      CUBEJS_DB_NAME: bank4
+      CUBEJS_DB_USER: graphreader
+      CUBEJS_DB_PASS: ${READER_SECRET}
+      CUBEJS_API_SECRET: ${CUBE_SECRET}
+      CUBEJS_DEV_MODE: "false"
+      CUBEJS_TELEMETRY: "false"
+      CUBEJS_CACHE_AND_QUEUE_DRIVER: memory
+    volumes: ["./cube/model:/cube/conf/model:ro"]
+  kafka:
+    image: apache/kafka:4.1.2@sha256:5cc2a2fd93fa2687b44015eee04fb2c3edd9e526bd64bf8bec5ff1e268772e0e
+    hostname: kafka
+    ports:
+      - "127.0.0.1:39094:39094"
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: CONTROLLER://:29093,PLAINTEXT://:19092,HOST://:39094
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:19092,HOST://127.0.0.1:39094
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,HOST:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:29093
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      CLUSTER_ID: wjF2RZkOSr6kPUnOuF0nLg
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_NUM_PARTITIONS: 1
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xms256m -Xmx512m
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:19092 --list >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 10s
+      retries: 20
+      start_period: 20s
+volumes:
+  kafka-data:
+  bankdata:

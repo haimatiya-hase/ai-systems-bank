@@ -1,0 +1,118 @@
+{
+  "query": {
+    "dimensions": [
+      "UsageTray.customer_id",
+      "UsageTray.as_of",
+      "UsageTray.version",
+      "UsageTray.loaded_at"
+    ],
+    "measures": [
+      "UsageTray.actions_last_month",
+      "UsageTray.actions_prev_month",
+      "UsageTray.days_since_last_action",
+      "UsageTray.source_rows"
+    ]
+  },
+  "data": [
+    {
+      "customer_id": "C008",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C003",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C005",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C006",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C001",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C010",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C009",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C007",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C002",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    },
+    {
+      "customer_id": "C004",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "actions_last_month": "17.00000000000000",
+      "actions_prev_month": "17.00000000000000",
+      "days_since_last_action": "1.00000000000000",
+      "source_rows": "1"
+    }
+  ]
+}

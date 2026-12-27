@@ -1,0 +1,29 @@
+{
+  "logistic": {
+    "n": 240,
+    "prevalence": 0.2375,
+    "confusion_tn_fp_fn_tp": [
+      141,
+      42,
+      21,
+      36
+    ],
+    "precision": 0.46153846153846156,
+    "recall": 0.631578947368421,
+    "average_precision": 0.4919318534809836
+  },
+  "dummy": {
+    "n": 240,
+    "prevalence": 0.2375,
+    "confusion_tn_fp_fn_tp": [
+      183,
+      0,
+      57,
+      0
+    ],
+    "precision": 0.0,
+    "recall": 0.0,
+    "average_precision": 0.2375
+  },
+  "model_sha256": "79674a530c46837cf9a215307d1decb6bda11689390a0f192281b599170579d8"
+}

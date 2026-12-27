@@ -1,0 +1,3590 @@
+[
+  {
+    "event_id": "BILL-C001-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C001-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C002-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C003-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C004-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C005-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C006-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C007-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C008-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C009-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P01-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P01-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P01-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P02-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P02-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P02-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P03-2026-09",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P03-2026-10",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "BILL-C010-P03-2026-11",
+    "kind": "BILL_CALCULATED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C001-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C002-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C003-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C004-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C005-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C006-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C007-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C008-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C009-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-001",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-002",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-003",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-004",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-005",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-006",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-007",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-008",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-009",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-010",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-011",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-012",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-013",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-014",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-015",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-016",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-017",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-018",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-019",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-020",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-021",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-022",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-023",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-024",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-025",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-026",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-027",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-028",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-029",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-030",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-031",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-032",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-033",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-034",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-035",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-036",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-037",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-038",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-039",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-040",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-041",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-042",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-043",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-044",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-045",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-046",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-047",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-048",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-049",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "EVT-PUR-C010-050",
+    "kind": "SERVICE_PURCHASE_RECORDED",
+    "created_at": "2026-12-27 13:36:03.778481+00:00",
+    "published_at": "2026-12-27 13:44:08.535598+00:00"
+  },
+  {
+    "event_id": "OF-a310357135b64a90",
+    "kind": "OFFER_CREATED",
+    "created_at": "2026-12-27 13:58:01.272205+00:00",
+    "published_at": "2026-12-27 14:03:57.368540+00:00"
+  },
+  {
+    "event_id": "OF-1994c2c66a2d41ad",
+    "kind": "OFFER_CREATED",
+    "created_at": "2026-12-27 13:58:05.500267+00:00",
+    "published_at": "2026-12-27 14:03:57.368540+00:00"
+  },
+  {
+    "event_id": "DEC-3a34287aacee42399037c915c1df785f",
+    "kind": "REP_APPROVED",
+    "created_at": "2026-12-27 14:03:57.236499+00:00",
+    "published_at": "2026-12-27 14:03:57.368540+00:00"
+  },
+  {
+    "event_id": "DEC-3ae9c682695b416e8bc5e47384d88c4c",
+    "kind": "REP_APPROVED",
+    "created_at": "2026-12-27 14:03:57.853967+00:00",
+    "published_at": "2026-12-27 14:03:57.953147+00:00"
+  },
+  {
+    "event_id": "DEC-0dac7b0320e54b588fbff60dec6e1cef",
+    "kind": "CUSTOMER_ACCEPTED",
+    "created_at": "2026-12-27 14:04:37.738351+00:00",
+    "published_at": "2026-12-27 14:04:37.812248+00:00"
+  },
+  {
+    "event_id": "schedule:OF-a310357135b64a90",
+    "kind": "CHANGE_SCHEDULED",
+    "created_at": "2026-12-27 14:04:37.738351+00:00",
+    "published_at": "2026-12-27 14:04:37.812248+00:00"
+  },
+  {
+    "event_id": "DEC-0762b48d1b4f49d58657fe2b3ea6c1aa",
+    "kind": "CUSTOMER_DECLINED",
+    "created_at": "2026-12-27 14:04:38.161619+00:00",
+    "published_at": "2026-12-27 14:04:38.181187+00:00"
+  },
+  {
+    "event_id": "case:OF-1994c2c66a2d41ad",
+    "kind": "RETENTION_CASE_CREATED",
+    "created_at": "2026-12-27 14:04:38.161619+00:00",
+    "published_at": "2026-12-27 14:04:38.181187+00:00"
+  }
+]

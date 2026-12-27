@@ -1,0 +1,172 @@
+cubes:
+- name: CustomersTray
+  sql: SELECT *, 1 AS row_unit FROM customers_tray
+  dimensions:
+  - name: customer_id
+    sql: customer_id
+    type: string
+  - name: as_of
+    sql: as_of
+    type: string
+  - name: version
+    sql: version
+    type: string
+  - name: loaded_at
+    sql: loaded_at
+    type: string
+  - name: branch_id
+    sql: branch_id
+    type: string
+  - name: account_status
+    sql: account_status
+    type: string
+  measures:
+  - name: source_rows
+    sql: row_unit
+    type: sum
+  refresh_key:
+    every: 10 second
+- name: UsageTray
+  sql: SELECT *, 1 AS row_unit FROM usage_tray
+  dimensions:
+  - name: customer_id
+    sql: customer_id
+    type: string
+  - name: as_of
+    sql: as_of
+    type: string
+  - name: version
+    sql: version
+    type: string
+  - name: loaded_at
+    sql: loaded_at
+    type: string
+  measures:
+  - name: actions_last_month
+    sql: actions_last_month
+    type: sum
+  - name: actions_prev_month
+    sql: actions_prev_month
+    type: sum
+  - name: days_since_last_action
+    sql: days_since_last_action
+    type: max
+  - name: source_rows
+    sql: row_unit
+    type: sum
+  refresh_key:
+    every: 10 second
+- name: BillingTray
+  sql: SELECT *, 1 AS row_unit FROM billing_tray
+  dimensions:
+  - name: customer_id
+    sql: customer_id
+    type: string
+  - name: as_of
+    sql: as_of
+    type: string
+  - name: version
+    sql: version
+    type: string
+  - name: loaded_at
+    sql: loaded_at
+    type: string
+  measures:
+  - name: charges_last_month_ils
+    sql: charges_last_month_ils
+    type: sum
+  - name: charges_prev_month_ils
+    sql: charges_prev_month_ils
+    type: sum
+  - name: bill_count
+    sql: bill_count
+    type: sum
+  - name: source_rows
+    sql: row_unit
+    type: sum
+  refresh_key:
+    every: 10 second
+- name: CustomerProductsTray
+  sql: SELECT *, 1 AS row_unit FROM assignments_tray
+  dimensions:
+  - name: customer_id
+    sql: customer_id
+    type: string
+  - name: as_of
+    sql: as_of
+    type: string
+  - name: version
+    sql: version
+    type: string
+  - name: loaded_at
+    sql: loaded_at
+    type: string
+  - name: active_plans
+    sql: active_plans
+    type: string
+  measures:
+  - name: products
+    sql: products
+    type: sum
+  - name: source_rows
+    sql: row_unit
+    type: sum
+  refresh_key:
+    every: 10 second
+- name: ServiceTray
+  sql: SELECT *, 1 AS row_unit FROM service_tray
+  dimensions:
+  - name: customer_id
+    sql: customer_id
+    type: string
+  - name: as_of
+    sql: as_of
+    type: string
+  - name: version
+    sql: version
+    type: string
+  - name: loaded_at
+    sql: loaded_at
+    type: string
+  measures:
+  - name: open_service_cases_at_cutoff
+    sql: open_service_cases_at_cutoff
+    type: sum
+  - name: source_rows
+    sql: row_unit
+    type: sum
+  refresh_key:
+    every: 10 second
+- name: RiskTray
+  sql: SELECT *, 1 AS row_unit FROM risk_tray
+  dimensions:
+  - name: customer_id
+    sql: customer_id
+    type: string
+  - name: as_of
+    sql: as_of
+    type: string
+  - name: version
+    sql: version
+    type: string
+  - name: loaded_at
+    sql: loaded_at
+    type: string
+  - name: model_version
+    sql: model_version
+    type: string
+  - name: assessment_id
+    sql: assessment_id
+    type: string
+  measures:
+  - name: risk_score
+    sql: risk_score
+    type: max
+  - name: threshold
+    sql: threshold
+    type: max
+  - name: source_rows
+    sql: row_unit
+    type: sum
+  refresh_key:
+    every: 10 second

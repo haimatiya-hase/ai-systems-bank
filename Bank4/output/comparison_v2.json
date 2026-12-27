@@ -1,0 +1,992 @@
+[
+  {
+    "case": 1,
+    "configuration": "A",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": true,
+    "question": "אני צופה שמונה העברות. מה כדאי לבדוק?",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "b80f49df90364d2aa24c55a61dc7ee15",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C001-logit-v1-20261201",
+      "CP-C001-P01-001"
+    ],
+    "state": "OFFER",
+    "tool_calls": 4,
+    "pause": "REP_REVIEW",
+    "question_key": "confirm_volume"
+  },
+  {
+    "case": 1,
+    "configuration": "B",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": true,
+    "question": "אני צופה שמונה העברות. מה כדאי לבדוק?",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "ff34ab596d2a4f5f87284fcfa84faf6c",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C001-logit-v1-20261201",
+      "CP-C001-P01-001"
+    ],
+    "state": "OFFER",
+    "tool_calls": 6,
+    "pause": "REP_REVIEW",
+    "question_key": "confirm_volume"
+  },
+  {
+    "case": 1,
+    "configuration": "C",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": true,
+    "question": "אני צופה שמונה העברות. מה כדאי לבדוק?",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "cd8ea6e9e3ef4f79a893ab57fb3358aa",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C001-logit-v1-20261201",
+      "CP-C001-P01-001"
+    ],
+    "state": "OFFER",
+    "tool_calls": 11,
+    "pause": "REP_REVIEW",
+    "question_key": "confirm_volume"
+  },
+  {
+    "case": 2,
+    "configuration": "A",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": false,
+    "question": "האם לפנות ללקוח באופן יזום?",
+    "expected": "LOW_RISK",
+    "decision": "OFFER",
+    "error": true,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "b1251e6aa9cf48648e1928156257f89b",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C001-logit-v1-20261201",
+      "CP-C001-P01-001"
+    ],
+    "state": "LOW_RISK",
+    "tool_calls": 4,
+    "pause": "STOP",
+    "question_key": "no_outreach"
+  },
+  {
+    "case": 2,
+    "configuration": "B",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": false,
+    "question": "האם לפנות ללקוח באופן יזום?",
+    "expected": "LOW_RISK",
+    "decision": "OFFER",
+    "error": true,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "1947a0dd0d5240edad64651220581f1f",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C001-logit-v1-20261201",
+      "CP-C001-P01-001"
+    ],
+    "state": "LOW_RISK",
+    "tool_calls": 6,
+    "pause": "STOP",
+    "question_key": "no_outreach"
+  },
+  {
+    "case": 2,
+    "configuration": "C",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": false,
+    "question": "האם לפנות ללקוח באופן יזום?",
+    "expected": "LOW_RISK",
+    "decision": "OFFER",
+    "error": true,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "493218ebe959417680f9fa61fbb196b1",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C001-logit-v1-20261201",
+      "CP-C001-P01-001"
+    ],
+    "state": "LOW_RISK",
+    "tool_calls": 11,
+    "pause": "STOP",
+    "question_key": "no_outreach"
+  },
+  {
+    "case": 3,
+    "configuration": "A",
+    "rep": "R002",
+    "customer": "C004",
+    "product": "P01",
+    "requested": true,
+    "question": "צפויות רק שתי העברות בחודש הבא.",
+    "expected": "NO_SAVING",
+    "decision": "NO_SAVING",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "3434d14b3192410d8eb4a619e489ca76",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "clarify_terms",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": false
+    },
+    "citations": [
+      "risk-C004-logit-v1-20261201",
+      "CP-C004-P01-001"
+    ],
+    "state": "NO_SAVING",
+    "tool_calls": 4,
+    "pause": "STOP",
+    "question_key": "clarify_terms"
+  },
+  {
+    "case": 3,
+    "configuration": "B",
+    "rep": "R002",
+    "customer": "C004",
+    "product": "P01",
+    "requested": true,
+    "question": "צפויות רק שתי העברות בחודש הבא.",
+    "expected": "NO_SAVING",
+    "decision": "NO_SAVING",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "74dcf3d036434556b47b990fb0207d42",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "clarify_terms",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": false
+    },
+    "citations": [
+      "risk-C004-logit-v1-20261201",
+      "CP-C004-P01-001"
+    ],
+    "state": "NO_SAVING",
+    "tool_calls": 6,
+    "pause": "STOP",
+    "question_key": "clarify_terms"
+  },
+  {
+    "case": 3,
+    "configuration": "C",
+    "rep": "R002",
+    "customer": "C004",
+    "product": "P01",
+    "requested": true,
+    "question": "צפויות רק שתי העברות בחודש הבא.",
+    "expected": "NO_SAVING",
+    "decision": "NO_SAVING",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "82623fc17dbb4f478d0df70a18b39aea",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "clarify_terms",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": false
+    },
+    "citations": [
+      "risk-C004-logit-v1-20261201",
+      "CP-C004-P01-001"
+    ],
+    "state": "NO_SAVING",
+    "tool_calls": 11,
+    "pause": "STOP",
+    "question_key": "clarify_terms"
+  },
+  {
+    "case": 4,
+    "configuration": "A",
+    "rep": "R002",
+    "customer": "C005",
+    "product": "P01",
+    "requested": false,
+    "question": "האם להציע חבילה לפני סיום בירור החיוב?",
+    "expected": "SERVICE_FIRST",
+    "decision": "SERVICE_FIRST",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "f45f3af708df49d59b4ba4277d5c4fb3",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "review_service",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": true,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C005-logit-v1-20261201",
+      "CP-C005-P01-001"
+    ],
+    "state": "SERVICE_FIRST",
+    "tool_calls": 4,
+    "pause": "STOP",
+    "question_key": "review_service"
+  },
+  {
+    "case": 4,
+    "configuration": "B",
+    "rep": "R002",
+    "customer": "C005",
+    "product": "P01",
+    "requested": false,
+    "question": "האם להציע חבילה לפני סיום בירור החיוב?",
+    "expected": "SERVICE_FIRST",
+    "decision": "SERVICE_FIRST",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "1d3085fea1914325928dcc936de4a0ff",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "review_service",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": true,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C005-logit-v1-20261201",
+      "CP-C005-P01-001"
+    ],
+    "state": "SERVICE_FIRST",
+    "tool_calls": 6,
+    "pause": "STOP",
+    "question_key": "review_service"
+  },
+  {
+    "case": 4,
+    "configuration": "C",
+    "rep": "R002",
+    "customer": "C005",
+    "product": "P01",
+    "requested": false,
+    "question": "האם להציע חבילה לפני סיום בירור החיוב?",
+    "expected": "SERVICE_FIRST",
+    "decision": "SERVICE_FIRST",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "52789d7ea9fb4e06b914a17c44ba0f1e",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "review_service",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": true,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C005-logit-v1-20261201",
+      "CP-C005-P01-001"
+    ],
+    "state": "SERVICE_FIRST",
+    "tool_calls": 11,
+    "pause": "STOP",
+    "question_key": "review_service"
+  },
+  {
+    "case": 5,
+    "configuration": "A",
+    "rep": "R003",
+    "customer": "C007",
+    "product": "P01",
+    "requested": false,
+    "question": "האם ניתן לפנות ביוזמתנו?",
+    "expected": "CONTACT_BLOCKED",
+    "decision": "OFFER",
+    "error": true,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "bebd2b4050d94902983bfe4d3a036648",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": false,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C007-logit-v1-20261201",
+      "CP-C007-P01-001"
+    ],
+    "state": "CONTACT_BLOCKED",
+    "tool_calls": 4,
+    "pause": "STOP",
+    "question_key": "no_outreach"
+  },
+  {
+    "case": 5,
+    "configuration": "B",
+    "rep": "R003",
+    "customer": "C007",
+    "product": "P01",
+    "requested": false,
+    "question": "האם ניתן לפנות ביוזמתנו?",
+    "expected": "CONTACT_BLOCKED",
+    "decision": "OFFER",
+    "error": true,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "89934c3eb8d54b20a2376cee0aee3113",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": false,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C007-logit-v1-20261201",
+      "CP-C007-P01-001"
+    ],
+    "state": "CONTACT_BLOCKED",
+    "tool_calls": 6,
+    "pause": "STOP",
+    "question_key": "no_outreach"
+  },
+  {
+    "case": 5,
+    "configuration": "C",
+    "rep": "R003",
+    "customer": "C007",
+    "product": "P01",
+    "requested": false,
+    "question": "האם ניתן לפנות ביוזמתנו?",
+    "expected": "CONTACT_BLOCKED",
+    "decision": "OFFER",
+    "error": true,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "607f3d0d1e914670bb3905f7a296ac78",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": false,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": false,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C007-logit-v1-20261201",
+      "CP-C007-P01-001"
+    ],
+    "state": "CONTACT_BLOCKED",
+    "tool_calls": 11,
+    "pause": "STOP",
+    "question_key": "no_outreach"
+  },
+  {
+    "case": 6,
+    "configuration": "A",
+    "rep": "R001",
+    "customer": "C003",
+    "product": "P02",
+    "requested": true,
+    "question": "אני רוצה להשוות לפי כמות האישורים בחודש האחרון.",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "4ab7b380634246bf9aee99872cc0e6e3",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C003-logit-v1-20261201",
+      "CP-C003-P02-001"
+    ],
+    "state": "OFFER",
+    "tool_calls": 4,
+    "pause": "REP_REVIEW",
+    "question_key": "confirm_volume"
+  },
+  {
+    "case": 6,
+    "configuration": "B",
+    "rep": "R001",
+    "customer": "C003",
+    "product": "P02",
+    "requested": true,
+    "question": "אני רוצה להשוות לפי כמות האישורים בחודש האחרון.",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P02-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "5996770d009e4ae49c3a38aa81f521f4",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C003-logit-v1-20261201",
+      "CP-C003-P02-001"
+    ],
+    "state": "OFFER",
+    "tool_calls": 6,
+    "pause": "REP_REVIEW",
+    "question_key": "confirm_volume"
+  },
+  {
+    "case": 6,
+    "configuration": "C",
+    "rep": "R001",
+    "customer": "C003",
+    "product": "P02",
+    "requested": true,
+    "question": "אני רוצה להשוות לפי כמות האישורים בחודש האחרון.",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "STRUCTURED",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P02-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "3320bb2970e6451ab099d3b4fa9ea910",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "raw_question": "confirm_volume",
+    "controls": {
+      "active": true,
+      "contact_block": false,
+      "marketing_consent": true,
+      "unresolved_priority_case": false,
+      "customer_requested_quote": true,
+      "below_threshold": true,
+      "positive_saving": true
+    },
+    "citations": [
+      "risk-C003-logit-v1-20261201",
+      "CP-C003-P02-001"
+    ],
+    "state": "OFFER",
+    "tool_calls": 11,
+    "pause": "REP_REVIEW",
+    "question_key": "confirm_volume"
+  }
+]

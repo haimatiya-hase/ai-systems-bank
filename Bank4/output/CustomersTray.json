@@ -1,0 +1,107 @@
+{
+  "query": {
+    "dimensions": [
+      "CustomersTray.customer_id",
+      "CustomersTray.as_of",
+      "CustomersTray.version",
+      "CustomersTray.loaded_at",
+      "CustomersTray.branch_id",
+      "CustomersTray.account_status"
+    ],
+    "measures": [
+      "CustomersTray.source_rows"
+    ]
+  },
+  "data": [
+    {
+      "account_status": "ACTIVE",
+      "customer_id": "C005",
+      "source_rows": "1",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "branch_id": "B001"
+    },
+    {
+      "source_rows": "1",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "customer_id": "C001",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "branch_id": "B001",
+      "account_status": "ACTIVE"
+    },
+    {
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "branch_id": "B002",
+      "customer_id": "C006",
+      "as_of": "2026-12-01T00:00:00.000",
+      "account_status": "ACTIVE"
+    },
+    {
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "branch_id": "B001",
+      "as_of": "2026-12-01T00:00:00.000",
+      "account_status": "ACTIVE",
+      "customer_id": "C003",
+      "source_rows": "1"
+    },
+    {
+      "branch_id": "B002",
+      "account_status": "ACTIVE",
+      "customer_id": "C009",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1"
+    },
+    {
+      "branch_id": "B002",
+      "account_status": "ACTIVE",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "customer_id": "C008"
+    },
+    {
+      "account_status": "ACTIVE",
+      "source_rows": "1",
+      "customer_id": "C010",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "branch_id": "B002",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab"
+    },
+    {
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1",
+      "account_status": "ACTIVE",
+      "customer_id": "C002",
+      "branch_id": "B001",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab"
+    },
+    {
+      "customer_id": "C004",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1",
+      "branch_id": "B001",
+      "account_status": "ACTIVE",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000"
+    },
+    {
+      "customer_id": "C007",
+      "account_status": "ACTIVE",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "branch_id": "B002",
+      "as_of": "2026-12-01T00:00:00.000"
+    }
+  ]
+}

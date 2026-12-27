@@ -1,0 +1,5 @@
+SELECT ?rep ?case ?status ?offer WHERE {
+  @C :belongsTo @B .
+  OPTIONAL { ?rep a :RetentionRepresentative ; :worksAt @B ; :active true }
+  OPTIONAL { ?case :caseCustomer @C ; :concerns ?offer ; :case_status ?status . FILTER(?status != "CLOSED") }
+}

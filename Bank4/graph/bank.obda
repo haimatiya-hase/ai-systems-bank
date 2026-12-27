@@ -1,0 +1,64 @@
+[PrefixDeclaration]
+:	https://bank4.example/
+
+[MappingDeclaration] @collection [[
+mappingId	Branch
+target	:Branch/{branch_id} a :Branch .
+source	SELECT * FROM branches
+
+mappingId	Representative
+target	:Representative/{representative_id} a :Representative ; :worksAt :Branch/{branch_id} ; :active {active} .
+source	SELECT * FROM service_representatives
+
+mappingId	Customer
+target	:Customer/{customer_id} a :Customer ; :belongsTo :Branch/{branch_id} ; :managedBy :Representative/{assigned_representative_id} ; :account_status {account_status} ; :marketing_consent {marketing_consent} .
+source	SELECT * FROM customers
+
+mappingId	Product
+target	:Product/{product_id} a :Product ; :unit_price_ils {unit_price_ils} .
+source	SELECT * FROM products
+
+mappingId	PricingPlan
+target	:PricingPlan/{plan_id} a :PricingPlan ; :covers :Product/{covered_product_id} ; :valid_from {valid_from} ; :valid_to {valid_to} ; :monthly_fee_ils {monthly_fee_ils} ; :included_quantity {included_quantity} ; :overage_unit_price_ils {overage_unit_price_ils} ; :active {active} ; :terms_version {terms_version} .
+source	SELECT * FROM pricing_plans
+
+mappingId	CustomerProductAssignment
+target	:CustomerProductAssignment/{assignment_id} a :CustomerProductAssignment ; :holder :Customer/{customer_id} ; :assignedProduct :Product/{product_id} ; :onPlan :PricingPlan/{plan_id} ; :effective_from {effective_from} ; :effective_to {effective_to} ; :row_version {row_version} .
+source	SELECT * FROM customer_products
+
+mappingId	ServiceAction
+target	:ServiceAction/{purchase_id} a :ServiceAction ; :usedBy :Customer/{customer_id} ; :uses :Product/{product_id} ; :purchased_at {purchased_at} ; :quantity {quantity} .
+source	SELECT * FROM purchases
+
+mappingId	Bill
+target	:Bill/{billing_id} a :Bill ; :billedTo :Customer/{customer_id} ; :billedFor :Product/{product_id} ; :billing_period {billing_period} ; :total_charge_ils {total_charge_ils} .
+source	SELECT * FROM billing_history
+
+mappingId	ServiceCase
+target	:ServiceCase/{service_case_id} a :ServiceCase ; :openedBy :Customer/{customer_id} ; :opened_at {opened_at} ; :resolved_at {resolved_at} ; :requires_resolution_before_marketing {requires_resolution_before_marketing} .
+source	SELECT * FROM service_cases
+
+mappingId	RiskAssessment
+target	:RiskAssessment/{assessment_id} a :RiskAssessment ; :assesses :Customer/{customer_id} ; :risk_score {risk_score} ; :threshold {threshold} ; :as_of {as_of} ; :model_version {model_version} ; :feature_version {feature_version} .
+source	SELECT * FROM risk_scores
+
+mappingId	Offer
+target	:Offer/{offer_id}/{offer_version} a :Offer ; :offeredTo :Customer/{customer_id} ; :currentPlan :PricingPlan/{current_plan_id} ; :alternative :PricingPlan/{proposed_plan_id} ; :offer_version {offer_version} ; :status {status} .
+source	SELECT * FROM offers
+
+mappingId	HumanDecision
+target	:HumanDecision/{decision_id} a :HumanDecision ; :decides :Offer/{offer_id}/{offer_version} ; :decision {decision} ; :actor_id {actor_id} ; :decided_at {decided_at} .
+source	SELECT * FROM human_decisions
+
+mappingId	PlanChangeOrder
+target	:PlanChangeOrder/{change_order_id} a :PlanChangeOrder ; :implementsOffer :Offer/{offer_id}/{offer_version} ; :effective_at {effective_at} ; :status {status} .
+source	SELECT * FROM plan_change_orders
+
+mappingId	RetentionCase
+target	:RetentionCase/{retention_case_id} a :RetentionCase ; :concerns :Offer/{offer_id}/{offer_version} ; :owner :Representative/{assigned_retention_rep_id} ; :caseCustomer :Customer/{customer_id} ; :case_status {case_status} ; :follow_up_permission {follow_up_permission} ; :do_not_contact {do_not_contact} .
+source	SELECT * FROM retention_cases
+
+mappingId	Skill
+target	:Representative/{representative_id} a :RetentionRepresentative .
+source	SELECT representative_id FROM retention_representatives WHERE skill='RETENTION' AND active
+]]

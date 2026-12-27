@@ -1,0 +1,54 @@
+[
+  {
+    "decision_id": "DEC-0762b48d1b4f49d58657fe2b3ea6c1aa",
+    "offer_id": "OF-1994c2c66a2d41ad",
+    "offer_version": 1,
+    "actor_type": "CUSTOMER",
+    "actor_id": "C003",
+    "decision": "CUSTOMER_DECLINED",
+    "reason": null,
+    "decided_at": "2026-12-02 10:00:00+00:00",
+    "evidence_reference": "DEC-0762b48d1b4f49d58657fe2b3ea6c1aa",
+    "follow_up_permission": "UNKNOWN",
+    "do_not_contact": false
+  },
+  {
+    "decision_id": "DEC-0dac7b0320e54b588fbff60dec6e1cef",
+    "offer_id": "OF-a310357135b64a90",
+    "offer_version": 1,
+    "actor_type": "CUSTOMER",
+    "actor_id": "C001",
+    "decision": "CUSTOMER_ACCEPTED",
+    "reason": null,
+    "decided_at": "2026-12-02 10:00:00+00:00",
+    "evidence_reference": "DEC-0dac7b0320e54b588fbff60dec6e1cef",
+    "follow_up_permission": "UNKNOWN",
+    "do_not_contact": false
+  },
+  {
+    "decision_id": "DEC-3a34287aacee42399037c915c1df785f",
+    "offer_id": "OF-a310357135b64a90",
+    "offer_version": 1,
+    "actor_type": "REP",
+    "actor_id": "R001",
+    "decision": "REP_APPROVED",
+    "reason": null,
+    "decided_at": "2026-12-02 10:00:00+00:00",
+    "evidence_reference": "DEC-3a34287aacee42399037c915c1df785f",
+    "follow_up_permission": "UNKNOWN",
+    "do_not_contact": false
+  },
+  {
+    "decision_id": "DEC-3ae9c682695b416e8bc5e47384d88c4c",
+    "offer_id": "OF-1994c2c66a2d41ad",
+    "offer_version": 1,
+    "actor_type": "REP",
+    "actor_id": "R001",
+    "decision": "REP_APPROVED",
+    "reason": null,
+    "decided_at": "2026-12-02 10:00:00+00:00",
+    "evidence_reference": "DEC-3ae9c682695b416e8bc5e47384d88c4c",
+    "follow_up_permission": "UNKNOWN",
+    "do_not_contact": false
+  }
+]

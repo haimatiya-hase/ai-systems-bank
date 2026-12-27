@@ -1,0 +1,34 @@
+{
+  "features": [
+    "actions_last_month",
+    "actions_prev_month",
+    "charges_last_month_ils",
+    "charges_prev_month_ils",
+    "days_since_last_action",
+    "open_service_cases_at_cutoff"
+  ],
+  "seed": 42,
+  "model_version": "logit-v1",
+  "feature_version": "cube-v1",
+  "threshold": 0.29,
+  "dummy_threshold": 1.0,
+  "validation": {
+    "n": 240,
+    "prevalence": 0.2,
+    "confusion_tn_fp_fn_tp": [
+      150,
+      42,
+      21,
+      27
+    ],
+    "precision": 0.391304347826087,
+    "recall": 0.5625,
+    "average_precision": 0.3726978476141325
+  },
+  "objective": "minimize 3*FN + FP on validation; ties favor fewer reviews",
+  "train_n": 720,
+  "train_rate": 0.23055555555555557,
+  "python": "3.12.16",
+  "sklearn": "1.10.0",
+  "dataset_sha256": "4eb1dd5e76bdfcd015b6e774a08567f6005d28b6c596e64d9d89926e29a28f2e"
+}

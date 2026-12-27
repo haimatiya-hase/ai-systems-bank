@@ -1,0 +1,29 @@
+services:
+  analytics:
+    image: cubejs/cube:v1.8.39@sha256:86879980192b42d915ee85981137a77fb4757cee816e2159ab08d5f28be7b0f8
+    networks: [lake]
+    ports: ["127.0.0.1:54005:4000"]
+    environment:
+      CUBEJS_DB_TYPE: mysql
+      CUBEJS_DB_HOST: doris
+      CUBEJS_DB_PORT: '9030'
+      CUBEJS_DB_NAME: information_schema
+      CUBEJS_DB_USER: retention
+      CUBEJS_DB_PASS: ${READER_SECRET}
+      CUBEJS_DB_MYSQL_USE_NAMED_TIMEZONES: 'false'
+      CUBEJS_API_SECRET: ${CUBE_SECRET}
+      CUBEJS_SQL_USER: dashboard
+      CUBEJS_SQL_PASSWORD: ${DASH_KEY}
+      CUBEJS_PG_SQL_PORT: '15432'
+      CUBEJS_CACHE_AND_QUEUE_DRIVER: memory
+      CUBEJS_REFRESH_WORKER: 'false'
+      CUBEJS_TELEMETRY: 'false'
+      CUBEJS_DEV_MODE: 'false'
+      CUBEJS_DEFAULT_API_SCOPES: meta,data,sql
+    volumes:
+      - ./.private/models:/cube/conf/model:ro
+      - ./cube/lake.js:/cube/conf/cube.js:ro
+networks:
+  lake:
+    external: true
+    name: bank3_default

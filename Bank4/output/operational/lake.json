@@ -1,0 +1,43 @@
+{
+  "table": "b4_d76e62a3de1f",
+  "snapshot": 3453004332704407316,
+  "distinct": 658,
+  "first": 0,
+  "last": 658,
+  "job": "f865a95c59a10e319fffd00fd36f85bc",
+  "counts": [
+    {
+      "kind": "OFFER_CREATED",
+      "n": 2
+    },
+    {
+      "kind": "SERVICE_PURCHASE_RECORDED",
+      "n": 500
+    },
+    {
+      "kind": "CHANGE_SCHEDULED",
+      "n": 1
+    },
+    {
+      "kind": "BILL_CALCULATED",
+      "n": 90
+    },
+    {
+      "kind": "RETENTION_CASE_CREATED",
+      "n": 1
+    },
+    {
+      "kind": "CUSTOMER_DECLINED",
+      "n": 1
+    },
+    {
+      "kind": "CUSTOMER_ACCEPTED",
+      "n": 1
+    },
+    {
+      "kind": "REP_APPROVED",
+      "n": 2
+    }
+  ],
+  "at": "2026-12-27 14:09:54.934666+00:00"
+}

@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "branches": 2,
+    "service_representatives": 4,
+    "retention_representatives": 2,
+    "products": 3,
+    "pricing_plans": 5,
+    "customers": 10,
+    "customer_products": 30,
+    "purchases": 500,
+    "billing_history": 90,
+    "service_cases": 1,
+    "offers": 0,
+    "human_decisions": 0,
+    "plan_change_orders": 0,
+    "retention_cases": 0
+  },
+  "per_customer": [
+    {
+      "customer_id": "C001",
+      "n": 50
+    },
+    {
+      "customer_id": "C002",
+      "n": 50
+    },
+    {
+      "customer_id": "C003",
+      "n": 50
+    },
+    {
+      "customer_id": "C004",
+      "n": 50
+    },
+    {
+      "customer_id": "C005",
+      "n": 50
+    },
+    {
+      "customer_id": "C006",
+      "n": 50
+    },
+    {
+      "customer_id": "C007",
+      "n": 50
+    },
+    {
+      "customer_id": "C008",
+      "n": 50
+    },
+    {
+      "customer_id": "C009",
+      "n": 50
+    },
+    {
+      "customer_id": "C010",
+      "n": 50
+    }
+  ],
+  "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+  "cutoff": "2026-12-01 00:00:00+00:00"
+}

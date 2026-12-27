@@ -1,0 +1,71 @@
+{
+  "dataset_id": "assignment4-churn-training-synthetic-v1",
+  "synthetic": true,
+  "row_count": 1200,
+  "unique_historical_customers": 1200,
+  "file": "churn_training.csv",
+  "model_feature_columns": [
+    "actions_last_month",
+    "actions_prev_month",
+    "charges_last_month_ils",
+    "charges_prev_month_ils",
+    "days_since_last_action",
+    "open_service_cases_at_cutoff"
+  ],
+  "target_column": "account_closed_within_30d",
+  "excluded_from_model_features": [
+    "snapshot_id",
+    "historical_customer_id",
+    "as_of",
+    "feature_window_start",
+    "last_month_start",
+    "outcome_window_end",
+    "dataset_split",
+    "is_active_at_cutoff",
+    "followup_complete",
+    "account_closed_within_30d",
+    "closed_at"
+  ],
+  "target_definition": "Confirmed account closure in [as_of, as_of + 30 days). All customers were active at cutoff and have complete 30-day follow-up. Offer rejection, inactivity, nonresponse, and package cancellation are not the outcome.",
+  "feature_time_rule": "Activity/case events strictly before cutoff; a closed prior-month bill may be calculated at the cutoff. Use only information available at cutoff; do not join future closure or current status into historical features.",
+  "split_counts": {
+    "TRAIN": 720,
+    "VALIDATION": 240,
+    "TEST": 240
+  },
+  "split_as_of": {
+    "TRAIN": "2026-04-01T00:00:00Z",
+    "VALIDATION": "2026-06-01T00:00:00Z",
+    "TEST": "2026-08-01T00:00:00Z"
+  },
+  "validation_rule": "Fit preprocessing and estimator on TRAIN only; choose hyperparameters and decision threshold on VALIDATION; report TEST once with the fixed model/threshold. Each historical customer appears once, in one split.",
+  "training_tariff": {
+    "tariff_id": "TRAINING_FIXED_UNIT_FEES_V1",
+    "unit_fees_ils": [
+      8,
+      5,
+      12
+    ],
+    "pricing_mode": "PAY_PER_USE",
+    "description": "An independent fictional historical training tariff used to synthesize aggregate fees. It does not apply the operational September catalog retroactively; historical accounts are not linked to operational customer_products."
+  },
+  "demo_separation": "T0001–T1200 are historical synthetic training identities. C001–C010 are demonstration customers and have no supplied future labels. Do not mix the two populations as the same customers.",
+  "generation_note": "Teaching-only synthetic feature matrix and outcomes generated using a noisy latent rule. No model outputs are supplied. Performance measures learnability of this simulation and is not evidence of real-world churn prediction or retention benefit.",
+  "currency": "ILS",
+  "timezone": "UTC",
+  "complete_followup": true,
+  "semantic_feature_provenance": {
+    "implementation_requirement": "Students implement Cube semantic trays over the existing operational sources; the supplied training CSV is a preaggregated synthetic feature matrix, not a prebuilt Cube extraction.",
+    "trays": {
+      "CustomersTray": "Defines the eligible active customer population at the shared as_of snapshot. Historical eligibility must not use later account status.",
+      "UsageTray": "Aggregates actions_last_month, actions_prev_month and latest_service_action_at from SERVICE_UNIT events; days_since_last_action is derived against the same cutoff.",
+      "BillingTray": "Aggregates charges_last_month_ils and charges_prev_month_ils from completed monthly bills known at cutoff.",
+      "CustomerProductsTray": "Selects temporally valid customer-product-plan assignments for eligibility, cost comparison and explanation; its fields are not automatically model features.",
+      "ServiceTray": "Aggregates open_service_cases_at_cutoff using historical opened_at and resolved_at."
+    },
+    "join_rule": "Aggregate each tray separately to one row per customer_id and as_of, then join the aggregates. Do not join raw activity, invoices, service cases and plan assignments before aggregation: one-to-many fan-out would inflate counts and charges.",
+    "shared_snapshot": "Use the same as_of, feature definitions and source-data watermark for every tray. Persist a feature snapshot with versions/provenance; later data must not silently change an evaluated snapshot.",
+    "risk_output": "Persist model predictions separately with customer_id, as_of and model_version, then expose a RiskTray. Ontop links the persisted risk assessment with customer, usage, bill and valid-plan entities; a risk prediction is not an observed churn fact.",
+    "feature_scope": "Only the six model_feature_columns are inputs to the supplied training task. Customer-product and customer eligibility attributes support selection and explanation unless a separate feature-contract change and training/evaluation are performed."
+  }
+}

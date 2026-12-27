@@ -1,0 +1,389 @@
+{
+  "historical_ils": "4115.00",
+  "periods": [
+    {
+      "customer": "C001",
+      "product": "P01",
+      "period": "2026-12",
+      "bill": {
+        "assignment_id": "CP-C001-P01-001",
+        "quantity": 0,
+        "plan_id": "PAYG",
+        "total_charge_ils": "0.00"
+      },
+      "graph": {
+        "query": "profile",
+        "customer_id": "C001",
+        "branch_id": "B001",
+        "as_of": "2026-12-01T00:00:00+00:00",
+        "at": "2026-12-01T00:00:00+00:00",
+        "rows": [
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P01-001",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "2",
+            "bill": "https://bank4.example/Bill/BILL-C001-P01-2026-09",
+            "amount": "64.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P01-001",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "2",
+            "bill": "https://bank4.example/Bill/BILL-C001-P01-2026-10",
+            "amount": "64.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P01-001",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "2",
+            "bill": "https://bank4.example/Bill/BILL-C001-P01-2026-11",
+            "amount": "64.00",
+            "month": "2026-11"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P02-2026-09",
+            "amount": "20.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P02-2026-10",
+            "amount": "25.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P02-2026-11",
+            "amount": "20.00",
+            "month": "2026-11"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P03-2026-09",
+            "amount": "48.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P03-2026-10",
+            "amount": "48.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P03-2026-11",
+            "amount": "60.00",
+            "month": "2026-11"
+          }
+        ]
+      }
+    },
+    {
+      "customer": "C001",
+      "product": "P01",
+      "period": "2027-01",
+      "bill": {
+        "assignment_id": "CP-OF-a310357135b64a90",
+        "quantity": 0,
+        "plan_id": "TRANSFER8",
+        "total_charge_ils": "35.00"
+      },
+      "graph": {
+        "query": "profile",
+        "customer_id": "C001",
+        "branch_id": "B001",
+        "as_of": "2026-12-01T00:00:00+00:00",
+        "at": "2027-01-01T00:00:00+00:00",
+        "rows": [
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-OF-a310357135b64a90",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/TRANSFER8",
+            "version": "2",
+            "bill": "https://bank4.example/Bill/BILL-C001-P01-2026-09",
+            "amount": "64.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-OF-a310357135b64a90",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/TRANSFER8",
+            "version": "2",
+            "bill": "https://bank4.example/Bill/BILL-C001-P01-2026-10",
+            "amount": "64.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-OF-a310357135b64a90",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/TRANSFER8",
+            "version": "2",
+            "bill": "https://bank4.example/Bill/BILL-C001-P01-2026-11",
+            "amount": "64.00",
+            "month": "2026-11"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P02-2026-09",
+            "amount": "20.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P02-2026-10",
+            "amount": "25.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P02-2026-11",
+            "amount": "20.00",
+            "month": "2026-11"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P03-2026-09",
+            "amount": "48.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P03-2026-10",
+            "amount": "48.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C001-logit-v1-20261201",
+            "score": "0.09562162434128735",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C001-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C001-P03-2026-11",
+            "amount": "60.00",
+            "month": "2026-11"
+          }
+        ]
+      }
+    },
+    {
+      "customer": "C003",
+      "product": "P02",
+      "period": "2027-01",
+      "bill": {
+        "assignment_id": "CP-C003-P02-001",
+        "quantity": 0,
+        "plan_id": "PAYG",
+        "total_charge_ils": "0.00"
+      },
+      "graph": {
+        "query": "profile",
+        "customer_id": "C003",
+        "branch_id": "B001",
+        "as_of": "2026-12-01T00:00:00+00:00",
+        "at": "2027-01-01T00:00:00+00:00",
+        "rows": [
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P01-001",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P01-2026-09",
+            "amount": "8.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P01-001",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P01-2026-10",
+            "amount": "16.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P01-001",
+            "product": "https://bank4.example/Product/P01",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P01-2026-11",
+            "amount": "16.00",
+            "month": "2026-11"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P02-2026-09",
+            "amount": "60.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P02-2026-10",
+            "amount": "60.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P02-001",
+            "product": "https://bank4.example/Product/P02",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P02-2026-11",
+            "amount": "60.00",
+            "month": "2026-11"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P03-2026-09",
+            "amount": "36.00",
+            "month": "2026-09"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P03-2026-10",
+            "amount": "36.00",
+            "month": "2026-10"
+          },
+          {
+            "assessment": "https://bank4.example/RiskAssessment/risk-C003-logit-v1-20261201",
+            "score": "0.1059367677885586",
+            "threshold": "0.29",
+            "assignment": "https://bank4.example/CustomerProductAssignment/CP-C003-P03-001",
+            "product": "https://bank4.example/Product/P03",
+            "plan": "https://bank4.example/PricingPlan/PAYG",
+            "version": "1",
+            "bill": "https://bank4.example/Bill/BILL-C003-P03-2026-11",
+            "amount": "36.00",
+            "month": "2026-11"
+          }
+        ]
+      }
+    }
+  ]
+}

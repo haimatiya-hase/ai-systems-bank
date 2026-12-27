@@ -1,0 +1,9 @@
+{
+  "offer_id": "OF-1994c2c66a2d41ad",
+  "offer_version": 1,
+  "status": "AWAITING_CUSTOMER",
+  "role_user": "R001",
+  "decision": "REP_APPROVED",
+  "recorded_utc": "2026-12-27T14:03:58.214532+00:00",
+  "method": "Explicit user role-play decision in chat, entered by assistant through authenticated Gradio client. Synthetic account."
+}

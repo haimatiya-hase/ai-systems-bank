@@ -1,0 +1,107 @@
+{
+  "query": {
+    "dimensions": [
+      "CustomerProductsTray.customer_id",
+      "CustomerProductsTray.as_of",
+      "CustomerProductsTray.version",
+      "CustomerProductsTray.loaded_at",
+      "CustomerProductsTray.active_plans"
+    ],
+    "measures": [
+      "CustomerProductsTray.products",
+      "CustomerProductsTray.source_rows"
+    ]
+  },
+  "data": [
+    {
+      "source_rows": "1",
+      "active_plans": "CP-C001-P01-001:PAYG,CP-C001-P02-001:PAYG,CP-C001-P03-001:PAYG",
+      "as_of": "2026-12-01T00:00:00.000",
+      "products": "3",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "customer_id": "C001",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab"
+    },
+    {
+      "products": "3",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "as_of": "2026-12-01T00:00:00.000",
+      "source_rows": "1",
+      "customer_id": "C008",
+      "active_plans": "CP-C008-P01-001:PAYG,CP-C008-P02-001:PAYG,CP-C008-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab"
+    },
+    {
+      "customer_id": "C005",
+      "active_plans": "CP-C005-P01-001:PAYG,CP-C005-P02-001:PAYG,CP-C005-P03-001:PAYG",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "products": "3",
+      "source_rows": "1"
+    },
+    {
+      "source_rows": "1",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "as_of": "2026-12-01T00:00:00.000",
+      "customer_id": "C004",
+      "active_plans": "CP-C004-P01-001:PAYG,CP-C004-P02-001:PAYG,CP-C004-P03-001:PAYG",
+      "products": "3",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab"
+    },
+    {
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1",
+      "active_plans": "CP-C003-P01-001:PAYG,CP-C003-P02-001:PAYG,CP-C003-P03-001:PAYG",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "customer_id": "C003",
+      "products": "3"
+    },
+    {
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "active_plans": "CP-C009-P01-001:PAYG,CP-C009-P02-001:PAYG,CP-C009-P03-001:PAYG",
+      "products": "3",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "as_of": "2026-12-01T00:00:00.000",
+      "source_rows": "1",
+      "customer_id": "C009"
+    },
+    {
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "active_plans": "CP-C006-P01-001:PAYG,CP-C006-P02-001:PAYG,CP-C006-P03-001:PAYG",
+      "as_of": "2026-12-01T00:00:00.000",
+      "source_rows": "1",
+      "products": "3",
+      "customer_id": "C006"
+    },
+    {
+      "active_plans": "CP-C007-P01-001:PAYG,CP-C007-P02-001:PAYG,CP-C007-P03-001:PAYG",
+      "customer_id": "C007",
+      "as_of": "2026-12-01T00:00:00.000",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "products": "3",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "source_rows": "1"
+    },
+    {
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "customer_id": "C002",
+      "source_rows": "1",
+      "as_of": "2026-12-01T00:00:00.000",
+      "active_plans": "CP-C002-P01-001:PAYG,CP-C002-P02-001:PAYG,CP-C002-P03-001:PAYG",
+      "products": "3",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    },
+    {
+      "active_plans": "CP-C010-P01-001:PAYG,CP-C010-P02-001:PAYG,CP-C010-P03-001:PAYG",
+      "source_rows": "1",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "loaded_at": "2026-12-27T13:36:03.778",
+      "customer_id": "C010",
+      "products": "3",
+      "as_of": "2026-12-01T00:00:00.000"
+    }
+  ]
+}

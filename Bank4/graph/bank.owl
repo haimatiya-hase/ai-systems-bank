@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://bank4.example/included_quantity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/covers">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/PricingPlan"/>
+    <rdfs:range rdf:resource="https://bank4.example/Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Customer"/>
+    <rdfs:range rdf:resource="https://bank4.example/Branch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/Offer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/status">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/Product">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/effective_at">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/concerns">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/RetentionCase"/>
+    <rdfs:range rdf:resource="https://bank4.example/Offer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/PricingPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/openedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/ServiceCase"/>
+    <rdfs:range rdf:resource="https://bank4.example/Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/assignedProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/CustomerProductAssignment"/>
+    <rdfs:range rdf:resource="https://bank4.example/Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/RetentionRepresentative">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://bank4.example/Representative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/alternative">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Offer"/>
+    <rdfs:range rdf:resource="https://bank4.example/PricingPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/ServiceAction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/billing_period">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/onPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/CustomerProductAssignment"/>
+    <rdfs:range rdf:resource="https://bank4.example/PricingPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/model_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/total_charge_ils">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/usedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/ServiceAction"/>
+    <rdfs:range rdf:resource="https://bank4.example/Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/case_status">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/risk_score">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/valid_to">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/uses">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/ServiceAction"/>
+    <rdfs:range rdf:resource="https://bank4.example/Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/worksAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Representative"/>
+    <rdfs:range rdf:resource="https://bank4.example/Branch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/Branch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/decided_at">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/caseCustomer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/RetentionCase"/>
+    <rdfs:range rdf:resource="https://bank4.example/Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/assesses">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/RiskAssessment"/>
+    <rdfs:range rdf:resource="https://bank4.example/Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/billedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Bill"/>
+    <rdfs:range rdf:resource="https://bank4.example/Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/decides">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/HumanDecision"/>
+    <rdfs:range rdf:resource="https://bank4.example/Offer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/offer_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/effective_from">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/Employee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/billedFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Bill"/>
+    <rdfs:range rdf:resource="https://bank4.example/Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/implementsOffer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/PlanChangeOrder"/>
+    <rdfs:range rdf:resource="https://bank4.example/Offer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/offeredTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Offer"/>
+    <rdfs:range rdf:resource="https://bank4.example/Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/requires_resolution_before_marketing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/HumanDecision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/owner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/RetentionCase"/>
+    <rdfs:range rdf:resource="https://bank4.example/Representative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/feature_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/PlanChangeOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/account_status">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/marketing_consent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/actor_id">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/Representative">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://bank4.example/Employee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/overage_unit_price_ils">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/currentPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Offer"/>
+    <rdfs:range rdf:resource="https://bank4.example/PricingPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/Bill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/row_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/threshold">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/CustomerProductAssignment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/terms_version">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/active">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/follow_up_permission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/holder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/CustomerProductAssignment"/>
+    <rdfs:range rdf:resource="https://bank4.example/Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/opened_at">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/purchased_at">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/resolved_at">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/quantity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/managedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://bank4.example/Customer"/>
+    <rdfs:range rdf:resource="https://bank4.example/Representative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/as_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/valid_from">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/do_not_contact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/RiskAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/RetentionCase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/decision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/monthly_fee_ils">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/effective_to">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/ServiceCase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/Customer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://bank4.example/unit_price_ils">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+</rdf:RDF>

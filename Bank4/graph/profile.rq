@@ -1,0 +1,10 @@
+SELECT ?assessment ?score ?threshold ?assignment ?product ?plan ?version ?bill ?amount ?month WHERE {
+  @C :belongsTo @B .
+  ?assessment :assesses @C ; :risk_score ?score ; :threshold ?threshold ; :as_of ?cutoff .
+  FILTER(?cutoff = @CUT)
+  ?assignment :holder @C ; :assignedProduct ?product ; :onPlan ?plan ; :effective_from ?start ; :row_version ?version .
+  OPTIONAL { ?assignment :effective_to ?end }
+  FILTER(?start <= @AT && (!bound(?end) || @AT < ?end))
+  ?bill :billedTo @C ; :billedFor ?product ; :billing_period ?month ; :total_charge_ils ?amount .
+  FILTER(?month < "2026-12")
+} ORDER BY ?product ?month

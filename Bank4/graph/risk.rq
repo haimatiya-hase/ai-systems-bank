@@ -1,0 +1,13 @@
+SELECT ?customer ?risk ?score ?limit ?assignment ?plan ?product ?bill ?amount ?actions WHERE {
+  ?customer :belongsTo @B . FILTER(?customer = @C)
+  ?risk :assesses ?customer ; :risk_score ?score ; :threshold ?limit ; :as_of ?cutoff .
+  FILTER(?score >= ?limit && ?cutoff = @CUT)
+  ?assignment :holder ?customer ; :assignedProduct ?product ; :onPlan ?plan ; :effective_from ?start .
+  OPTIONAL { ?assignment :effective_to ?end }
+  FILTER(?start <= @AT && (!bound(?end) || @AT < ?end))
+  ?bill :billedTo ?customer ; :billedFor ?product ; :billing_period "2026-11" ; :total_charge_ils ?amount .
+  { SELECT ?product (SUM(?n) AS ?actions) WHERE {
+    ?event :usedBy @C ; :uses ?product ; :quantity ?n ; :purchased_at ?t .
+    FILTER(?t >= "2026-11-01T00:00:00Z"^^xsd:dateTime && ?t < @CUT)
+  } GROUP BY ?product }
+}

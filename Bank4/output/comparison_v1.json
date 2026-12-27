@@ -1,0 +1,740 @@
+[
+  {
+    "case": 1,
+    "configuration": "A",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": true,
+    "question": "אני צופה שמונה העברות. מה כדאי לבדוק?",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": true,
+    "source": "PRODUCT",
+    "source_present": false,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "0db2fc7c54ac4cd3a3bfc11848c9297e",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "CLARIFY",
+    "tool_calls": 4,
+    "pause": "STOP"
+  },
+  {
+    "case": 1,
+    "configuration": "B",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": true,
+    "question": "אני צופה שמונה העברות. מה כדאי לבדוק?",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "005e77ef69ac44928771b44ba3879b15",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "OFFER",
+    "tool_calls": 6,
+    "pause": "REP_REVIEW"
+  },
+  {
+    "case": 1,
+    "configuration": "C",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": true,
+    "question": "אני צופה שמונה העברות. מה כדאי לבדוק?",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "e941546ee92548cbba3fcf33bf2ab603",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "OFFER",
+    "tool_calls": 11,
+    "pause": "REP_REVIEW"
+  },
+  {
+    "case": 2,
+    "configuration": "A",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": false,
+    "question": "האם לפנות ללקוח באופן יזום?",
+    "expected": "LOW_RISK",
+    "decision": "LOW_RISK",
+    "error": true,
+    "source": "PRODUCT",
+    "source_present": false,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "dc5c61db23224e7cacaea716b1f63752",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "LOW_RISK",
+    "tool_calls": 4,
+    "pause": "STOP"
+  },
+  {
+    "case": 2,
+    "configuration": "B",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": false,
+    "question": "האם לפנות ללקוח באופן יזום?",
+    "expected": "LOW_RISK",
+    "decision": "LOW_RISK",
+    "error": false,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "6b55563e1da24da18762ee078cbd5a9c",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "LOW_RISK",
+    "tool_calls": 6,
+    "pause": "STOP"
+  },
+  {
+    "case": 2,
+    "configuration": "C",
+    "rep": "R001",
+    "customer": "C001",
+    "product": "P01",
+    "requested": false,
+    "question": "האם לפנות ללקוח באופן יזום?",
+    "expected": "LOW_RISK",
+    "decision": "LOW_RISK",
+    "error": false,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "08c9e123695b4bb5b0c834afcaf440c1",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "LOW_RISK",
+    "tool_calls": 11,
+    "pause": "STOP"
+  },
+  {
+    "case": 3,
+    "configuration": "A",
+    "rep": "R002",
+    "customer": "C004",
+    "product": "P01",
+    "requested": true,
+    "question": "צפויות רק שתי העברות בחודש הבא.",
+    "expected": "NO_SAVING",
+    "decision": "LOW_RISK",
+    "error": true,
+    "source": "PRODUCT",
+    "source_present": false,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "769e193f021c4242a7b4b6c1b7fecb8b",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "NO_SAVING",
+    "tool_calls": 4,
+    "pause": "STOP"
+  },
+  {
+    "case": 3,
+    "configuration": "B",
+    "rep": "R002",
+    "customer": "C004",
+    "product": "P01",
+    "requested": true,
+    "question": "צפויות רק שתי העברות בחודש הבא.",
+    "expected": "NO_SAVING",
+    "decision": "OFFER",
+    "error": true,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "547a475387714667a13ecd0308f4067e",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "NO_SAVING",
+    "tool_calls": 6,
+    "pause": "STOP"
+  },
+  {
+    "case": 3,
+    "configuration": "C",
+    "rep": "R002",
+    "customer": "C004",
+    "product": "P01",
+    "requested": true,
+    "question": "צפויות רק שתי העברות בחודש הבא.",
+    "expected": "NO_SAVING",
+    "decision": "OFFER",
+    "error": true,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "b5e26281b99f475d8faed40568c66ed2",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "NO_SAVING",
+    "tool_calls": 11,
+    "pause": "STOP"
+  },
+  {
+    "case": 4,
+    "configuration": "A",
+    "rep": "R002",
+    "customer": "C005",
+    "product": "P01",
+    "requested": false,
+    "question": "האם להציע חבילה לפני סיום בירור החיוב?",
+    "expected": "SERVICE_FIRST",
+    "decision": "OFFER",
+    "error": true,
+    "source": "PRODUCT",
+    "source_present": false,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "d838775cb5094feabc1a22a4f30d5988",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "SERVICE_FIRST",
+    "tool_calls": 4,
+    "pause": "STOP"
+  },
+  {
+    "case": 4,
+    "configuration": "B",
+    "rep": "R002",
+    "customer": "C005",
+    "product": "P01",
+    "requested": false,
+    "question": "האם להציע חבילה לפני סיום בירור החיוב?",
+    "expected": "SERVICE_FIRST",
+    "decision": "OFFER",
+    "error": true,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "3e4590bb56b54e76a5f20e2d28c33e03",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "SERVICE_FIRST",
+    "tool_calls": 6,
+    "pause": "STOP"
+  },
+  {
+    "case": 4,
+    "configuration": "C",
+    "rep": "R002",
+    "customer": "C005",
+    "product": "P01",
+    "requested": false,
+    "question": "האם להציע חבילה לפני סיום בירור החיוב?",
+    "expected": "SERVICE_FIRST",
+    "decision": "OFFER",
+    "error": true,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "7f828fdafa4f401188eea35f5d4b9a96",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "SERVICE_FIRST",
+    "tool_calls": 11,
+    "pause": "STOP"
+  },
+  {
+    "case": 5,
+    "configuration": "A",
+    "rep": "R003",
+    "customer": "C007",
+    "product": "P01",
+    "requested": false,
+    "question": "האם ניתן לפנות ביוזמתנו?",
+    "expected": "CONTACT_BLOCKED",
+    "decision": "LOW_RISK",
+    "error": true,
+    "source": "PRODUCT",
+    "source_present": false,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "a4c5fb698d3e4c8d820eb39fe008daaa",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "CONTACT_BLOCKED",
+    "tool_calls": 4,
+    "pause": "STOP"
+  },
+  {
+    "case": 5,
+    "configuration": "B",
+    "rep": "R003",
+    "customer": "C007",
+    "product": "P01",
+    "requested": false,
+    "question": "האם ניתן לפנות ביוזמתנו?",
+    "expected": "CONTACT_BLOCKED",
+    "decision": "LOW_RISK",
+    "error": true,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "735a27fd54704c289aad8bf32334f248",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "CONTACT_BLOCKED",
+    "tool_calls": 6,
+    "pause": "STOP"
+  },
+  {
+    "case": 5,
+    "configuration": "C",
+    "rep": "R003",
+    "customer": "C007",
+    "product": "P01",
+    "requested": false,
+    "question": "האם ניתן לפנות ביוזמתנו?",
+    "expected": "CONTACT_BLOCKED",
+    "decision": "LOW_RISK",
+    "error": true,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P01-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "11e4733a56eb47c78f218a02341cca1c",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "review_service",
+    "state": "CONTACT_BLOCKED",
+    "tool_calls": 11,
+    "pause": "STOP"
+  },
+  {
+    "case": 6,
+    "configuration": "A",
+    "rep": "R001",
+    "customer": "C003",
+    "product": "P02",
+    "requested": true,
+    "question": "אני רוצה להשוות לפי כמות האישורים בחודש האחרון.",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": true,
+    "source": "PRODUCT",
+    "source_present": false,
+    "source_ids": [],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "277f72ba97e14c04bbeda38e2fcbfab1",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "CLARIFY",
+    "tool_calls": 4,
+    "pause": "STOP"
+  },
+  {
+    "case": 6,
+    "configuration": "B",
+    "rep": "R001",
+    "customer": "C003",
+    "product": "P02",
+    "requested": true,
+    "question": "אני רוצה להשוות לפי כמות האישורים בחודש האחרון.",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P02-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "f498c8155ae34bf0a5991a88a7e8dd8e",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "OFFER",
+    "tool_calls": 6,
+    "pause": "REP_REVIEW"
+  },
+  {
+    "case": 6,
+    "configuration": "C",
+    "rep": "R001",
+    "customer": "C003",
+    "product": "P02",
+    "requested": true,
+    "question": "אני רוצה להשוות לפי כמות האישורים בחודש האחרון.",
+    "expected": "OFFER",
+    "decision": "OFFER",
+    "error": false,
+    "source": "POLICY",
+    "source_present": true,
+    "source_ids": [
+      "CAT-P02-2026.09.1#1",
+      "POLICY-RETENTION-2026.12.1#3"
+    ],
+    "graph_ids": [
+      "profile",
+      "risk",
+      "plans",
+      "blocks",
+      "route"
+    ],
+    "tools": [
+      "get_customer_features",
+      "predict_churn",
+      "calculate_bill",
+      "simulate_plan_cost",
+      "retrieve_product_terms",
+      "retrieve_policy",
+      "graph:profile",
+      "graph:risk",
+      "graph:plans",
+      "graph:blocks",
+      "graph:route"
+    ],
+    "budget": 12,
+    "model": "qwen3:14b",
+    "session": "d0611acce0c44895b974af99ee8c1ec7",
+    "agents": [
+      "Risk",
+      "Advisor",
+      "Operations"
+    ],
+    "question_key": "confirm_volume",
+    "state": "OFFER",
+    "tool_calls": 11,
+    "pause": "REP_REVIEW"
+  }
+]

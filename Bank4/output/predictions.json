@@ -1,0 +1,272 @@
+[
+  {
+    "customer_id": "C001",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 144.0,
+      "charges_prev_month_ils": 137.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.09562162434128735,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C001-P01-001:PAYG,CP-C001-P02-001:PAYG,CP-C001-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C002",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 146.0,
+      "charges_prev_month_ils": 139.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.09500493987191906,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C002-P01-001:PAYG,CP-C002-P02-001:PAYG,CP-C002-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C003",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 112.0,
+      "charges_prev_month_ils": 112.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.1059367677885586,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C003-P01-001:PAYG,CP-C003-P02-001:PAYG,CP-C003-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C004",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 144.0,
+      "charges_prev_month_ils": 137.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.09562162434128735,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C004-P01-001:PAYG,CP-C004-P02-001:PAYG,CP-C004-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C005",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 138.0,
+      "charges_prev_month_ils": 145.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 1.0
+    },
+    "score": 0.1922010827841939,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C005-P01-001:PAYG,CP-C005-P02-001:PAYG,CP-C005-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C006",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 141.0,
+      "charges_prev_month_ils": 141.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.096508589210256,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C006-P01-001:PAYG,CP-C006-P02-001:PAYG,CP-C006-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C007",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 140.0,
+      "charges_prev_month_ils": 140.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.09682083698278109,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C007-P01-001:PAYG,CP-C007-P02-001:PAYG,CP-C007-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C008",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 171.0,
+      "charges_prev_month_ils": 171.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.08755098142002672,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C008-P01-001:PAYG,CP-C008-P02-001:PAYG,CP-C008-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C009",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 139.0,
+      "charges_prev_month_ils": 136.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.09715328392518924,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C009-P01-001:PAYG,CP-C009-P02-001:PAYG,CP-C009-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  },
+  {
+    "customer_id": "C010",
+    "features": {
+      "actions_last_month": 17.0,
+      "actions_prev_month": 17.0,
+      "charges_last_month_ils": 135.0,
+      "charges_prev_month_ils": 131.0,
+      "days_since_last_action": 1.0,
+      "open_service_cases_at_cutoff": 0.0
+    },
+    "score": 0.09842166710887419,
+    "flagged": false,
+    "threshold": 0.29,
+    "evidence": {
+      "trays": [
+        "CustomersTray",
+        "UsageTray",
+        "BillingTray",
+        "CustomerProductsTray",
+        "ServiceTray"
+      ],
+      "plans": "CP-C010-P01-001:PAYG,CP-C010-P02-001:PAYG,CP-C010-P03-001:PAYG",
+      "version": "7d9edfa8863498e85759c466434dee06fbbda7242ae44231244b88e85a1751ab",
+      "as_of": "2026-12-01T00:00:00.000",
+      "loaded_at": "2026-12-27T13:36:03.778"
+    }
+  }
+]

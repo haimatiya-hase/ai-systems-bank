@@ -1,0 +1,106 @@
+{
+  "manifest_version": "1.0.0",
+  "synthetic": true,
+  "as_of": "2026-12-01T00:00:00Z",
+  "current_catalog_version": "2026.09.1",
+  "current_terms_version": "2026.09.1",
+  "validity_dates_are_inclusive": true,
+  "default_index_rule": "Index only current documents with include_in_current_index=true whose validity contains the requested date.",
+  "structured_sources": [
+    "../products.csv",
+    "../pricing_plans.csv"
+  ],
+  "documents": [
+    {
+      "document_id": "CAT-P01-2026.09.1",
+      "path": "current/P01_digital_transfer.md",
+      "document_type": "PRODUCT",
+      "product_id": "P01",
+      "plan_ids": [
+        "PAYG",
+        "TRANSFER8",
+        "TRANSFER20"
+      ],
+      "catalog_version": "2026.09.1",
+      "terms_version": "2026.09.1",
+      "valid_from": "2026-09-01",
+      "valid_to": "2027-08-31",
+      "status": "current",
+      "include_in_current_index": true,
+      "sha256": "64b50aa25b4a7755f217b69212065ec02b4a1e2330fe7750d1ed3ed15a540b1f"
+    },
+    {
+      "document_id": "CAT-P02-2026.09.1",
+      "path": "current/P02_digital_certificate.md",
+      "document_type": "PRODUCT",
+      "product_id": "P02",
+      "plan_ids": [
+        "PAYG",
+        "DOC10"
+      ],
+      "catalog_version": "2026.09.1",
+      "terms_version": "2026.09.1",
+      "valid_from": "2026-09-01",
+      "valid_to": "2027-08-31",
+      "status": "current",
+      "include_in_current_index": true,
+      "sha256": "f45add88fe2fbe392b652e951ce86dce24e6e6db01fa15d60fa520ad1a3562d0"
+    },
+    {
+      "document_id": "CAT-P03-2026.09.1",
+      "path": "current/P03_representative_service.md",
+      "document_type": "PRODUCT",
+      "product_id": "P03",
+      "plan_ids": [
+        "PAYG",
+        "ASSIST4"
+      ],
+      "catalog_version": "2026.09.1",
+      "terms_version": "2026.09.1",
+      "valid_from": "2026-09-01",
+      "valid_to": "2027-08-31",
+      "status": "current",
+      "include_in_current_index": true,
+      "sha256": "61897aeed9ee16fb398f2417a5052ae82d9f5a6a651e5dc61700251f5fd506d1"
+    },
+    {
+      "document_id": "POLICY-RETENTION-2026.12.1",
+      "path": "current/POLICY_consent_and_service.md",
+      "document_type": "POLICY",
+      "product_id": null,
+      "plan_ids": [
+        "PAYG",
+        "TRANSFER8",
+        "TRANSFER20",
+        "DOC10",
+        "ASSIST4"
+      ],
+      "catalog_version": "2026.09.1",
+      "terms_version": "2026.09.1",
+      "valid_from": "2026-12-01",
+      "valid_to": "2027-08-31",
+      "status": "current",
+      "include_in_current_index": true,
+      "sha256": "f0cbba9dce7c0ba8875ff5f6778f0480214e98b8e0420962b6ebf38c4f8ef4b3",
+      "policy_version": "2026.12.1"
+    },
+    {
+      "document_id": "CAT-P01-2026.01.1",
+      "path": "archive/P01_digital_transfer_2026_01_ARCHIVED.md",
+      "document_type": "PRODUCT",
+      "product_id": "P01",
+      "plan_ids": [
+        "PAYG",
+        "TRANSFER8"
+      ],
+      "catalog_version": "2026.01.1",
+      "terms_version": "2026.01.1",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-08-31",
+      "status": "archived",
+      "include_in_current_index": false,
+      "sha256": "54e9c8ad0a40be668fd68577952c1235bfeff7b967bd5cbee45df5bed5387d3b"
+    }
+  ],
+  "current_policy_version": "2026.12.1"
+}
