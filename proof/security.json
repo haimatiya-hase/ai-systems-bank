@@ -1,0 +1,62 @@
+{
+  "concurrent": [
+    [
+      {
+        "Customers.customer_id": "T01C1011",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1011"
+      },
+      {
+        "Customers.customer_id": "T01C1012",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1012"
+      }
+    ],
+    [
+      {
+        "Customers.customer_id": "T01C2021",
+        "Customers.branch_id": "202",
+        "Customers.representative_id": "R2021"
+      },
+      {
+        "Customers.customer_id": "T01C2022",
+        "Customers.branch_id": "202",
+        "Customers.representative_id": "R2022"
+      }
+    ],
+    [
+      {
+        "Customers.customer_id": "T01C1011",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1011"
+      },
+      {
+        "Customers.customer_id": "T01C1012",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1012"
+      }
+    ],
+    [
+      {
+        "Customers.customer_id": "T01C2021",
+        "Customers.branch_id": "202",
+        "Customers.representative_id": "R2021"
+      },
+      {
+        "Customers.customer_id": "T01C2022",
+        "Customers.branch_id": "202",
+        "Customers.representative_id": "R2022"
+      }
+    ]
+  ],
+  "denials": {
+    "missing": 403,
+    "expired": 403,
+    "invalid": 403,
+    "viewer": 500
+  },
+  "viewer": [
+    "TeamLeague"
+  ],
+  "foreign_branch": []
+}

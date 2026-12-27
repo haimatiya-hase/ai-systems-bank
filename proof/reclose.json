@@ -1,0 +1,26 @@
+{
+  "name": "reclose",
+  "before": {
+    "audit": 6952181353545783987,
+    "service_log": 1098752498414267503,
+    "allocation": 338327567421398532,
+    "assessments": 741699136657091129
+  },
+  "after": {
+    "audit": 4121933733874573263,
+    "service_log": 2960004300791696189,
+    "allocation": 338327567421398532,
+    "assessments": 741699136657091129
+  },
+  "count": 204,
+  "table": "service_log",
+  "seconds": 13.903912500012666,
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 33,
+    "in_progress": 0,
+    "completed": 33,
+    "failed": 0
+  }
+}

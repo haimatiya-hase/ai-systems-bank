@@ -1,0 +1,20 @@
+{
+  "name": "resolve",
+  "after": {
+    "audit": 6952181353545783987,
+    "service_log": 1098752498414267503,
+    "allocation": 338327567421398532,
+    "assessments": 741699136657091129
+  },
+  "count": 203,
+  "table": "service_log",
+  "resumed": true,
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 32,
+    "in_progress": 0,
+    "completed": 32,
+    "failed": 0
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "scope": "Synthetic local demonstration. No official approval or hosted OpenAI call.",
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "snapshots": {
+    "audit": 7523619628367384038,
+    "service_log": 2960004300791696189,
+    "allocation": 338327567421398532,
+    "assessments": 8389640946391431142
+  },
+  "offset_files": [
+    "proof/correction_offsets.json",
+    "proof/draft_offsets.json",
+    "proof/invalid_offsets.json",
+    "proof/new_closure_offsets.json",
+    "proof/note_offsets.json",
+    "proof/one_grades_offsets.json",
+    "proof/one_services_offsets.json",
+    "proof/reclose_offsets.json",
+    "proof/reopen_offsets.json",
+    "proof/replay_offsets.json",
+    "proof/resolve_offsets.json",
+    "proof/restore_offsets.json",
+    "proof/revocation_offsets.json",
+    "proof/two_grades_offsets.json",
+    "proof/two_services_offsets.json"
+  ],
+  "checks": [
+    {
+      "id": 1,
+      "input": "Duplicate open via Kafka",
+      "expected": [
+        1,
+        true
+      ],
+      "actual": [
+        1,
+        true
+      ],
+      "evidence": [
+        "proof/invalid_results.json",
+        "proof/unchanged.json",
+        "proof/round2.json",
+        "proof/invalid_inputs.json"
+      ]
+    },
+    {
+      "id": 2,
+      "input": "second_service",
+      "expected": 1,
+      "actual": 1,
+      "evidence": [
+        "proof/invalid_inputs.json",
+        "proof/invalid_results.json"
+      ]
+    },
+    {
+      "id": 3,
+      "input": "old_or_gap",
+      "expected": 1,
+      "actual": 1,
+      "evidence": [
+        "proof/invalid_inputs.json",
+        "proof/invalid_results.json"
+      ]
+    },
+    {
+      "id": 4,
+      "input": "mismatch_representative_id",
+      "expected": 1,
+      "actual": 1,
+      "evidence": [
+        "proof/invalid_inputs.json",
+        "proof/invalid_results.json"
+      ]
+    },
+    {
+      "id": 5,
+      "input": "Q 87.5, C 75, S 100, D 100",
+      "expected": 88.75,
+      "actual": 88.75,
+      "evidence": [
+        "proof/boundaries.json"
+      ]
+    },
+    {
+      "id": 6,
+      "input": "600000,900000,900001 ms against 10 minutes",
+      "expected": [
+        100,
+        50,
+        0
+      ],
+      "actual": [
+        100,
+        50,
+        0
+      ],
+      "evidence": [
+        "proof/boundaries.json"
+      ]
+    },
+    {
+      "id": 7,
+      "input": "10 x 95 of 20",
+      "expected": [
+        47.5,
+        0.5
+      ],
+      "actual": [
+        47.5,
+        0.5
+      ],
+      "evidence": [
+        "proof/round1.json"
+      ]
+    },
+    {
+      "id": 8,
+      "input": "Additional note without changed closure",
+      "expected": [
+        95
+      ],
+      "actual": [
+        95.0
+      ],
+      "evidence": [
+        "proof/note_check.json"
+      ]
+    },
+    {
+      "id": 9,
+      "input": "Draft, approval, cancellation",
+      "expected": [
+        [
+          95
+        ],
+        [
+          100
+        ],
+        []
+      ],
+      "actual": [
+        [
+          95.0
+        ],
+        [
+          100.0
+        ],
+        []
+      ],
+      "evidence": [
+        "proof/draft_check.json",
+        "proof/correction_check.json",
+        "proof/revocation_check.json"
+      ]
+    },
+    {
+      "id": 10,
+      "input": "Concurrent repeated manager queries",
+      "expected": [
+        "101",
+        "202",
+        "101",
+        "202"
+      ],
+      "actual": [
+        "101",
+        "202",
+        "101",
+        "202"
+      ],
+      "evidence": [
+        "proof/security.json",
+        "proof/chat.json"
+      ]
+    },
+    {
+      "id": 11,
+      "input": "Missing, expired, invalid JWT",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "proof/security.json"
+      ]
+    },
+    {
+      "id": 12,
+      "input": "Foreign branch and impersonation",
+      "expected": [
+        [],
+        true,
+        true
+      ],
+      "actual": [
+        [],
+        true,
+        true
+      ],
+      "evidence": [
+        "proof/security.json",
+        "proof/chat.json"
+      ]
+    },
+    {
+      "id": 13,
+      "input": "Direct API self-approval, manager change, manager write",
+      "expected": 3,
+      "actual": 3,
+      "evidence": [
+        "proof/ui.json"
+      ]
+    },
+    {
+      "id": 14,
+      "input": "Viewer attempts to read customers",
+      "expected": [
+        [
+          "TeamLeague"
+        ],
+        true,
+        true
+      ],
+      "actual": [
+        [
+          "TeamLeague"
+        ],
+        true,
+        true
+      ],
+      "evidence": [
+        "proof/security.json",
+        "proof/restricted.json"
+      ]
+    },
+    {
+      "id": 15,
+      "input": "Round 2 without reset",
+      "expected": [
+        [
+          95,
+          92.5,
+          47.5,
+          0
+        ],
+        true,
+        true
+      ],
+      "actual": [
+        [
+          95.0,
+          92.5,
+          47.5,
+          0.0
+        ],
+        true,
+        true
+      ],
+      "evidence": [
+        "proof/round1.json",
+        "proof/round2.json"
+      ]
+    },
+    {
+      "id": 16,
+      "input": "TaskManager restart and Kafka replay",
+      "expected": [
+        true,
+        true,
+        50
+      ],
+      "actual": [
+        true,
+        true,
+        50
+      ],
+      "evidence": [
+        "proof/final.json",
+        "proof/recovery.json",
+        "proof/replay.json",
+        "proof/recovered.json"
+      ]
+    },
+    {
+      "id": 17,
+      "input": "Reopen, reclose, approve closure 8",
+      "expected": [
+        [],
+        [],
+        [
+          100
+        ]
+      ],
+      "actual": [
+        [],
+        [],
+        [
+          100.0
+        ]
+      ],
+      "evidence": [
+        "proof/reopen_check.json",
+        "proof/reclose_check.json",
+        "proof/new_closure_check.json"
+      ]
+    },
+    {
+      "id": 18,
+      "input": "Import identical pack twice into local demonstration",
+      "expected": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          95.25
+        ]
+      ],
+      "actual": [
+        [
+          20,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          95.25
+        ]
+      ],
+      "evidence": [
+        "proof/central.json",
+        "proof/central_cube.json"
+      ]
+    },
+    {
+      "id": 19,
+      "input": "Alter registered team or approver",
+      "expected": [
+        "team_id",
+        "approver"
+      ],
+      "actual": [
+        "team_id",
+        "approver"
+      ],
+      "evidence": [
+        "proof/central.json"
+      ]
+    }
+  ]
+}

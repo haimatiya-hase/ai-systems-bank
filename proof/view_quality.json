@@ -1,0 +1,108 @@
+{
+  "query": {
+    "dimensions": [
+      "ServiceQuality.service_id",
+      "ServiceQuality.evaluation_version"
+    ],
+    "measures": [
+      "ServiceQuality.quality",
+      "ServiceQuality.satisfaction",
+      "ServiceQuality.sla",
+      "ServiceQuality.documentation",
+      "ServiceQuality.points"
+    ],
+    "limit": 200
+  },
+  "result": [
+    {
+      "ServiceQuality.service_id": "T01-S01",
+      "ServiceQuality.evaluation_version": "6",
+      "ServiceQuality.quality": "100.0",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "100.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S19",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S11",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S17",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S05",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S09",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S13",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S15",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S07",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    },
+    {
+      "ServiceQuality.service_id": "T01-S03",
+      "ServiceQuality.evaluation_version": "1",
+      "ServiceQuality.quality": "87.5",
+      "ServiceQuality.satisfaction": "100",
+      "ServiceQuality.sla": "100",
+      "ServiceQuality.documentation": "100.0",
+      "ServiceQuality.points": "95.0000"
+    }
+  ]
+}

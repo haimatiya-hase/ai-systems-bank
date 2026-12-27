@@ -1,0 +1,68 @@
+{
+  "demo_only": true,
+  "registered_commit": "78df5590eac770e90b8b421b0b2239ee34283e34",
+  "updates": [
+    20,
+    0
+  ],
+  "rejected": [
+    [
+      "team_id",
+      "unverified result"
+    ],
+    [
+      "approver",
+      "unverified result"
+    ]
+  ],
+  "receipt": {
+    "table": "central_e873a8b27b12",
+    "snapshot": 2754687936430745267,
+    "distinct": 125,
+    "first": 0,
+    "last": 125,
+    "job": "47cffdadb8f421c73f47ce2130249ea5"
+  },
+  "source": [
+    {
+      "team_id": "T01",
+      "total_points": "1905.0000",
+      "league_score": "95.250000",
+      "approved_cases": 20,
+      "completion_rate": "1.00",
+      "total_quality": "1762.5",
+      "round_two_gain": "47.500000",
+      "standing": 1
+    },
+    {
+      "team_id": "T04",
+      "total_points": "0.0000",
+      "league_score": "0.000000",
+      "approved_cases": 0,
+      "completion_rate": "0.00",
+      "total_quality": "0.0",
+      "round_two_gain": "0.000000",
+      "standing": 2
+    },
+    {
+      "team_id": "T03",
+      "total_points": "0.0000",
+      "league_score": "0.000000",
+      "approved_cases": 0,
+      "completion_rate": "0.00",
+      "total_quality": "0.0",
+      "round_two_gain": "0.000000",
+      "standing": 2
+    },
+    {
+      "team_id": "T02",
+      "total_points": "0.0000",
+      "league_score": "0.000000",
+      "approved_cases": 0,
+      "completion_rate": "0.00",
+      "total_quality": "0.0",
+      "round_two_gain": "0.000000",
+      "standing": 2
+    }
+  ]
+}

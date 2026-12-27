@@ -1,0 +1,26 @@
+{
+  "name": "new_closure",
+  "before": {
+    "audit": 4121933733874573263,
+    "service_log": 2960004300791696189,
+    "allocation": 338327567421398532,
+    "assessments": 741699136657091129
+  },
+  "after": {
+    "audit": 4427765132114547895,
+    "service_log": 2960004300791696189,
+    "allocation": 338327567421398532,
+    "assessments": 8389640946391431142
+  },
+  "count": 55,
+  "table": "assessments",
+  "seconds": 9.043378500005929,
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 34,
+    "in_progress": 0,
+    "completed": 34,
+    "failed": 0
+  }
+}

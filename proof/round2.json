@@ -1,0 +1,165 @@
+{
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 22,
+    "in_progress": 0,
+    "completed": 22,
+    "failed": 0
+  },
+  "snapshot": {
+    "audit": 4425956193287353199,
+    "service_log": 1241835890688474724,
+    "allocation": 338327567421398532,
+    "assessments": 1565239904610779987
+  },
+  "expected": [
+    95,
+    92.5,
+    47.5,
+    0
+  ],
+  "source": [
+    {
+      "team_id": "T01",
+      "total_points": "1900.0000",
+      "league_score": "95.000000",
+      "approved_cases": 20,
+      "completion_rate": "1.00",
+      "total_quality": "1750.0",
+      "round_two_gain": "47.500000",
+      "standing": 1
+    },
+    {
+      "team_id": "T02",
+      "total_points": "1850.0000",
+      "league_score": "92.500000",
+      "approved_cases": 20,
+      "completion_rate": "1.00",
+      "total_quality": "1875.0",
+      "round_two_gain": "50.000000",
+      "standing": 2
+    },
+    {
+      "team_id": "T03",
+      "total_points": "950.0000",
+      "league_score": "47.500000",
+      "approved_cases": 10,
+      "completion_rate": "0.50",
+      "total_quality": "875.0",
+      "round_two_gain": "0.000000",
+      "standing": 3
+    },
+    {
+      "team_id": "T04",
+      "total_points": "0.0000",
+      "league_score": "0.000000",
+      "approved_cases": 0,
+      "completion_rate": "0.00",
+      "total_quality": "0.0",
+      "round_two_gain": "0.000000",
+      "standing": 4
+    }
+  ],
+  "rest": [
+    {
+      "TeamLeague.team_id": "T04",
+      "TeamLeague.standing": "4",
+      "TeamLeague.league_score": "0.000000",
+      "TeamLeague.completion_rate": "0.00",
+      "TeamLeague.approved_cases": "0"
+    },
+    {
+      "TeamLeague.team_id": "T03",
+      "TeamLeague.standing": "3",
+      "TeamLeague.league_score": "47.500000",
+      "TeamLeague.completion_rate": "0.50",
+      "TeamLeague.approved_cases": "10"
+    },
+    {
+      "TeamLeague.team_id": "T02",
+      "TeamLeague.standing": "2",
+      "TeamLeague.league_score": "92.500000",
+      "TeamLeague.completion_rate": "1.00",
+      "TeamLeague.approved_cases": "20"
+    },
+    {
+      "TeamLeague.team_id": "T01",
+      "TeamLeague.standing": "1",
+      "TeamLeague.league_score": "95.000000",
+      "TeamLeague.completion_rate": "1.00",
+      "TeamLeague.approved_cases": "20"
+    }
+  ],
+  "sql": {
+    "T03": 47.5,
+    "T02": 92.5,
+    "T04": 0.0,
+    "T01": 95.0
+  },
+  "sql_private_denied": "Planning Error: Initial planning error: Error during planning: Table or CTE with name 'public.\"Customers\"' not found\nQUERY: SELECT",
+  "charts": {
+    "League standings": [
+      {
+        "team_id": "T01",
+        "standing": 1.0,
+        "league_score": 95.0,
+        "total_points": 1900.0
+      },
+      {
+        "team_id": "T02",
+        "standing": 2.0,
+        "league_score": 92.5,
+        "total_points": 1850.0
+      },
+      {
+        "team_id": "T03",
+        "standing": 3.0,
+        "league_score": 47.5,
+        "total_points": 950.0
+      },
+      {
+        "team_id": "T04",
+        "standing": 4.0,
+        "league_score": 0.0,
+        "total_points": 0.0
+      }
+    ],
+    "Service completion": [
+      {
+        "team_id": "T01",
+        "approved_cases": 20.0,
+        "completion_rate": 1.0,
+        "round_two_gain": 47.5
+      },
+      {
+        "team_id": "T02",
+        "approved_cases": 20.0,
+        "completion_rate": 1.0,
+        "round_two_gain": 50.0
+      },
+      {
+        "team_id": "T03",
+        "approved_cases": 10.0,
+        "completion_rate": 0.5,
+        "round_two_gain": 0.0
+      },
+      {
+        "team_id": "T04",
+        "approved_cases": 0.0,
+        "completion_rate": 0.0,
+        "round_two_gain": 0.0
+      }
+    ]
+  },
+  "timings": {
+    "doris": 0.8733160420088097,
+    "cube": 0.28944029097328894,
+    "sql_and_charts": 2.6187491670134477
+  },
+  "services": [
+    {
+      "n": 50
+    }
+  ]
+}

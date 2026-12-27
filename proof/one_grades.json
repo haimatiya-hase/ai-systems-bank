@@ -1,0 +1,26 @@
+{
+  "name": "one_grades",
+  "before": {
+    "audit": 1246854811445377385,
+    "service_log": 2755887678327683888,
+    "allocation": 338327567421398532,
+    "assessments": 8769404755478546002
+  },
+  "after": {
+    "audit": 6903888988726763506,
+    "service_log": 2755887678327683888,
+    "allocation": 338327567421398532,
+    "assessments": 7107033391939289814
+  },
+  "count": 30,
+  "table": "assessments",
+  "seconds": 11.289817083015805,
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 19,
+    "in_progress": 0,
+    "completed": 19,
+    "failed": 0
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "reason": "ok",
+    "n": 250
+  },
+  {
+    "reason": "old_or_gap",
+    "n": 1
+  },
+  {
+    "reason": "duplicate",
+    "n": 1
+  },
+  {
+    "reason": "second_service",
+    "n": 1
+  },
+  {
+    "reason": "id_conflict",
+    "n": 1
+  },
+  {
+    "reason": "unknown_case",
+    "n": 1
+  },
+  {
+    "reason": "mismatch_representative_id",
+    "n": 1
+  }
+]

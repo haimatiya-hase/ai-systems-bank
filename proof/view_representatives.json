@@ -1,0 +1,30 @@
+{
+  "query": {
+    "dimensions": [
+      "Representatives.representative_id"
+    ],
+    "measures": [
+      "Representatives.average_score",
+      "Representatives.completion_rate",
+      "Representatives.on_target",
+      "Representatives.standing"
+    ],
+    "limit": 200
+  },
+  "result": [
+    {
+      "Representatives.representative_id": "R1011",
+      "Representatives.average_score": "96.0000",
+      "Representatives.completion_rate": "1.00000",
+      "Representatives.on_target": "1.0000",
+      "Representatives.standing": "1"
+    },
+    {
+      "Representatives.representative_id": "R1012",
+      "Representatives.average_score": "95.0000",
+      "Representatives.completion_rate": "1.00000",
+      "Representatives.on_target": "1.0000",
+      "Representatives.standing": "2"
+    }
+  ]
+}

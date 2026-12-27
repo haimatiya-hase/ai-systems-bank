@@ -1,0 +1,26 @@
+{
+  "name": "invalid",
+  "before": {
+    "audit": 4425956193287353199,
+    "service_log": 1241835890688474724,
+    "allocation": 338327567421398532,
+    "assessments": 1565239904610779987
+  },
+  "after": {
+    "audit": 4956302204880566926,
+    "service_log": 1241835890688474724,
+    "allocation": 338327567421398532,
+    "assessments": 1565239904610779987
+  },
+  "count": 256,
+  "table": "audit",
+  "seconds": 2.9588154169905465,
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 23,
+    "in_progress": 0,
+    "completed": 23,
+    "failed": 0
+  }
+}

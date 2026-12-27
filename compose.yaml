@@ -1,0 +1,284 @@
+# Isolated continuation of notebook 02. Only localhost ports are published.
+name: bank3
+
+x-polaris-db: &polaris-db
+  POLARIS_PERSISTENCE_TYPE: relational-jdbc
+  POLARIS_PERSISTENCE_RELATIONAL_JDBC_DATABASE_TYPE: postgresql
+  QUARKUS_DATASOURCE_JDBC_URL: jdbc:postgresql://postgres:5432/polaris?currentSchema=polaris_schema
+  QUARKUS_DATASOURCE_USERNAME: polaris
+  QUARKUS_DATASOURCE_PASSWORD: ${PG_KEY}
+
+x-flink: &flink
+  image: ai-iceberg-flink:1.20.3-iceberg1.9.2
+  build:
+    context: .
+    dockerfile: Flink.Dockerfile
+  volumes:
+    - ./java:/code:ro
+    - ./.private/runtime:/runtime:ro
+    - flink-state:/opt/flink/var
+  environment:
+    AWS_ACCESS_KEY_ID: labadmin
+    AWS_SECRET_ACCESS_KEY: ${S3_KEY}
+    AWS_REGION: us-east-1
+    FLINK_PROPERTIES: |
+      jobmanager.rpc.address: jobmanager
+      rest.address: jobmanager
+      rest.bind-address: 0.0.0.0
+      jobmanager.memory.process.size: 768m
+      taskmanager.memory.process.size: 1280m
+      taskmanager.numberOfTaskSlots: 2
+      parallelism.default: 1
+      state.backend.type: hashmap
+      state.checkpoint-storage: filesystem
+      state.checkpoints.dir: file:///opt/flink/var/checkpoints
+      state.savepoints.dir: file:///opt/flink/var/savepoints
+
+x-superset: &superset
+  image: bank3-superset:6.1.0
+  build:
+    context: ./dashboard
+    dockerfile: Dockerfile
+  environment: &superset-env
+    FLASK_APP: superset
+    SUPERSET_CONFIG_PATH: /app/pythonpath/superset_config.py
+    # Public local-only teaching credentials; every published port uses loopback.
+    SUPERSET_SECRET_KEY: ${SUPER_KEY}
+    SUPERSET_LAB_ADMIN_USER: admin
+    SUPERSET_LAB_ADMIN_PASSWORD: ${ADMIN_KEY}
+    CUBEJS_SQL_USER: superset
+    CUBEJS_SQL_PASSWORD: ${SQL_KEY}
+  volumes:
+    - superset_home:/app/superset_home
+  networks:
+    - default
+  labels:
+    workshop.cube.run_id: ${CUBE_LAB_RUN_ID:-preview}
+  mem_limit: 1g
+  cpus: 1.0
+
+services:
+  postgres:
+    image: postgres:17.7@sha256:2006493727bd5277eece187319af1ef82b4cf82cf4fc1ed00da0775b646ac2a4
+    environment:
+      POSTGRES_DB: polaris
+      POSTGRES_USER: polaris
+      POSTGRES_PASSWORD: ${PG_KEY}
+    volumes:
+      - polaris-db:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/01-polaris.sql:ro
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U polaris -d polaris']
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+  polaris-bootstrap:
+    image: apache/polaris-admin-tool:1.9.1@sha256:813fddcd6e335e31e754d50fd47c3a3fb3e7fbbd20f015556a45990152c57e56
+    environment:
+      <<: *polaris-db
+      JAVA_OPTS_APPEND: -Xmx384m
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: [bootstrap, '--realm=POLARIS', '--credential=POLARIS,root,${ROOT_KEY}']
+
+  minio:
+    image: ai-iceberg-minio:RELEASE.2025-10-15T17-29-55Z
+    build:
+      context: .
+      dockerfile: Minio.Dockerfile
+    command: [server, /data, --console-address, ':9001']
+    environment:
+      MINIO_ROOT_USER: labadmin
+      MINIO_ROOT_PASSWORD: ${S3_KEY}
+    ports:
+      - '127.0.0.1:${POLARIS_MINIO_PORT:-19020}:9000'
+      - '127.0.0.1:${POLARIS_MINIO_CONSOLE_PORT:-19021}:9001'
+    volumes:
+      - minio-data:/data
+    healthcheck:
+      test: [CMD, curl, --fail, --silent, 'http://localhost:9000/minio/health/ready']
+      interval: 5s
+      timeout: 5s
+      retries: 40
+
+  polaris:
+    image: apache/polaris:1.9.1@sha256:f2a9a03f4e6ef40045c629bbd0d83d404f638e5900759438f5f4b6711a93d61c
+    depends_on:
+      polaris-bootstrap:
+        condition: service_completed_successfully
+      minio:
+        condition: service_healthy
+    environment:
+      <<: *polaris-db
+      POLARIS_REALM_CONTEXT_REALMS: POLARIS
+      # Single-realm classroom stack; OAuth clients may omit realm on token requests.
+      POLARIS_REALM_CONTEXT_REQUIRE_HEADER: 'false'
+      QUARKUS_OTEL_SDK_DISABLED: 'true'
+      JAVA_OPTS_APPEND: -Xmx512m
+      AWS_REGION: us-east-1
+      AWS_ACCESS_KEY_ID: labadmin
+      AWS_SECRET_ACCESS_KEY: ${S3_KEY}
+    ports:
+      - '127.0.0.1:${POLARIS_API_PORT:-18181}:8181'
+      - '127.0.0.1:${POLARIS_HEALTH_PORT:-18182}:8182'
+    healthcheck:
+      test: [CMD, curl, --fail, --silent, 'http://localhost:8182/q/health']
+      interval: 5s
+      timeout: 10s
+      retries: 40
+      start_period: 20s
+
+  kafka:
+    image: apache/kafka:4.1.2@sha256:5cc2a2fd93fa2687b44015eee04fb2c3edd9e526bd64bf8bec5ff1e268772e0e
+    hostname: kafka
+    ports:
+      - '127.0.0.1:${POLARIS_KAFKA_PORT:-39092}:29092'
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: INTERNAL://0.0.0.0:9092,CONTROLLER://0.0.0.0:9093,EXTERNAL://0.0.0.0:29092
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,EXTERNAL://127.0.0.1:${POLARIS_KAFKA_PORT:-39092}
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xms96m -Xmx256m
+      CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    healthcheck:
+      test: [CMD, /opt/kafka/bin/kafka-broker-api-versions.sh, --bootstrap-server, 'localhost:9092']
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 20s
+
+  jobmanager:
+    <<: *flink
+    command: jobmanager
+    healthcheck:
+      test: [CMD, curl, -fsS, http://localhost:8081/overview]
+    ports:
+      - '127.0.0.1:${POLARIS_FLINK_PORT:-18081}:8081'
+
+  taskmanager:
+    <<: *flink
+    command: taskmanager
+    depends_on:
+      - jobmanager
+
+  doris:
+    # Official single-container FE+BE image; base flavor includes Iceberg.
+    # The manifest index covers both linux/amd64 and linux/arm64.
+    image: apache/doris:all-in-one-4.1.5@sha256:7c9c0348659d3229c667246926bb8cc72d0593cef9945126c5cf8fda92fcebab
+    depends_on:
+      polaris:
+        condition: service_healthy
+    environment:
+      DORIS_ROLE: all
+      FE_HEAP: 768m
+      BE_HEAP: 512m
+      BE_CONFIG_EXTRA: |
+        mem_limit = 3G
+    mem_limit: 4g
+    cpus: 2.0
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    ports:
+      - '127.0.0.1:${POLARIS_DORIS_HTTP_PORT:-18080}:8030'
+      - '127.0.0.1:${POLARIS_DORIS_MYSQL_PORT:-19030}:9030'
+    volumes:
+      - doris-fe-meta:/opt/apache-doris/fe/doris-meta
+      - doris-be-storage:/opt/apache-doris/be/storage
+    # Keep the image HEALTHCHECK: it checks FE, BE and backend registration.
+
+  cube:
+    image: cubejs/cube:v1.8.39@sha256:86879980192b42d915ee85981137a77fb4757cee816e2159ab08d5f28be7b0f8
+    environment:
+      NODE_ENV: production
+      CUBEJS_DEV_MODE: 'false'
+      CUBEJS_DB_TYPE: mysql
+      CUBEJS_DB_HOST: doris
+      CUBEJS_DB_PORT: '9030'
+      CUBEJS_DB_NAME: information_schema
+      CUBEJS_DB_USER: ${CUBE_LAB_DB_USER:-bankreader}
+      CUBEJS_DB_PASS: ${DB_KEY}
+      CUBEJS_DB_MAX_POOL: '2'
+      CUBEJS_DB_MYSQL_USE_NAMED_TIMEZONES: 'false'
+      CUBEJS_CONCURRENCY: '2'
+      CUBEJS_CACHE_AND_QUEUE_DRIVER: memory
+      CUBEJS_REFRESH_WORKER: 'false'
+      CUBEJS_TELEMETRY: 'false'
+      CUBEJS_DEFAULT_API_SCOPES: meta,data,sql
+      CUBEJS_SCHEMA_PATH: model
+      CUBEJS_API_SECRET: ${JWT_KEY}
+      CUBEJS_PG_SQL_PORT: '15432'
+      CUBEJS_SQL_USER: superset
+      CUBEJS_SQL_PASSWORD: ${SQL_KEY}
+      CUBEJS_MAX_SESSIONS: '16'
+    labels:
+      workshop.cube.run_id: ${CUBE_LAB_RUN_ID:-preview}
+    ports:
+      - '127.0.0.1:${CUBE_LAB_API_PORT:-14001}:4000'
+      - '127.0.0.1:${SUPERSET_LAB_SQL_PORT:-15432}:15432'
+    volumes:
+      - ./cube.js:/cube/conf/cube.js:ro
+      - ${CUBE_LAB_MODEL_DIR:-./model}:/cube/conf/model:ro
+    networks:
+      default:
+        aliases:
+          - cube-superset
+    mem_limit: 1g
+    cpus: 1.0
+    healthcheck:
+      test: [CMD, node, -e, "require('http').get('http://127.0.0.1:4000/readyz', r => {r.resume();process.exit(r.statusCode===200?0:1)}).on('error',()=>process.exit(1));"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 30s
+
+  superset-init:
+    <<: *superset
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        superset db upgrade
+        superset init
+        python /app/workshop/init_superset.py
+    restart: 'no'
+
+  superset:
+    <<: *superset
+    command: [gunicorn, --bind, '0.0.0.0:8088', --workers, '1', --threads, '2', --timeout, '180', 'superset.app:create_app()']
+    depends_on:
+      superset-init:
+        condition: service_completed_successfully
+      cube:
+        condition: service_healthy
+    ports:
+      - '127.0.0.1:${SUPERSET_LAB_HTTP_PORT:-18088}:8088'
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8088/health',timeout=5).read()"]
+      interval: 10s
+      timeout: 6s
+      retries: 30
+      start_period: 30s
+
+volumes:
+  superset_home:
+  polaris-db:
+  minio-data:
+  kafka-data:
+  flink-state:
+  doris-fe-meta:
+  doris-be-storage:

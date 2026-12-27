@@ -1,0 +1,193 @@
+{
+  "rejections": [
+    {
+      "input": {
+        "team_id": "T01",
+        "case_id": "CASE-01",
+        "branch_id": "101",
+        "manager_id": "M101",
+        "representative_id": "R1011",
+        "customer_id": "T01C1011",
+        "service_type": "account_information",
+        "priority": "normal",
+        "target": 30,
+        "wave": 1,
+        "schema_version": 1,
+        "service_id": "T01-S01",
+        "event_id": "T01-S01-evaluation-1",
+        "event_type": "evaluation",
+        "event_version": 1,
+        "occurred_at": "2026-12-15T09:31:00+00:00",
+        "ingested_at": "2026-12-15T09:31:01+00:00",
+        "channel": "chat",
+        "status": "approved",
+        "actor": "R1011",
+        "evaluation_id": "T01-E01",
+        "evaluation_version": 1,
+        "closure": 4,
+        "q": [
+          "complete",
+          "complete",
+          "complete",
+          "partial"
+        ],
+        "d": [
+          "complete",
+          "complete",
+          "complete",
+          "complete"
+        ],
+        "rating": 5,
+        "note": "Synthetic rubric: all documentation present. Q4 reflects clarity.",
+        "approver": "R1011"
+      },
+      "expected": "deny",
+      "actual": "Invalid event or unauthorized operation"
+    },
+    {
+      "input": {
+        "team_id": "T01",
+        "case_id": "CASE-01",
+        "branch_id": "101",
+        "manager_id": "M202",
+        "representative_id": "R1011",
+        "customer_id": "T01C1011",
+        "service_type": "account_information",
+        "priority": "normal",
+        "target": 30,
+        "wave": 1,
+        "schema_version": 1,
+        "service_id": "T01-S01",
+        "event_id": "T01-S01-service_opened-1",
+        "event_type": "service_opened",
+        "event_version": 1,
+        "occurred_at": "2026-12-15T08:00:00+00:00",
+        "ingested_at": "2026-12-15T08:00:01+00:00",
+        "channel": "chat",
+        "status": "open",
+        "actor": "R1011",
+        "note": "בקשת הסבר על רכיבי דף חשבון"
+      },
+      "expected": "deny",
+      "actual": "Invalid event or unauthorized operation"
+    },
+    {
+      "input": {
+        "team_id": "T01",
+        "case_id": "CASE-01",
+        "branch_id": "101",
+        "manager_id": "M101",
+        "representative_id": "R1011",
+        "customer_id": "T01C1011",
+        "service_type": "account_information",
+        "priority": "normal",
+        "target": 30,
+        "wave": 1,
+        "schema_version": 1,
+        "service_id": "T01-S01",
+        "event_id": "T01-S01-service_opened-1",
+        "event_type": "service_opened",
+        "event_version": 1,
+        "occurred_at": "2026-12-15T08:00:00+00:00",
+        "ingested_at": "2026-12-15T08:00:01+00:00",
+        "channel": "chat",
+        "status": "open",
+        "actor": "R1011",
+        "note": "בקשת הסבר על רכיבי דף חשבון"
+      },
+      "expected": "deny",
+      "actual": "Invalid event or unauthorized operation"
+    }
+  ],
+  "replay": [
+    [
+      "services",
+      0,
+      211,
+      "T01:T01-S01"
+    ]
+  ],
+  "catalog": [
+    "קטלוג",
+    {
+      "identity": {
+        "sub": "M101",
+        "role": "manager",
+        "team_id": "T01",
+        "branch_id": "101"
+      },
+      "trays": [
+        "Customers",
+        "Representatives",
+        "Service",
+        "ServiceEvents",
+        "ServiceQuality",
+        "TeamLeague"
+      ],
+      "tools": [
+        "list_trays",
+        "describe_tray",
+        "query_tray"
+      ]
+    }
+  ],
+  "reply": [
+    "לקוח T01C1011 · סניף 101 · נציג R1011\n\nלקוח T01C1012 · סניף 101 · נציג R1012",
+    {
+      "identity": {
+        "sub": "M101",
+        "role": "manager",
+        "team_id": "T01",
+        "branch_id": "101"
+      },
+      "tools": [
+        "list_trays",
+        "describe_tray",
+        "query_tray"
+      ],
+      "calls": [
+        [
+          "list_trays",
+          {}
+        ],
+        [
+          "describe_tray",
+          {
+            "view": "Customers"
+          }
+        ],
+        [
+          "query_tray",
+          {
+            "report_name": "customers"
+          }
+        ]
+      ],
+      "question": "הצג את הלקוחות שלי",
+      "model": "qwen3:14b",
+      "report": "customers",
+      "answer": "לקוח T01C1011 · סניף 101 · נציג R1011\n\nלקוח T01C1012 · סניף 101 · נציג R1012",
+      "query": {
+        "dimensions": [
+          "Customers.customer_id",
+          "Customers.branch_id",
+          "Customers.representative_id"
+        ],
+        "measures": [],
+        "limit": 200
+      },
+      "rows": [
+        {
+          "Customers.customer_id": "T01C1011",
+          "Customers.branch_id": "101",
+          "Customers.representative_id": "R1011"
+        },
+        {
+          "Customers.customer_id": "T01C1012",
+          "Customers.branch_id": "101",
+          "Customers.representative_id": "R1012"
+        }
+      ]
+    }
+  ]
+}

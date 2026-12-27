@@ -1,0 +1,35 @@
+{
+  "input": {
+    "team_id": "T01",
+    "case_id": "CASE-01",
+    "branch_id": "101",
+    "manager_id": "M101",
+    "representative_id": "R1011",
+    "customer_id": "T01C1011",
+    "service_type": "account_information",
+    "priority": "normal",
+    "target": 30,
+    "wave": 1,
+    "schema_version": 1,
+    "service_id": "T01-S01",
+    "event_id": "T01-S01-note-5",
+    "event_type": "note",
+    "event_version": 5,
+    "occurred_at": "2026-12-15T09:40:00+00:00",
+    "ingested_at": "2026-12-15T09:40:01+00:00",
+    "channel": "chat",
+    "status": "closed",
+    "actor": "R1011",
+    "note": "Synthetic demonstration note"
+  },
+  "expected": [
+    95
+  ],
+  "actual": [
+    {
+      "points": "95.0000",
+      "closure": 4,
+      "evaluation_version": 1
+    }
+  ]
+}

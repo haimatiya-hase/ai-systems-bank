@@ -1,0 +1,22 @@
+{
+  "previous": {
+    "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+    "checkpoints": {
+      "restored": 0,
+      "total": 34,
+      "in_progress": 0,
+      "completed": 34,
+      "failed": 0
+    }
+  },
+  "after": {
+    "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+    "checkpoints": {
+      "restored": 4,
+      "total": 34,
+      "in_progress": 0,
+      "completed": 34,
+      "failed": 0
+    }
+  }
+}

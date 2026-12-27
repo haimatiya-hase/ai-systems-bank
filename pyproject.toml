@@ -1,0 +1,5 @@
+[project]
+name="bank3"
+version="1.0.0"
+requires-python=">=3.12,<3.13"
+dependencies=["gradio>=6,<7","openai>=2,<3","mcp>=1.20,<2","confluent-kafka","psycopg[binary]","pymysql","pyjwt","requests","boto3","python-dotenv","pytest","jsonschema","ipykernel","ruff"]

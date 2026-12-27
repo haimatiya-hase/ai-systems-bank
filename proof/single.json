@@ -1,0 +1,45 @@
+{
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 17,
+    "in_progress": 0,
+    "completed": 17,
+    "failed": 0
+  },
+  "snapshot": {
+    "audit": 8525957530548863030,
+    "service_log": 7904656885678196303,
+    "allocation": 338327567421398532,
+    "assessments": 8769404755478546002
+  },
+  "doris": [
+    {
+      "payload": "{\"actor\":\"R1011\",\"branch_id\":\"101\",\"case_id\":\"CASE-01\",\"channel\":\"chat\",\"customer_id\":\"T01C1011\",\"event_id\":\"T01-S01-service_opened-1\",\"event_type\":\"service_opened\",\"event_version\":1,\"ingested_at\":\"2026-12-15T08:00:01+00:00\",\"manager_id\":\"M101\",\"note\":\"בקשת הסבר על רכיבי דף חשבון\",\"occurred_at\":\"2026-12-15T08:00:00+00:00\",\"priority\":\"normal\",\"representative_id\":\"R1011\",\"schema_version\":1,\"service_id\":\"T01-S01\",\"service_type\":\"account_information\",\"status\":\"open\",\"target\":30,\"team_id\":\"T01\",\"wave\":1,\"delay_ms\":-1,\"closure\":0,\"late\":false}"
+    }
+  ],
+  "objects": [
+    "bank/allocation/data/00000-0-7dfe619b-52ee-4751-b56f-822e19af3f82-00001.parquet",
+    "bank/allocation/metadata/00000-ef0e6ba7-4da8-4cbb-88e8-2182277a3a4a.metadata.json",
+    "bank/allocation/metadata/00001-a1963380-0215-43cb-bda4-6a23760fe71a.metadata.json",
+    "bank/allocation/metadata/beef352e-66eb-45b6-a40a-ab18f6ee7bea-m0.avro",
+    "bank/allocation/metadata/snap-338327567421398532-1-beef352e-66eb-45b6-a40a-ab18f6ee7bea.avro",
+    "bank/assessments/metadata/00000-4fa03b95-2921-49e3-a77d-5a1fcc64cdff.metadata.json",
+    "bank/assessments/metadata/00001-643ed6d0-0904-4a3f-bc3a-6b6f630f434a.metadata.json",
+    "bank/assessments/metadata/snap-8769404755478546002-1-fae7dbcb-5e99-43ea-9621-959d2149dbc4.avro",
+    "bank/audit/data/00000-0-4df36f28-3428-4949-a028-beb0053063c6-00003.parquet",
+    "bank/audit/metadata/00000-66153142-e589-4542-9c4e-6c031330c0f5.metadata.json",
+    "bank/audit/metadata/00001-a87c7d45-ffab-455f-bfcb-f25ddcb7a2c2.metadata.json",
+    "bank/audit/metadata/00002-79cab511-bd17-4fd3-a007-e39c2a888dd9.metadata.json",
+    "bank/audit/metadata/6a1649b2-e850-4d96-a94c-b67c393eba1c-m0.avro",
+    "bank/audit/metadata/snap-693552938200875458-1-6a1649b2-e850-4d96-a94c-b67c393eba1c.avro",
+    "bank/audit/metadata/snap-8525957530548863030-1-a785b243-8319-453f-8e3f-cf66c36c7f16.avro",
+    "bank/service_log/data/00000-0-e229e768-6e69-4a9c-8bc9-709905f4294c-00003.parquet",
+    "bank/service_log/metadata/00000-9064b62c-6ad8-4a9d-9cfd-6ad3b2880555.metadata.json",
+    "bank/service_log/metadata/00001-edd62708-b7ed-42fa-b238-29f48b3deb1f.metadata.json",
+    "bank/service_log/metadata/00002-cab499f5-fcd5-4daa-be89-42e93579c613.metadata.json",
+    "bank/service_log/metadata/0a4cf309-bc6d-407a-9435-f7b06f0b41d6-m0.avro",
+    "bank/service_log/metadata/snap-6321633982261517294-1-0a4cf309-bc6d-407a-9435-f7b06f0b41d6.avro",
+    "bank/service_log/metadata/snap-7904656885678196303-1-fcbf6a8c-924d-4781-b856-58dae1259c9c.avro"
+  ]
+}

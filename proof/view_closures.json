@@ -1,0 +1,21 @@
+{
+  "query": {
+    "dimensions": [
+      "Service.representative_id"
+    ],
+    "measures": [
+      "Service.closed_count"
+    ],
+    "limit": 200
+  },
+  "result": [
+    {
+      "Service.representative_id": "R1011",
+      "Service.closed_count": "5"
+    },
+    {
+      "Service.representative_id": "R1012",
+      "Service.closed_count": "5"
+    }
+  ]
+}

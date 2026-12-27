@@ -1,0 +1,27 @@
+{
+  "input": {
+    "team_id": "T01",
+    "case_id": "CASE-01",
+    "branch_id": "101",
+    "manager_id": "M101",
+    "representative_id": "R1011",
+    "customer_id": "T01C1011",
+    "service_type": "account_information",
+    "priority": "normal",
+    "target": 30,
+    "wave": 1,
+    "schema_version": 1,
+    "service_id": "T01-S01",
+    "event_id": "T01-S01-resolved-7",
+    "event_type": "resolved",
+    "event_version": 7,
+    "occurred_at": "2026-12-15T09:52:00+00:00",
+    "ingested_at": "2026-12-15T09:52:01+00:00",
+    "channel": "chat",
+    "status": "resolved",
+    "actor": "R1011",
+    "note": "Synthetic demonstration resolved"
+  },
+  "expected": [],
+  "actual": []
+}

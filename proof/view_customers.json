@@ -1,0 +1,23 @@
+{
+  "query": {
+    "dimensions": [
+      "Customers.customer_id",
+      "Customers.branch_id",
+      "Customers.representative_id"
+    ],
+    "measures": [],
+    "limit": 200
+  },
+  "result": [
+    {
+      "Customers.customer_id": "T01C1011",
+      "Customers.branch_id": "101",
+      "Customers.representative_id": "R1011"
+    },
+    {
+      "Customers.customer_id": "T01C1012",
+      "Customers.branch_id": "101",
+      "Customers.representative_id": "R1012"
+    }
+  ]
+}

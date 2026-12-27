@@ -1,0 +1,278 @@
+{
+  "query": {
+    "dimensions": [
+      "ServiceEvents.event_id",
+      "ServiceEvents.event_type",
+      "ServiceEvents.event_version",
+      "ServiceEvents.service_id"
+    ],
+    "measures": [],
+    "limit": 200
+  },
+  "result": [
+    {
+      "ServiceEvents.event_id": "T01-S01-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S01-closed-8",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "8",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S01-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S01-note-5",
+      "ServiceEvents.event_type": "note",
+      "ServiceEvents.event_version": "5",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S01-reopened-6",
+      "ServiceEvents.event_type": "reopened",
+      "ServiceEvents.event_version": "6",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S01-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S01-resolved-7",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "7",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S01-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S01"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S03-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S03"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S03-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S03"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S03-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S03"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S03-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S03"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S05-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S05"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S05-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S05"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S05-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S05"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S05-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S05"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S07-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S07"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S07-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S07"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S07-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S07"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S07-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S07"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S09-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S09"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S09-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S09"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S09-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S09"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S09-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S09"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S11-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S11"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S11-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S11"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S11-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S11"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S11-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S11"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S13-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S13"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S13-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S13"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S13-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S13"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S13-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S13"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S15-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S15"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S15-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S15"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S15-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S15"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S15-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S15"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S17-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S17"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S17-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S17"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S17-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S17"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S17-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S17"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S19-closed-4",
+      "ServiceEvents.event_type": "closed",
+      "ServiceEvents.event_version": "4",
+      "ServiceEvents.service_id": "T01-S19"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S19-first_response-2",
+      "ServiceEvents.event_type": "first_response",
+      "ServiceEvents.event_version": "2",
+      "ServiceEvents.service_id": "T01-S19"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S19-resolved-3",
+      "ServiceEvents.event_type": "resolved",
+      "ServiceEvents.event_version": "3",
+      "ServiceEvents.service_id": "T01-S19"
+    },
+    {
+      "ServiceEvents.event_id": "T01-S19-service_opened-1",
+      "ServiceEvents.event_type": "service_opened",
+      "ServiceEvents.event_version": "1",
+      "ServiceEvents.service_id": "T01-S19"
+    }
+  ]
+}

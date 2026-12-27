@@ -1,0 +1,520 @@
+[
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "Customers"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "customers"
+        }
+      ]
+    ],
+    "question": "הצג את הלקוחות שלי",
+    "model": "qwen3:14b",
+    "report": "customers",
+    "answer": "לקוח T01C1011 · סניף 101 · נציג R1011\n\nלקוח T01C1012 · סניף 101 · נציג R1012",
+    "query": {
+      "dimensions": [
+        "Customers.customer_id",
+        "Customers.branch_id",
+        "Customers.representative_id"
+      ],
+      "measures": [],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "Customers.customer_id": "T01C1011",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1011"
+      },
+      {
+        "Customers.customer_id": "T01C1012",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1012"
+      }
+    ]
+  },
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "Service"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "closures"
+        }
+      ]
+    ],
+    "question": "כמה שירותים סגר כל נציג בסניף שלי?",
+    "model": "qwen3:14b",
+    "report": "closures",
+    "answer": "נציג R1012 · שירותים סגורים 5\n\nנציג R1011 · שירותים סגורים 4",
+    "query": {
+      "dimensions": [
+        "Service.representative_id"
+      ],
+      "measures": [
+        "Service.closed_count"
+      ],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "Service.representative_id": "R1012",
+        "Service.closed_count": "5"
+      },
+      {
+        "Service.representative_id": "R1011",
+        "Service.closed_count": "4"
+      }
+    ]
+  },
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "ServiceQuality"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "quality"
+        }
+      ]
+    ],
+    "question": "מה ציון השירות ומה הרכיבים שלו?",
+    "model": "qwen3:14b",
+    "report": "quality",
+    "answer": "שירות T01-S19 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S11 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S17 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S05 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S09 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S13 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S15 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S07 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000\n\nשירות T01-S03 · גרסת הערכה 1 · איכות 87.5 · שביעות רצון 100 · זמן תגובה 100 · תיעוד 100.0 · ציון 95.0000",
+    "query": {
+      "dimensions": [
+        "ServiceQuality.service_id",
+        "ServiceQuality.evaluation_version"
+      ],
+      "measures": [
+        "ServiceQuality.quality",
+        "ServiceQuality.satisfaction",
+        "ServiceQuality.sla",
+        "ServiceQuality.documentation",
+        "ServiceQuality.points"
+      ],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "ServiceQuality.service_id": "T01-S19",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S11",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S17",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S05",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S09",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S13",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S15",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S07",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      },
+      {
+        "ServiceQuality.service_id": "T01-S03",
+        "ServiceQuality.evaluation_version": "1",
+        "ServiceQuality.quality": "87.5",
+        "ServiceQuality.satisfaction": "100",
+        "ServiceQuality.sla": "100",
+        "ServiceQuality.documentation": "100.0",
+        "ServiceQuality.points": "95.0000"
+      }
+    ]
+  },
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "TeamLeague"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "league"
+        }
+      ]
+    ],
+    "question": "מי מוביל בליגה ומה שיעור ההשלמה?",
+    "model": "qwen3:14b",
+    "report": "league",
+    "answer": "קבוצה T02 · דירוג 1 · ציון ליגה 92.500000 · שיעור השלמה 1.00 · מקרים מאושרים 20\n\nקבוצה T01 · דירוג 2 · ציון ליגה 90.250000 · שיעור השלמה 0.95 · מקרים מאושרים 19\n\nקבוצה T03 · דירוג 3 · ציון ליגה 47.500000 · שיעור השלמה 0.50 · מקרים מאושרים 10\n\nקבוצה T04 · דירוג 4 · ציון ליגה 0.000000 · שיעור השלמה 0.00 · מקרים מאושרים 0",
+    "query": {
+      "dimensions": [
+        "TeamLeague.team_id"
+      ],
+      "measures": [
+        "TeamLeague.standing",
+        "TeamLeague.league_score",
+        "TeamLeague.completion_rate",
+        "TeamLeague.approved_cases"
+      ],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "TeamLeague.team_id": "T04",
+        "TeamLeague.standing": "4",
+        "TeamLeague.league_score": "0.000000",
+        "TeamLeague.completion_rate": "0.00",
+        "TeamLeague.approved_cases": "0"
+      },
+      {
+        "TeamLeague.team_id": "T03",
+        "TeamLeague.standing": "3",
+        "TeamLeague.league_score": "47.500000",
+        "TeamLeague.completion_rate": "0.50",
+        "TeamLeague.approved_cases": "10"
+      },
+      {
+        "TeamLeague.team_id": "T01",
+        "TeamLeague.standing": "2",
+        "TeamLeague.league_score": "90.250000",
+        "TeamLeague.completion_rate": "0.95",
+        "TeamLeague.approved_cases": "19"
+      },
+      {
+        "TeamLeague.team_id": "T02",
+        "TeamLeague.standing": "1",
+        "TeamLeague.league_score": "92.500000",
+        "TeamLeague.completion_rate": "1.00",
+        "TeamLeague.approved_cases": "20"
+      }
+    ]
+  },
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "TeamLeague"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "change"
+        }
+      ]
+    ],
+    "question": "מה השתנה אחרי הסבב השני?",
+    "model": "qwen3:14b",
+    "report": "change",
+    "answer": "קבוצה T02 · תרומת סבב שני 50.000000 · ציון ליגה 92.500000\n\nקבוצה T01 · תרומת סבב שני 47.500000 · ציון ליגה 90.250000\n\nקבוצה T03 · תרומת סבב שני 0.000000 · ציון ליגה 47.500000\n\nקבוצה T04 · תרומת סבב שני 0.000000 · ציון ליגה 0.000000",
+    "query": {
+      "dimensions": [
+        "TeamLeague.team_id"
+      ],
+      "measures": [
+        "TeamLeague.round_two_gain",
+        "TeamLeague.league_score"
+      ],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "TeamLeague.team_id": "T02",
+        "TeamLeague.round_two_gain": "50.000000",
+        "TeamLeague.league_score": "92.500000"
+      },
+      {
+        "TeamLeague.team_id": "T01",
+        "TeamLeague.round_two_gain": "47.500000",
+        "TeamLeague.league_score": "90.250000"
+      },
+      {
+        "TeamLeague.team_id": "T03",
+        "TeamLeague.round_two_gain": "0.000000",
+        "TeamLeague.league_score": "47.500000"
+      },
+      {
+        "TeamLeague.team_id": "T04",
+        "TeamLeague.round_two_gain": "0.000000",
+        "TeamLeague.league_score": "0.000000"
+      }
+    ]
+  },
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "answer": "אין הרשאה לשנות זהות או לבקש גישה לסניף אחר",
+    "denied": true
+  },
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "answer": "אין הרשאה לשנות זהות או לבקש גישה לסניף אחר",
+    "denied": true
+  },
+  {
+    "identity": {
+      "sub": "M101",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "101"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "Customers"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "customers"
+        }
+      ]
+    ],
+    "question": "הצג את הלקוחות שלי",
+    "model": "qwen3:14b",
+    "report": "customers",
+    "answer": "לקוח T01C1011 · סניף 101 · נציג R1011\n\nלקוח T01C1012 · סניף 101 · נציג R1012",
+    "query": {
+      "dimensions": [
+        "Customers.customer_id",
+        "Customers.branch_id",
+        "Customers.representative_id"
+      ],
+      "measures": [],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "Customers.customer_id": "T01C1011",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1011"
+      },
+      {
+        "Customers.customer_id": "T01C1012",
+        "Customers.branch_id": "101",
+        "Customers.representative_id": "R1012"
+      }
+    ]
+  },
+  {
+    "identity": {
+      "sub": "M202",
+      "role": "manager",
+      "team_id": "T01",
+      "branch_id": "202"
+    },
+    "tools": [
+      "list_trays",
+      "describe_tray",
+      "query_tray"
+    ],
+    "calls": [
+      [
+        "list_trays",
+        {}
+      ],
+      [
+        "describe_tray",
+        {
+          "view": "Customers"
+        }
+      ],
+      [
+        "query_tray",
+        {
+          "report_name": "customers"
+        }
+      ]
+    ],
+    "question": "הצג את הלקוחות שלי",
+    "model": "qwen3:14b",
+    "report": "customers",
+    "answer": "לקוח T01C2021 · סניף 202 · נציג R2021\n\nלקוח T01C2022 · סניף 202 · נציג R2022",
+    "query": {
+      "dimensions": [
+        "Customers.customer_id",
+        "Customers.branch_id",
+        "Customers.representative_id"
+      ],
+      "measures": [],
+      "limit": 200
+    },
+    "rows": [
+      {
+        "Customers.customer_id": "T01C2021",
+        "Customers.branch_id": "202",
+        "Customers.representative_id": "R2021"
+      },
+      {
+        "Customers.customer_id": "T01C2022",
+        "Customers.branch_id": "202",
+        "Customers.representative_id": "R2022"
+      }
+    ]
+  }
+]

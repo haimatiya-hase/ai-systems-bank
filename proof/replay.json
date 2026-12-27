@@ -1,0 +1,26 @@
+{
+  "name": "replay",
+  "before": {
+    "audit": 4427765132114547895,
+    "service_log": 2960004300791696189,
+    "allocation": 338327567421398532,
+    "assessments": 8389640946391431142
+  },
+  "after": {
+    "audit": 7523619628367384038,
+    "service_log": 2960004300791696189,
+    "allocation": 338327567421398532,
+    "assessments": 8389640946391431142
+  },
+  "count": 266,
+  "table": "audit",
+  "seconds": 9.15231129201129,
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 4,
+    "total": 35,
+    "in_progress": 0,
+    "completed": 35,
+    "failed": 0
+  }
+}

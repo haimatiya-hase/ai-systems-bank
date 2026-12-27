@@ -1,0 +1,26 @@
+{
+  "name": "reopen",
+  "before": {
+    "audit": 196063440402184574,
+    "service_log": 8779091945997531682,
+    "allocation": 338327567421398532,
+    "assessments": 741699136657091129
+  },
+  "after": {
+    "audit": 6372781818633526401,
+    "service_log": 5483346492566574941,
+    "allocation": 338327567421398532,
+    "assessments": 741699136657091129
+  },
+  "count": 202,
+  "table": "service_log",
+  "seconds": 13.012507333012763,
+  "job": "0c8c64a1ce0fc4d5b0d6d5a6519b7164",
+  "checkpoints": {
+    "restored": 0,
+    "total": 29,
+    "in_progress": 0,
+    "completed": 29,
+    "failed": 0
+  }
+}

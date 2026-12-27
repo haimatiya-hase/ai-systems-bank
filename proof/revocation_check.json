@@ -1,0 +1,44 @@
+{
+  "input": {
+    "team_id": "T01",
+    "case_id": "CASE-01",
+    "branch_id": "101",
+    "manager_id": "M101",
+    "representative_id": "R1011",
+    "customer_id": "T01C1011",
+    "service_type": "account_information",
+    "priority": "normal",
+    "target": 30,
+    "wave": 1,
+    "schema_version": 1,
+    "service_id": "T01-S01",
+    "event_id": "T01-S01-evaluation-4",
+    "event_type": "evaluation",
+    "event_version": 4,
+    "occurred_at": "2026-12-15T09:34:00+00:00",
+    "ingested_at": "2026-12-15T09:34:01+00:00",
+    "channel": "chat",
+    "status": "revoked",
+    "actor": "judge",
+    "evaluation_id": "T01-E01",
+    "evaluation_version": 4,
+    "closure": 4,
+    "q": [
+      "complete",
+      "complete",
+      "complete",
+      "partial"
+    ],
+    "d": [
+      "complete",
+      "complete",
+      "complete",
+      "complete"
+    ],
+    "rating": 5,
+    "note": "Synthetic rubric: all documentation present. Q4 reflects clarity.",
+    "approver": "judge"
+  },
+  "expected": [],
+  "actual": []
+}

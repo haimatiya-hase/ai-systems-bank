@@ -1,0 +1,8 @@
+.private/
+.env
+.venv/
+__pycache__/
+.*cache/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
