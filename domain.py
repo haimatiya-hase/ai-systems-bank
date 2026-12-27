@@ -111,6 +111,13 @@ def groups(w):
 
 
 def authorize(user, e):
+    import jsonschema
+
+    jsonschema.validate(
+        e,
+        json.loads(Path("event.schema.json").read_text()),
+        format_checker=jsonschema.FormatChecker(),
+    )
     a = allocation("T01", e["case_id"])
     if any(e.get(k) != v for k, v in a.items()) or e["actor"] != user:
         raise PermissionError("Assignment mismatch")

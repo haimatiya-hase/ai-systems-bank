@@ -169,10 +169,14 @@ if __name__ == "__main__":
 
     with gr.Blocks(title="Service League") as ui:
         gr.Markdown("# Service League · Bank 03")
+        gr.Markdown(
+            "Local demonstration · Synthetic accounts · [Switch account](/logout?all_session=false)"
+        )
         with gr.Tab("Analytics"):
             q = gr.Dropdown(
                 QUESTIONS + ["catalog"],
                 label="Question",
+                elem_id="question",
                 value=QUESTIONS[0],
                 allow_custom_value=True,
             )
@@ -181,6 +185,9 @@ if __name__ == "__main__":
             proof = gr.JSON(label="Verified evidence")
             go.click(ask, q, [out, proof])
         with gr.Tab("Submit event"):
+            gr.Markdown(
+                "Submit a JSON event matching event.schema.json for your assigned case."
+            )
             e = gr.Code(language="json", label="Service or evaluation")
             gr.Button("Publish").click(send, e, gr.JSON(label="Delivery receipt"))
     ui.launch(
@@ -188,7 +195,8 @@ if __name__ == "__main__":
             u in users and hmac.compare_digest(users[u].encode(), p.encode())
         ),
         server_name="127.0.0.1",
-        server_port=7863,
+        server_port=int(os.getenv("BANK3_PORT", "7863")),
         share=False,
+        css="#question input, #question ul {direction:rtl;text-align:right}",
         blocked_paths=[str(Path(".private").resolve()), str(Path(".env").resolve())],
     )

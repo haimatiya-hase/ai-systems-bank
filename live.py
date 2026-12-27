@@ -103,29 +103,36 @@ def capture(name, expected):
         count(table)
     src = sql(league)
     d = time.monotonic()
-    resp = cube("load", token("league"), report("league"))["data"]
-    c = time.monotonic()
-    scores = {
-        x["TeamLeague.team_id"]: float(x["TeamLeague.league_score"]) for x in resp
-    }
-    assert (
-        scores
-        == {x["team_id"]: float(x["league_score"]) for x in src}
-        == dict(zip(TEAMS, expected))
-    ), scores
-    pg, denied = sql_cube()
-    assert {k: float(v) for k, v in pg.items()} == scores
-    dashboard = Board().read()
+    authoritative = {x["team_id"]: float(x["league_score"]) for x in src}
+    assert authoritative == dict(zip(TEAMS, expected)), authoritative
+    refresh_attempts = []
+    for attempt in range(10):
+        resp = cube("load", token("league"), report("league"))["data"]
+        c = time.monotonic()
+        scores = {
+            x["TeamLeague.team_id"]: float(x["TeamLeague.league_score"]) for x in resp
+        }
+        refresh_attempts.append(scores)
+        if scores == authoritative:
+            pg, denied = sql_cube()
+            dashboard = Board().read()
+            chart_scores = {
+                x["team_id"]: float(x["league_score"])
+                for x in dashboard["League standings"]
+            }
+            if chart_scores == scores == {k: float(v) for k, v in pg.items()}:
+                break
+        time.sleep(3)
+    else:
+        raise RuntimeError(f"Consumer refresh lag: {refresh_attempts}")
     end = time.monotonic()
-    assert {
-        x["team_id"]: float(x["league_score"]) for x in dashboard["League standings"]
-    } == scores
     save(
         name,
         dict(
             **flink(),
             snapshot=snapshots(),
             expected=expected,
+            refresh_attempts=refresh_attempts,
             source=src,
             rest=resp,
             sql=pg,

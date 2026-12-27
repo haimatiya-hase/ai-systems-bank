@@ -1,5 +1,6 @@
 """Authenticated direct API checks. The positive write is an intentional replay."""
 
+import os
 from gradio_client import Client
 from gradio_client.exceptions import AppError
 from domain import *
@@ -9,7 +10,11 @@ def check():
     users = dict(x.split("\t") for x in Path(".private/users").read_text().splitlines())
 
     def login(n):
-        return Client("http://127.0.0.1:7863/", auth=(n, users[n]), verbose=False)
+        return Client(
+            "http://127.0.0.1:" + os.getenv("BANK3_PORT", "7863") + "/",
+            auth=(n, users[n]),
+            verbose=False,
+        )
 
     rep = login("R1011")
     mgr = login("M101")

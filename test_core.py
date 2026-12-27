@@ -137,3 +137,16 @@ def test_sql():
         close(case, ratio=r)
         grade(case)
         assert next(x["sla"] for x in run(scored) if x["case_id"] == case) == expected
+
+
+def test_producer_rejects_unrecognized_score_and_incomplete_event():
+    import jsonschema
+
+    event = service("T01", "CASE-01")[0]
+    for broken in (
+        dict(event, score=100),
+        dict(event, occurred_at="invalid"),
+        dict(event, event_version=0),
+    ):
+        with pytest.raises(jsonschema.ValidationError):
+            authorize("R1011", broken)

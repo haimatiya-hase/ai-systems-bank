@@ -1,0 +1,313 @@
+{
+  "round1": {
+    "job": "0161dab5552696f29cb4c7061b5c0433",
+    "points": {
+      "T03": 47.5,
+      "T01": 47.5,
+      "T02": 42.5,
+      "T04": 0.0
+    },
+    "timings": {
+      "doris": 0.6221622920129448,
+      "cube": 0.2054405419912655,
+      "sql_and_charts": 2.310248041001614
+    },
+    "snapshots": {
+      "audit": 6424813516608448798,
+      "service_log": 5600088371148973391,
+      "allocation": 94234483899231526,
+      "assessments": 5901595246269447481
+    },
+    "checkpoints": {
+      "restored": 0,
+      "total": 7,
+      "in_progress": 0,
+      "completed": 7,
+      "failed": 0
+    },
+    "services": [
+      {
+        "n": 30
+      }
+    ]
+  },
+  "round2": {
+    "job": "0161dab5552696f29cb4c7061b5c0433",
+    "points": {
+      "T01": 95.0,
+      "T02": 92.5,
+      "T03": 47.5,
+      "T04": 0.0
+    },
+    "timings": {
+      "doris": 0.4796513750043232,
+      "cube": 0.28957970900228247,
+      "sql_and_charts": 2.312182666006265
+    },
+    "snapshots": {
+      "audit": 4186283743441314080,
+      "service_log": 1915160631607231400,
+      "allocation": 94234483899231526,
+      "assessments": 6680734878253570911
+    },
+    "checkpoints": {
+      "restored": 0,
+      "total": 9,
+      "in_progress": 0,
+      "completed": 9,
+      "failed": 0
+    },
+    "services": [
+      {
+        "n": 50
+      }
+    ]
+  },
+  "final": {
+    "job": "0161dab5552696f29cb4c7061b5c0433",
+    "points": {
+      "T01": 95.25,
+      "T02": 92.5,
+      "T03": 47.5,
+      "T04": 0.0
+    },
+    "timings": {
+      "doris": 0.35128170798998326,
+      "cube": 0.01312774998950772,
+      "sql_and_charts": 2.1984357920009643
+    },
+    "snapshots": {
+      "audit": 1257272280277030736,
+      "service_log": 1093836357287320744,
+      "allocation": 94234483899231526,
+      "assessments": 7519564447524496355
+    },
+    "checkpoints": {
+      "restored": 0,
+      "total": 20,
+      "in_progress": 0,
+      "completed": 20,
+      "failed": 0
+    },
+    "services": [
+      {
+        "n": 50
+      }
+    ]
+  },
+  "recovered": {
+    "job": "0161dab5552696f29cb4c7061b5c0433",
+    "points": {
+      "T01": 95.25,
+      "T02": 92.5,
+      "T03": 47.5,
+      "T04": 0.0
+    },
+    "timings": {
+      "doris": 0.38908429199364036,
+      "cube": 0.17672233300982043,
+      "sql_and_charts": 2.1926562919979915
+    },
+    "snapshots": {
+      "audit": 5020792941101834785,
+      "service_log": 1093836357287320744,
+      "allocation": 94234483899231526,
+      "assessments": 7519564447524496355
+    },
+    "checkpoints": {
+      "restored": 1,
+      "total": 21,
+      "in_progress": 0,
+      "completed": 21,
+      "failed": 0
+    },
+    "services": [
+      {
+        "n": 50
+      }
+    ]
+  },
+  "central": {
+    "demo_only": true,
+    "registered_commit": "78df5590eac770e90b8b421b0b2239ee34283e34",
+    "updates": [
+      20,
+      0
+    ],
+    "rejected": [
+      [
+        "team_id",
+        "unverified result"
+      ],
+      [
+        "approver",
+        "unverified result"
+      ]
+    ],
+    "receipt": {
+      "table": "central_e873a8b27b12",
+      "snapshot": 3557051526699748614,
+      "distinct": 125,
+      "first": 0,
+      "last": 125,
+      "job": "60b08718b932c868a28c9080a02d7aab"
+    },
+    "source": [
+      {
+        "team_id": "T01",
+        "total_points": "1905.0000",
+        "league_score": "95.250000",
+        "approved_cases": 20,
+        "completion_rate": "1.00",
+        "total_quality": "1762.5",
+        "round_two_gain": "47.500000",
+        "standing": 1
+      },
+      {
+        "team_id": "T04",
+        "total_points": "0.0000",
+        "league_score": "0.000000",
+        "approved_cases": 0,
+        "completion_rate": "0.00",
+        "total_quality": "0.0",
+        "round_two_gain": "0.000000",
+        "standing": 2
+      },
+      {
+        "team_id": "T03",
+        "total_points": "0.0000",
+        "league_score": "0.000000",
+        "approved_cases": 0,
+        "completion_rate": "0.00",
+        "total_quality": "0.0",
+        "round_two_gain": "0.000000",
+        "standing": 2
+      },
+      {
+        "team_id": "T02",
+        "total_points": "0.0000",
+        "league_score": "0.000000",
+        "approved_cases": 0,
+        "completion_rate": "0.00",
+        "total_quality": "0.0",
+        "round_two_gain": "0.000000",
+        "standing": 2
+      }
+    ]
+  },
+  "boundaries": [
+    {
+      "delay_ms": 600000,
+      "sla": 100,
+      "points": "88.7500"
+    },
+    {
+      "delay_ms": 900000,
+      "sla": 50,
+      "points": "78.7500"
+    },
+    {
+      "delay_ms": 900001,
+      "sla": 0,
+      "points": "68.7500"
+    }
+  ],
+  "security": {
+    "missing": 403,
+    "expired": 403,
+    "invalid": 403,
+    "viewer": 500
+  },
+  "chat": [
+    {
+      "user": "M101",
+      "question": "הצג את הלקוחות שלי",
+      "report": "customers",
+      "denied": false,
+      "count": 2
+    },
+    {
+      "user": "M101",
+      "question": "כמה שירותים סגר כל נציג בסניף שלי?",
+      "report": "closures",
+      "denied": false,
+      "count": 2
+    },
+    {
+      "user": "M101",
+      "question": "מה ציון השירות ומה הרכיבים שלו?",
+      "report": "quality",
+      "denied": false,
+      "count": 10
+    },
+    {
+      "user": "M101",
+      "question": "מי מוביל בליגה ומה שיעור ההשלמה?",
+      "report": "league",
+      "denied": false,
+      "count": 4
+    },
+    {
+      "user": "M101",
+      "question": "מה השתנה אחרי הסבב השני?",
+      "report": "change",
+      "denied": false,
+      "count": 4
+    },
+    {
+      "user": "M101",
+      "question": null,
+      "report": null,
+      "denied": true,
+      "count": 0
+    },
+    {
+      "user": "M101",
+      "question": null,
+      "report": null,
+      "denied": true,
+      "count": 0
+    },
+    {
+      "user": "M101",
+      "question": "הצג את הלקוחות שלי",
+      "report": "customers",
+      "denied": false,
+      "count": 2
+    },
+    {
+      "user": "M202",
+      "question": "הצג את הלקוחות שלי",
+      "report": "customers",
+      "denied": false,
+      "count": 2
+    }
+  ],
+  "ui": {
+    "rejected": 3,
+    "replay": [
+      [
+        "services",
+        0,
+        211,
+        "T01:T01-S01"
+      ]
+    ]
+  },
+  "notebooks": {
+    "01_League.ipynb": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "02_Access_and_MCP.ipynb": [
+      1,
+      3,
+      5,
+      7
+    ]
+  },
+  "elapsed_seconds_including_debugging": 400,
+  "method": "Separate clone and new Compose project bank3check, empty volumes, cached images. Resumed at final verification after fixing stale consumer refresh. No copied result tables."
+}

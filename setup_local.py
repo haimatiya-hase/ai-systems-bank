@@ -8,7 +8,8 @@ if not Path(".env").exists():
         "".join(
             k + secrets.token_hex(24) + "\n"
             for k in Path(".env.example").read_text().splitlines()
-            if not k.startswith("OPENAI")
+            if k == "DORIS_ROOT="
+            or (k.endswith("_KEY=") and not k.startswith("OPENAI"))
         )
     )
 if not Path(".private/users").exists():

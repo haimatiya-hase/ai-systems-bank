@@ -1,0 +1,363 @@
+{
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "team_id",
+        "case_id",
+        "branch_id",
+        "manager_id",
+        "representative_id",
+        "customer_id",
+        "service_type",
+        "priority",
+        "target",
+        "wave",
+        "schema_version",
+        "service_id",
+        "event_id",
+        "event_type",
+        "event_version",
+        "occurred_at",
+        "ingested_at",
+        "channel",
+        "status",
+        "actor",
+        "note"
+      ],
+      "properties": {
+        "team_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "case_id": {
+          "enum": [
+            "CASE-01",
+            "CASE-02",
+            "CASE-03",
+            "CASE-04",
+            "CASE-05",
+            "CASE-06",
+            "CASE-07",
+            "CASE-08",
+            "CASE-09",
+            "CASE-10",
+            "CASE-11",
+            "CASE-12",
+            "CASE-13",
+            "CASE-14",
+            "CASE-15",
+            "CASE-16",
+            "CASE-17",
+            "CASE-18",
+            "CASE-19",
+            "CASE-20"
+          ]
+        },
+        "branch_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "manager_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "representative_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "customer_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "service_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "priority": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "wave": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "service_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "event_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "event_type": {
+          "enum": [
+            "service_opened",
+            "first_response",
+            "resolved",
+            "closed",
+            "note",
+            "reopened"
+          ]
+        },
+        "event_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "ingested_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "channel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "status": {
+          "enum": [
+            "open",
+            "in_progress",
+            "resolved",
+            "closed"
+          ]
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "team_id",
+        "case_id",
+        "branch_id",
+        "manager_id",
+        "representative_id",
+        "customer_id",
+        "service_type",
+        "priority",
+        "target",
+        "wave",
+        "schema_version",
+        "service_id",
+        "event_id",
+        "event_type",
+        "event_version",
+        "occurred_at",
+        "ingested_at",
+        "channel",
+        "status",
+        "actor",
+        "evaluation_id",
+        "evaluation_version",
+        "closure",
+        "q",
+        "d",
+        "rating",
+        "note",
+        "approver"
+      ],
+      "properties": {
+        "team_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "case_id": {
+          "enum": [
+            "CASE-01",
+            "CASE-02",
+            "CASE-03",
+            "CASE-04",
+            "CASE-05",
+            "CASE-06",
+            "CASE-07",
+            "CASE-08",
+            "CASE-09",
+            "CASE-10",
+            "CASE-11",
+            "CASE-12",
+            "CASE-13",
+            "CASE-14",
+            "CASE-15",
+            "CASE-16",
+            "CASE-17",
+            "CASE-18",
+            "CASE-19",
+            "CASE-20"
+          ]
+        },
+        "branch_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "manager_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "representative_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "customer_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "service_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "priority": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "wave": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schema_version": {
+          "const": 1
+        },
+        "service_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "event_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "event_type": {
+          "const": "evaluation"
+        },
+        "event_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "ingested_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "channel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "approved",
+            "revoked"
+          ]
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "evaluation_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "evaluation_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "closure": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "q": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "enum": [
+              "complete",
+              "partial",
+              "missing"
+            ]
+          }
+        },
+        "d": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "enum": [
+              "complete",
+              "partial",
+              "missing"
+            ]
+          }
+        },
+        "rating": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "approver": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ]
+}
