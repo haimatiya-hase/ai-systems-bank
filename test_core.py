@@ -150,3 +150,15 @@ def test_producer_rejects_unrecognized_score_and_incomplete_event():
     ):
         with pytest.raises(jsonschema.ValidationError):
             authorize("R1011", broken)
+
+
+def test_external_off_by_default(monkeypatch):
+    from app import chat, QUESTIONS, asyncio
+
+    monkeypatch.delenv("ENABLE_OPENAI", raising=False)
+    with pytest.raises(PermissionError, match="External inference disabled"):
+        asyncio.run(chat("M101", QUESTIONS[0], "openai"))
+    monkeypatch.setenv("ENABLE_OPENAI", "1")
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    with pytest.raises(PermissionError, match="External inference disabled"):
+        asyncio.run(chat("M101", QUESTIONS[0], "openai"))

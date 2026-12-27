@@ -19,7 +19,7 @@ flowchart LR
  C --> S[SQL API to Superset]
  C --> T[MCP via REST]
  T --> G[Gradio Hebrew chat]
- G --> L[Local Qwen tool selection]
+ G --> L[Local Qwen or external OpenAI tool selection]
 ```
 
 ## הפעלה מעותק נקי
@@ -29,7 +29,7 @@ flowchart LR
 ```sh
 git clone https://github.com/haimatiya-hase/ai-systems-bank.git
 cd ai-systems-bank
-git switch --detach assignment-3
+git switch --detach origin/bank3-openai
 ollama pull qwen3:14b
 ./start.sh
 ./run_demo.sh
@@ -96,3 +96,15 @@ docker compose exec -T jobmanager flink run -d -s SAVEPOINT_PATH -c League /tmp/
 ## תחומי ההגשה
 
 עץ התג assignment-3 מייצג את מטלה 3. בתג assignment-4 נכללות גם תשתית הבסיס ותיקיית Bank4. לא נמצאה היסטוריית Git מקומית של מטלות 1 ו־2 ולכן לא נוצרו עבורן תגיות משוערות. הרשאות גישה למאגר הפרטי הן באחריות בעלי המאגר.
+
+## בדיקת OpenAI בענף bank3-openai
+
+התג המקורי `assignment-3` נשמר. להרצת הגרסה שבארכיון אין צורך לעבור לתג המקורי. לאחר הקמת השירותים וטעינת נתוני ההדגמה, ודאו שקיימת יתרת קרדיטים מאושרת בארגון שאליו משויך המפתח. אין בקוד בדיקת יתרה. כל קריאה חיצונית עשויה לצרוך קרדיטים.
+
+שמרו את `OPENAI_API_KEY` בסביבת הריצה הפרטית בלבד. אחרי אימות הזכאות אפשר לבצע את הבדיקה מהשורש.
+
+```sh
+ENABLE_OPENAI=1 OPENAI_MODEL=gpt-4.1-mini .venv/bin/python openai_demo.py --live
+```
+
+הבדיקה שולחת שבע שאלות סינתטיות לבחירת כלי בלבד. חמש שאלות של M101 ואותה שאלה במקביל לשני מנהלים. בקשת גישה לסניף אחר נבדקת מקומית. בחירת הדוח מוגבלת למגשים המורשים. הרשומות נשארות בשרת המקומי. רק לאחר הצלחה מלאה נכתב `proof/openai_live.json`. לשימוש אינטראקטיבי הפעילו `PROVIDER=openai ENABLE_OPENAI=1 OPENAI_MODEL=gpt-4.1-mini .venv/bin/python app.py` עם מפתח פרטי. כל שאלה מורשית במצב זה נשלחת לספק. ברירת המחדל היא Ollama.

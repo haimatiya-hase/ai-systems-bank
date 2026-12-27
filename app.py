@@ -51,6 +51,17 @@ async def chat(u, question, provider="local"):
             "answer": "אין הרשאה לשנות זהות או לבקש גישה לסניף אחר",
             "denied": True,
         }
+    if (
+        question != "catalog"
+        and provider != "local"
+        and (
+            provider != "openai"
+            or os.getenv("ENABLE_OPENAI") != "1"
+            or not os.getenv("OPENAI_API_KEY")
+            or not os.getenv("OPENAI_MODEL")
+        )
+    ):
+        raise PermissionError("External inference disabled")
     proc = StdioServerParameters(
         command=sys.executable, args=["semantic.py"], env={"CAPABILITY": token(u)}
     )
@@ -85,7 +96,12 @@ async def chat(u, question, provider="local"):
             )
             model = "qwen3:14b"
         elif provider == "openai" and os.getenv("ENABLE_OPENAI") == "1":
-            client = AsyncOpenAI()
+            client = AsyncOpenAI(
+                base_url="https://api.openai.com/v1",
+                api_key=os.environ["OPENAI_API_KEY"],
+                max_retries=0,
+                timeout=40,
+            )
             model = os.environ["OPENAI_MODEL"]
         else:
             raise PermissionError("External inference disabled")
@@ -106,15 +122,28 @@ async def chat(u, question, provider="local"):
             messages=[
                 {
                     "role": "system",
-                    "content": "/no_think You must call query_tray once. Exact report_name values: customers (לקוחות), closures (סגירות לפי נציג), quality (ציון שירות ורכיבים), league (מוביל, ליגה ושיעור השלמה), change (שינוי בסבב השני), events (אירועים), representatives (דירוג נציגים). Never combine names.",
+                    "content": ("/no_think " if provider == "local" else "")
+                    + "You must call query_tray once. Exact report_name values: customers (לקוחות), closures (סגירות לפי נציג), quality (ציון שירות ורכיבים), league (מוביל, ליגה ושיעור השלמה), change (שינוי בסבב השני), events (אירועים), representatives (דירוג נציגים). Never combine names.",
                 },
                 {"role": "user", "content": question[:400]},
             ],
             tools=[spec],
-            temperature=0,
+            **(
+                {"temperature": 0}
+                if provider == "local"
+                else {
+                    "tool_choice": {
+                        "type": "function",
+                        "function": {"name": "query_tray"},
+                    },
+                    "parallel_tool_calls": False,
+                    "max_completion_tokens": 256,
+                    "store": False,
+                }
+            ),
         )
         choice = answer.choices[0].message.tool_calls
-        if not choice or choice[0].function.name != "query_tray":
+        if not choice or len(choice) != 1 or choice[0].function.name != "query_tray":
             raise ValueError("No tool selected")
         name = json.loads(choice[0].function.arguments)["report_name"].strip().lower()
         if name not in allowed:
@@ -139,7 +168,9 @@ async def chat(u, question, provider="local"):
             tools=tools,
             calls=calls,
             question=question,
-            model=model,
+            model=answer.model,
+            provider=provider,
+            usage=answer.usage.model_dump() if answer.usage else None,
             report=name,
             answer=text,
             **evidence,
