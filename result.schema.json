@@ -1,0 +1,218 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "case_pack_id": {
+      "const": "BANK-SERVICE-LEAGUE-2026-V1"
+    },
+    "team_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "case_id": {
+      "enum": [
+        "CASE-01",
+        "CASE-02",
+        "CASE-03",
+        "CASE-04",
+        "CASE-05",
+        "CASE-06",
+        "CASE-07",
+        "CASE-08",
+        "CASE-09",
+        "CASE-10",
+        "CASE-11",
+        "CASE-12",
+        "CASE-13",
+        "CASE-14",
+        "CASE-15",
+        "CASE-16",
+        "CASE-17",
+        "CASE-18",
+        "CASE-19",
+        "CASE-20"
+      ]
+    },
+    "result_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "submission_commit": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "service": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "service_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branch_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "customer_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "representative_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "event_version": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "status": {
+              "enum": [
+                "open",
+                "in_progress",
+                "resolved",
+                "closed"
+              ]
+            },
+            "opened_at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "first_response_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "closure": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "service_id",
+            "branch_id",
+            "customer_id",
+            "representative_id",
+            "event_version",
+            "status",
+            "opened_at",
+            "first_response_at",
+            "closure"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "evaluation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evaluation_version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "actor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "approver": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "q": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "missing",
+                "partial",
+                "complete"
+              ]
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "d": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "missing",
+                "partial",
+                "complete"
+              ]
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "rating": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "closure": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "status": {
+            "enum": [
+              "approved",
+              "draft",
+              "revoked"
+            ]
+          }
+        },
+        "required": [
+          "evaluation_id",
+          "evaluation_version",
+          "actor",
+          "approver",
+          "q",
+          "d",
+          "rating",
+          "note",
+          "closure",
+          "status"
+        ]
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_pack_id",
+    "team_id",
+    "case_id",
+    "result_version",
+    "submission_commit",
+    "service",
+    "evaluations",
+    "evidence_refs"
+  ]
+}
