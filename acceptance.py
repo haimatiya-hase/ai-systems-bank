@@ -169,7 +169,7 @@ def build():
     Path("evidence.json").write_text(
         json.dumps(
             dict(
-                scope="Synthetic local demonstration. No official approval or hosted OpenAI call.",
+                scope="Synthetic league. No official approval. Hosted evidence is verified separately by test_openai_evidence.py.",
                 job=read("recovered")["job"],
                 snapshots=read("recovered")["snapshot"],
                 offset_files=sorted(
