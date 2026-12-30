@@ -110,6 +110,14 @@ def groups(w):
     ]
 
 
+# Server-owned case allocation. Only the synthetic T01 reviewer is enrolled.
+REVIEW_CASES = {("T01", "judge"): tuple(sorted(CASES))}
+
+
+def can_review(user, team, case):
+    return case in REVIEW_CASES.get((team, user), ())
+
+
 def authorize(user, e):
     import jsonschema
 
@@ -122,7 +130,7 @@ def authorize(user, e):
     if any(e.get(k) != v for k, v in a.items()) or e["actor"] != user:
         raise PermissionError("Assignment mismatch")
     if e["event_type"] == "evaluation":
-        if user != "judge" or e.get("approver") != (
+        if not can_review(user, e["team_id"], e["case_id"]) or e.get("approver") != (
             "judge" if e["status"] != "draft" else None
         ):
             raise PermissionError("Judge required")

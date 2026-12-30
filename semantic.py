@@ -58,7 +58,7 @@ REPORTS = {
     "representatives": (
         "Representatives",
         "representative_id",
-        "average_score completion_rate on_target standing",
+        "service_count completed average_score completion_rate on_target standing",
     ),
 }
 

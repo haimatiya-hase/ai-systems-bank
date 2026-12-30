@@ -43,16 +43,18 @@ valid = f"""select s.*,e.evaluation_version,e.evaluation_id,
  from {cur} s join {ev} e on s.service_id=e.service_id and s.closure=e.closure
  where s.status='closed' and s.delay_ms>=0 and e.status='approved'"""
 scored = f"""select component.*,cast(0.40*quality+0.25*satisfaction+0.20*sla+0.15*documentation as decimal(12,4)) as points from ({valid}) component"""
-eligible = f"""select a.*,v.points,v.quality,v.sla from ({a}) a left join ({scored}) v on a.team_id=v.team_id and a.case_id=v.case_id"""
+rep_base = f"""select a.*,u.service_id,v.points,v.quality,v.sla from ({a}) a left join ({cur}) u on a.team_id=u.team_id and a.case_id=u.case_id left join ({scored}) v on a.team_id=v.team_id and a.case_id=v.case_id"""
+eligible = f"""select a.*,v.points,v.quality,v.sla from ({a}) a left join ({scored}) v
+ on a.team_id=v.team_id and a.case_id=v.case_id"""
 totals = f"""select team_id,sum(coalesce(points,0)) as total_points,
  sum(coalesce(points,0))*0.05 as league_score,count(points) as approved_cases,
  count(points)*0.05 as completion_rate,sum(coalesce(quality,0)) as total_quality,
  sum(case when wave=2 then coalesce(points,0) else 0 end)*0.05 as round_two_gain
  from ({eligible}) eligible group by team_id"""
 league = f"""select totals.*,rank() over(order by league_score desc,approved_cases desc,total_quality desc) as standing from ({totals}) totals"""
-reps = f"""select team_id,branch_id,manager_id,representative_id,count(points) as completed,avg(points) as average_score,
+reps = f"""select team_id,branch_id,manager_id,representative_id,count(service_id) as service_count,count(points) as completed,avg(points) as average_score,
  count(points)*1.0/count(*) as completion_rate,avg(case when sla=100 then 1.0 when sla is not null then 0.0 end) as on_target
- from ({eligible}) eligible group by team_id,branch_id,manager_id,representative_id"""
+ from ({rep_base}) eligible group by team_id,branch_id,manager_id,representative_id"""
 reps = f"""select r.*,rank() over(partition by team_id order by average_score desc,completed desc) as standing from ({reps}) r"""
 titles = dict(
     zip(
@@ -60,6 +62,11 @@ titles = dict(
         "קבוצה סניף מנהל נציג לקוח מקרה סוג שירות אירוע פעולה מצב מועד גרסה הערכה גרסת_הערכה איכות שביעות_רצון זמן_תגובה תיעוד ציון הושלמו ממוצע שיעור_השלמה עמידה_ביעד נקודות ציון_ליגה מקרים_מאושרים סך_איכות דירוג תרומת_סבב_שני נסגרו רשומות".split(),
     )
 )
+
+
+titles["service_count"] = "מספר שירותים שנפתחו"
+service_state = f"""select s.*,case when s.status='closed' and v.service_id is null then 1 else 0 end as pending
+ from ({cur}) s left join ({valid}) v on s.team_id=v.team_id and s.service_id=v.service_id"""
 
 
 def render():
@@ -82,6 +89,8 @@ def render():
         }
         measures["row_count"] = dict(type="count", title="מספר רשומות")
         if closed:
+            measures["open_count"] = dict(type="sum", sql="CASE WHEN status!='closed' THEN 1 ELSE 0 END", title="שירותים שטרם נסגרו")
+            measures["pending_approval_count"] = dict(type="sum", sql="pending", title="שירותים סגורים ללא אישור תקף")
             measures["closed_count"] = dict(
                 type="sum",
                 sql="CASE WHEN status='closed' THEN 1 ELSE 0 END",
@@ -101,6 +110,8 @@ def render():
             if name == "TeamLeague"
             else ["teacher", "manager", "rep", "judge"]
         ):
+            if group == "judge" and name in ("Customers", "Representatives"):
+                continue
             scope = (
                 []
                 if group == "teacher" or name == "TeamLeague"
@@ -117,6 +128,8 @@ def render():
                 + "]}"
                 for k in scope
             )
+            if group == "judge" and name != "TeamLeague":
+                filters += ",{member:'case_id',operator:'equals',values:securityContext.review_cases}"
             row = "filters:[" + filters + "]" if scope else "allow_all:true"
             policies.append(
                 "{group:'"
@@ -152,12 +165,12 @@ def render():
         "נציגים ודירוג בקבוצה",
         reps,
         "team_id branch_id manager_id representative_id",
-        "completed average_score completion_rate on_target standing",
+        "service_count completed average_score completion_rate on_target standing",
     )
     view(
         "Service",
         "מצב שירות נוכחי",
-        "select * from " + cur + " current_services",
+        service_state,
         base + " service_id status event_version",
         closed=True,
     )

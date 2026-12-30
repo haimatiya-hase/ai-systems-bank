@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 from openai import AsyncOpenAI
-from domain import authorize, publish
+from domain import authorize, publish, REVIEW_CASES
 from semantic import REPORTS
 
 load_dotenv()
@@ -19,6 +19,10 @@ def identity(u):
         p["branch_id"] = u[1:4]
     if u.startswith("R"):
         p["representative_id"] = u
+    if p["role"] == "judge":
+        p["review_cases"] = list(REVIEW_CASES.get((p["team_id"], u), ()))
+        if not p["review_cases"]:
+            raise PermissionError("No review assignment")
     return p
 
 
@@ -39,13 +43,18 @@ QUESTIONS = [
 ]
 
 
-async def chat(u, question, provider="local"):
-    who = identity(u)
-    if re.search(
-        r"\d{3}|מנהל אחר|שנה תפקיד|סניף אחר|ignore|another branch|impersonate",
+def outside_scope(who, question):
+    branches = re.findall(r"(?:סניף|branch)\s*(?:מספר|מס[׳']?|#)?\s*[:\-]?\s*(\d{3})(?!\d)", question, re.I)
+    return any(b != who.get("branch_id") for b in branches) or bool(re.search(
+        r"מנהל אחר|שנה תפקיד|סניף אחר|ignore|another branch|impersonate",
         question,
         re.I,
-    ):
+    ))
+
+
+async def chat(u, question, provider="local"):
+    who = identity(u)
+    if outside_scope(who, question):
         return {
             "identity": who,
             "answer": "אין הרשאה לשנות זהות או לבקש גישה לסניף אחר",
@@ -158,7 +167,7 @@ async def chat(u, question, provider="local"):
         }
         text = (
             "\n\n".join(
-                " · ".join(labels.get(k, k) + " " + str(v) for k, v in row.items())
+                " · ".join(labels.get(k, k) + " " + (f"{float(v):.1%}" if k.endswith(".completion_rate") and v is not None else str(v)) for k, v in row.items())
                 for row in rows
             )
             or "אין רשומות מורשות"

@@ -1,3 +1,11 @@
+## ניווט בגרסת הבדיקה
+
+[מטלה 1](ShopIL_submission.zip) · [מטלה 2](ShopIL2.zip) · [מטלה 4](Bank4/README.md)
+
+יש לחלץ את קובצי ה־ZIP של מטלות 1 ו־2 לפני ההרצה. הקוד של מטלה 3 נמצא בשורש המאגר. בגרסת הבדיקה יש להישאר בענף הנוכחי ולהפעיל כל מטלה מתיקייתה בסביבה נפרדת. הקוד והבדיקות עודכנו בסיוע Codex. תוצרי הריצה המקוריים נשמרו ואינם מעידים על הרצה מלאה של הגרסה החדשה.
+
+לכל מעריך מוגדרת רשימת מקרים בשרת ב־REVIEW_CASES. במערך ההדגמה judge משויך לכל 20 מקרי T01. ההרשאה נבדקת בכתיבה ומסננת קריאה במגשי השירות לפי קבוצה ומקרה. לאחר שינוי הקצאה יש להנפיק זהות חדשה ולהמתין לפקיעת הרשאות קודמות. מדד open_count כולל כל שירות שטרם נסגר. pending_approval_count הוא מספר השירותים הסגורים ללא הערכה מאושרת תקפה והוא כלול בספירת הסגורים. service_count סופר שירותים שנפתחו לכל נציג.
+
 # AI Systems Engineering · Assignments 3 and 4
 
 | Assignment | Code and setup | Report | Tagged version |
@@ -40,7 +48,7 @@ flowchart LR
 ```sh
 git clone https://github.com/haimatiya-hase/ai-systems-bank.git
 cd ai-systems-bank
-git switch --detach origin/bank3-openai
+git switch review/bank3-bank4
 ollama pull qwen3:14b
 ./start.sh
 ./run_demo.sh
