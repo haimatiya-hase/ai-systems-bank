@@ -84,3 +84,11 @@ The separate UI sandbox exercises both roles through an isolated local Gradio se
 Assignment 4 version 2.0 requires Google ADK, retrieval, Ontop and the same language model across the three configurations. It does not prescribe an OpenAI endpoint. All 18 conversations used local Qwen3:14B. The optional OpenAI demonstration in the parent directory belongs to Assignment 3 only. No API credits or key are needed for Assignment 4.
 
 Run `python verify_recheck.py` from this directory to validate the [second capture](output/recheck/) offline. This checks recorded outputs and does not call a model. See [verification details](ACCEPTANCE.md) for the isolation procedure and the model's classification error.
+
+## Review changes
+
+Use Python 3.12.16 for reproduction. Frozen metrics and model fingerprints remain mandatory. A representative may request clarification with a reason. This closes the current draft for approval. Create a new offer after clarification. The customer cannot see or accept the old draft. The route query selects candidates and the database checks branch, skill, and active status again. An empty candidate set leaves the case unassigned.
+
+Run `python -m bank.ranking` for retrieval metrics. Nine supported questions in the original capture retrieved the expected passage at rank one. Three negative controls are evaluated separately. The sample is small and product filtering narrows the candidate set. B and C each matched six of six model decisions. This does not establish an incremental accuracy benefit from the graph. C adds graph evidence and eligibility checks. New comparison runs log actual read-tool calls, timestamps and outcomes. Historical captures predate these changes.
+
+Run the full suite in the isolated environment described above, including tests/test_clarification.py. Before presenting, use two separate authenticated browser sessions for the representative and customer and verify persistence after refreshing.
