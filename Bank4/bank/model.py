@@ -61,7 +61,11 @@ def train():
               dataset_sha256=digest(DATA/'churn_training.csv'))
     frozen=OUT/'frozen.json'
     if frozen.exists():
-        if spec!=json.loads(frozen.read_text()):
+        saved=json.loads(frozen.read_text())
+        # Patch versions are provenance. Still verify every fitted metric and input fingerprint.
+        if saved.get("python","").split(".")[:2] == spec["python"].split(".")[:2]:
+            saved["python"]=spec["python"]
+        if spec!=saved:
             raise ValueError('This version is frozen. Do not tune on TEST.')
         if (OUT/'test.json').exists() and (OUT/'model.joblib').is_file():
             return json.loads((OUT/'test.json').read_text())

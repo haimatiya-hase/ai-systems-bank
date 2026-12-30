@@ -87,22 +87,26 @@ def emit(agent,ctx,key,value):
       actions=EventActions(state_delta={key:value}),
       content=types.Content(role='model',parts=[types.Part(text=key)]))
 
+from .trace import ToolTrace
+
+def get_customer_features(db,s):
+    return db.execute("""select marketing_consent,commitment_preference, account_status='ACTIVE' as active,
+                exists(select 1 from contact_blocks where customer_id=c.customer_id) as contact_block,
+                exists(select 1 from service_cases where customer_id=c.customer_id and opened_at<%s
+                and (resolved_at is null or resolved_at>=%s) and requires_resolution_before_marketing) as service_block
+                from customers c where customer_id=%s""",(NOW,NOW,s['customer'])).fetchone()
+
 class RiskAgent(BaseAgent):
     async def _run_async_impl(self,ctx):
         s=ctx.session.state['request']
         if s['command']!='inspect': return
         with connect() as db:
-            data=assessment(db,s['actor'],s['customer'],s['product'],q=s['quantity'],level=s['level'],requested=s['requested'])
-            customer=db.execute("""select marketing_consent,commitment_preference, account_status='ACTIVE' as active,
-                exists(select 1 from contact_blocks where customer_id=c.customer_id) as contact_block,
-                exists(select 1 from service_cases where customer_id=c.customer_id and opened_at<%s
-                and (resolved_at is null or resolved_at>=%s) and requires_resolution_before_marketing) as service_block
-                from customers c where customer_id=%s""",(NOW,NOW,s['customer'])).fetchone()
+            trace=ToolTrace(BUDGET)
+            data=assessment(db,s['actor'],s['customer'],s['product'],q=s['quantity'],level=s['level'],requested=s['requested'],trace=trace)
+            customer=trace("get_customer_features",get_customer_features,db,s)
         data['customer_context']=customer
-        data['calls']=['get_customer_features','predict_churn','calculate_bill','simulate_plan_cost']
-        if s['level'] in ('B','C'): data['calls']+=['retrieve_product_terms','retrieve_policy']
-        data['calls']+=['graph:'+k for k in data['graph']]
-        if len(data['calls'])>BUDGET: raise ValueError('Tool limit exceeded')
+        data['calls']=[item['name'] for item in trace.entries]
+        data['trace']=trace.entries
         yield emit(self,ctx,'assessment',json.loads(json.dumps(data,default=str)))
 
 class ConversationAgent(BaseAgent):
@@ -173,7 +177,7 @@ async def benchmark():
             record=dict(case=i,configuration=level,rep=rep,customer=c,product=p,requested=requested,question=q,expected=expected,
                         decision=choice['decision'],error=choice['decision']!=expected or not choice['source_present'],
                         source=choice['source'],source_present=choice['source_present'],source_ids=[s['chunk_id'] for s in d['sources']],
-                        graph_ids=list(d['graph']),tools=d['calls'],budget=BUDGET,model=result['model'],session=result['session'],
+                        graph_ids=list(d['graph']),tools=d['calls'],tool_trace=d['trace'],budget=BUDGET,model=result['model'],session=result['session'],
                         agents=result['agents'],raw_question=choice['question'],controls=choice['controls'],citations=choice['source_ids'],restrictions=guardrails(choice['controls']),**result['operation'])
             log.append(record)
             save('comparison.json',log)

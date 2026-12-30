@@ -22,7 +22,7 @@ LABEL={'OFFER':'אפשר להציג טיוטה לנציג','NO_SAVING':'אין �
 'CONTACT_BLOCKED':'אין הרשאה לפנייה','SERVICE_FIRST':'יש לטפל בפניית השירות קודם','TERMS_BLOCKED':'אין התאמה בין המחירון לתנאים',
 'INACTIVE':'חשבון לא פעיל','CLARIFY':'נדרש בירור לפני הצעה','CHANGE_SCHEDULED':'השינוי תוזמן לחודש הבא',
 'CUSTOMER_DECLINED':'ההצעה נדחתה. התוכנית נשמרה ונפתח תיק שימור','AWAITING_CUSTOMER':'ממתין להחלטת הלקוח',
-'REP_REJECTED':'הנציג דחה את הטיוטה','EXPIRED':'פג תוקף','PENDING_REP_REVIEW':'ממתין לאישור נציג','NO_RESPONSE':'אין תשובה'}
+'NEEDS_CLARIFICATION':'נדרש בירור. לאחר בירור יש ליצור הצעה חדשה','REP_REJECTED':'הנציג דחה את הטיוטה','EXPIRED':'פג תוקף','PENDING_REP_REVIEW':'ממתין לאישור נציג','NO_RESPONSE':'אין תשובה'}
 def credentials():
     path=PRIVATE/'demo.tsv'
     if not path.exists():
@@ -53,7 +53,7 @@ def load(request:gr.Request):
               where r.active and r.skill='RETENTION' and r.representative_id=%s""",(who,)).fetchall()
         else:
             customers=[who]; queue=[]
-            offers=db.execute("""select * from offers where customer_id=%s and status not in ('REP_REJECTED','PENDING_REP_REVIEW')""",(who,)).fetchall()
+            offers=db.execute("""select * from offers where customer_id=%s and status not in ('REP_REJECTED','PENDING_REP_REVIEW','NEEDS_CLARIFICATION')""",(who,)).fetchall()
         ids=[(f"{r['customer_id']} · {r['product_id']} · {LABEL.get(r['status'],r['status'])} · {r['offer_id']}",r['offer_id']) for r in offers]
         inquiries=[r for r in db.execute('select customer_id,product_id from inquiries where customer_id=any(%s)',(customers,))]
     rep=who.startswith('R')
@@ -116,8 +116,14 @@ def show(oid,request:gr.Request):
     who=actor(request)
     is_rep=who==o['details']['rep'] and o['status']=='PENDING_REP_REVIEW'
     is_client=who==o['customer_id'] and o['status']=='AWAITING_CUSTOMER'
+    clarification = ""
+    if o['status']=='NEEDS_CLARIFICATION':
+        with connect() as db:
+            row=db.execute("select reason from human_decisions where offer_id=%s and offer_version=%s and decision='NEEDS_CLARIFICATION'",(oid,o['offer_version'])).fetchone()
+        if row:
+            clarification='<p>'+escape(row['reason'])+'</p>'
     terms=escape(o['details']['sources'][0]['text']).replace('\n','<br>')
-    return (f"""<div class="bank"><h1>{LABEL.get(o['status'],o['status'])}</h1>
+    return (f"""<div class="bank"><h1>{LABEL.get(o['status'],o['status'])}</h1>{clarification}
     <p><bdi>{o['customer_id']} · {o['product_id']} · {oid} / v{o['offer_version']}</bdi></p>
     <p>עבור {o['forecast_quantity']} פעולות בחודש לפי <bdi>{o['forecast_basis']}</bdi> מעבר מ־<bdi>{o['current_plan_id']}</bdi>
     ל־<bdi>{o['proposed_plan_id']}</bdi> מוריד את העלות מ־{o['current_cost_ils']} ₪ ל־{o['proposed_cost_ils']} ₪.</p>
@@ -130,8 +136,8 @@ def handler(code):
     async def apply(oid,shown,reason,permission,dnc,request:gr.Request):
         who=actor(request)
         if not oid or oid!=shown: raise gr.Error('יש לפתוח את ההצעה לפני החלטה')
-        if code=='REP_REJECTED' and not (reason or '').strip():
-            raise gr.Error('יש להזין סיבה לדחיית הנציג')
+        if code in ('REP_REJECTED','NEEDS_CLARIFICATION') and not (reason or '').strip():
+            raise gr.Error('יש להזין סיבה לדחייה או לבירור')
         if code=='NO_RESPONSE':
             with connect() as db: state=no_response(db,who,oid,NOW)
         else:
@@ -194,7 +200,7 @@ def build():
             offer=gr.HTML()
             create.click(draft,[state,cid,pid,quantity],[oid,state,decisions,create,message])
             with gr.Column(visible=False) as rep_panel:
-                rep_reason=gr.Textbox(label='נימוק · חובה בדחיית נציג',rtl=True)
+                rep_reason=gr.Textbox(label='נימוק · חובה בדחייה או בבירור',rtl=True)
                 with gr.Row():
                     accept_rep=gr.Button('נציג · אשר הצעה',variant='primary')
                     reject_rep=gr.Button('נציג · דחה הצעה')
@@ -208,10 +214,9 @@ def build():
                     reject_client=gr.Button('לקוח · דחיית ההצעה')
             timeout=gr.Button('נציג · סיום ללא תשובה',visible=False)
             oid.change(show,oid,[offer,shown,rep_panel,client_panel,timeout])
-            for button,code,why in [(accept_rep,'REP_APPROVED',rep_reason),(reject_rep,'REP_REJECTED',rep_reason),
+            for button,code,why in [(clarify,'NEEDS_CLARIFICATION',rep_reason),(accept_rep,'REP_APPROVED',rep_reason),(reject_rep,'REP_REJECTED',rep_reason),
                                     (accept_client,'CUSTOMER_ACCEPTED',reason),(reject_client,'CUSTOMER_DECLINED',reason),(timeout,'NO_RESPONSE',rep_reason)]:
                 button.click(handler(code),[oid,shown,why,permission,dnc],[message,offer,shown,rep_panel,client_panel,timeout],api_name=code.lower())
-            clarify.click(lambda:'ממתין לבירור. אין שינוי או אישור. חזרו לעמדת הנציג לעדכון התחזית.',outputs=message)
         with gr.Column(visible=False) as retention:
             gr.Markdown('### תור שימור')
             queue=gr.JSON(label='תיקים שהוקצו לנציג המחובר')
