@@ -44,3 +44,36 @@ def test_trace_limits():
     with pytest.raises(RuntimeError):
         trace("blocked", lambda: 2)
     assert len(trace.entries) == 1 and trace.entries[0]["status"] == "ok"
+
+
+@pytest.mark.parametrize("language", ["ui", "ui_en"])
+def test_clarification_ui(baseline, monkeypatch, language):
+    from contextlib import contextmanager
+    from types import SimpleNamespace
+    import importlib
+    import asyncio
+    from bank import team
+
+    ui = importlib.import_module("bank." + language)
+
+    @contextmanager
+    def isolated():
+        with baseline.transaction():
+            yield baseline
+
+    monkeypatch.setattr(ui, "connect", isolated)
+    monkeypatch.setattr(team, "connect", isolated)
+    monkeypatch.setenv("BANK4_FIXTURE", "1")
+    try:
+        oid = w.create_offer(baseline, "R001", "C001", "P01", requested=True)
+        request = SimpleNamespace(username="R001")
+        code = "NEEDS_CLARIFICATION"
+        reply = asyncio.run(ui.handler(code)(
+            oid, oid, "Verify <volume>", "UNKNOWN", False, request
+        ))
+        assert ui.LABEL[code] in reply[0]
+        assert "Verify &lt;volume&gt;" in ui.show(oid, request)[0]
+        with pytest.raises(PermissionError):
+            ui.show(oid, SimpleNamespace(username="C001"))
+    finally:
+        baseline.rollback()

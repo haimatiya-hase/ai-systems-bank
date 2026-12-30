@@ -15,3 +15,10 @@ def test_reviewer_assignment(monkeypatch):
     assert can_review("judge","T01","CASE-01")
     assert not can_review("judge","T01","CASE-02")
     assert not can_review("judge","T02","CASE-01")
+
+
+def test_service_status_measures():
+    from semantic import report
+    assert set(report("closures")["measures"]) == {
+        "Service.closed_count", "Service.open_count", "Service.pending_approval_count"
+    }

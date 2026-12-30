@@ -1,11 +1,3 @@
-## ניווט בגרסת הבדיקה
-
-[מטלה 4](Bank4/README.md)
-
-הקוד של מטלה 3 נמצא בשורש המאגר. בגרסת הבדיקה יש להישאר בענף הנוכחי ולהפעיל כל מטלה מתיקייתה בסביבה נפרדת. הקוד והבדיקות עודכנו בסיוע Codex. תוצרי הריצה המקוריים נשמרו ואינם מעידים על הרצה מלאה של הגרסה החדשה.
-
-לכל מעריך מוגדרת רשימת מקרים בשרת ב־REVIEW_CASES. במערך ההדגמה judge משויך לכל 20 מקרי T01. ההרשאה נבדקת בכתיבה ומסננת קריאה במגשי השירות לפי קבוצה ומקרה. לאחר שינוי הקצאה יש להנפיק זהות חדשה ולהמתין לפקיעת הרשאות קודמות. מדד open_count כולל כל שירות שטרם נסגר. pending_approval_count הוא מספר השירותים הסגורים ללא הערכה מאושרת תקפה והוא כלול בספירת הסגורים. service_count סופר שירותים שנפתחו לכל נציג.
-
 # AI Systems Engineering · Assignments 3 and 4
 
 | Assignment | Code and setup | Report | Tagged version |
@@ -18,6 +10,10 @@ Assignment 4 uses the infrastructure from Assignment 3. Start in `Bank4/` for th
 <a id="bank3"></a>
 
 ## ליגת השירות בבנק | מטלה 3
+
+לכל מעריך מוגדרת רשימת מקרים בשרת ב־REVIEW_CASES. במערך ההדגמה judge משויך לכל 20 מקרי T01. ההרשאה נבדקת בכתיבה ומסננת קריאה במגשי השירות לפי קבוצה ומקרה. לאחר שינוי הקצאה יש להנפיק זהות חדשה ולהמתין לפקיעת הרשאות קודמות. מדד open_count כולל כל שירות שטרם נסגר. pending_approval_count הוא מספר השירותים הסגורים ללא הערכה מאושרת תקפה והוא כלול בספירת הסגורים. service_count סופר שירותים שנפתחו לכל נציג.
+
+גרסת main כוללת את שינויי הביקורת של לירי במטלות 3 ו־4. הראיות והארכיונים המקוריים מתייחסים לגרסאות המתויגות. להרצת כל מטלה השתמשו בסביבה נפרדת.
 
 [דוח](Report_HE.md) · [19 בדיקות קבלה](evidence.json) · [תוצאות להדגמה בלבד](team_service_results.jsonl)
 
@@ -48,7 +44,7 @@ flowchart LR
 ```sh
 git clone https://github.com/haimatiya-hase/ai-systems-bank.git
 cd ai-systems-bank
-git switch review/bank3-bank4
+git switch main
 ollama pull qwen3:14b
 ./start.sh
 ./run_demo.sh
