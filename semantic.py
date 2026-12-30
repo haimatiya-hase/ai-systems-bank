@@ -42,7 +42,7 @@ def describe_tray(view: str) -> dict:
 
 REPORTS = {
     "customers": ("Customers", "customer_id branch_id representative_id", ""),
-    "closures": ("Service", "representative_id", "closed_count"),
+    "closures": ("Service", "representative_id", "closed_count open_count pending_approval_count"),
     "quality": (
         "ServiceQuality",
         "service_id evaluation_version",
@@ -58,7 +58,7 @@ REPORTS = {
     "representatives": (
         "Representatives",
         "representative_id",
-        "average_score completion_rate on_target standing",
+        "service_count completed average_score completion_rate on_target standing",
     ),
 }
 

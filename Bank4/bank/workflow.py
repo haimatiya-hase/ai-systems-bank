@@ -4,6 +4,7 @@ from uuid import uuid4
 from datetime import datetime,timedelta,timezone
 from psycopg.types.json import Jsonb
 from .common import CUT
+from .trace import direct
 from .billing import cost,catalog,calculate_bill,assignment
 from .graph import authorize,query_customer_graph
 from .retrieval import retrieve_product_terms
@@ -19,11 +20,11 @@ def predict_churn(db,cid):
     return db.execute('''select r.*,f.features from risk_scores r join feature_snapshots f using(customer_id,as_of,feature_version)
     where customer_id=%s and as_of=%s order by computed_at desc limit 1''',(cid,CUT)).fetchone()
 
-def simulate_plan_cost(db,cid,pid,now=NOW,q=None):
+def simulate_plan_cost(db,cid,pid,now=NOW,q=None,trace=direct):
     effective=next_month(now)
     a=assignment(db,cid,pid,now)
     c=db.execute('select * from customers where customer_id=%s',(cid,)).fetchone()
-    prior=calculate_bill(db,cid,pid,'2026-11')
+    prior=trace("calculate_bill",calculate_bill,db,cid,pid,'2026-11')
     basis='customer-confirmed'
     if q is None:
         if pid=='P01' and c['expected_monthly_transfers'] is not None and c['preference_recorded_at']<=now:
@@ -37,10 +38,10 @@ def simulate_plan_cost(db,cid,pid,now=NOW,q=None):
     return dict(customer=cid,product=pid,quantity=q,basis=basis,previous=prior,assignment=a,
                 current=current,best=best,costs=amounts,saving=amounts[current]-amounts[best],effective=effective)
 
-def assessment(db,rep,cid,pid,now=NOW,q=None,level='C',requested=False):
+def assessment(db,rep,cid,pid,now=NOW,q=None,level='C',requested=False,trace=direct):
     c=authorize(db,rep,cid)
-    risk=predict_churn(db,cid)
-    sim=simulate_plan_cost(db,cid,pid,now,q)
+    risk=trace("predict_churn",predict_churn,db,cid)
+    sim=trace("simulate_plan_cost",simulate_plan_cost,db,cid,pid,now,q,trace=trace)
     d=dict(sim=sim,risk=risk,level=level,requested=requested,sources=[],graph={})
     blocked=db.execute('select 1 from contact_blocks where customer_id=%s',(cid,)).fetchone()
     if c['account_status']!='ACTIVE': d['decision']='INACTIVE'
@@ -52,15 +53,15 @@ def assessment(db,rep,cid,pid,now=NOW,q=None,level='C',requested=False):
     else: d['decision']='OFFER'
     if level in ('B','C'):
         plans=catalog(db,pid,sim['effective'])
-        result=retrieve_product_terms('מחירים ומכסות '+sim['best'],sim['effective'].date(),pid,plans)
-        policy=retrieve_product_terms('שתי החלטות נפרדות ואישור הנציג',sim['effective'].date(),policy=True)
+        result=trace("retrieve_product_terms",retrieve_product_terms,'מחירים ומכסות '+sim['best'],sim['effective'].date(),pid,plans)
+        policy=trace("retrieve_policy",retrieve_product_terms,'שתי החלטות נפרדות ואישור הנציג',sim['effective'].date(),policy=True)
         if any(r['status']!='supported' for r in (result,policy)):
             d['decision']='TERMS_BLOCKED'
         else:
             d['sources']=[next(r for r in result['top3'] if r['title']=='מחירים ומכסות'),policy['top3'][0]]
     if level=='C':
         for name in ['profile','risk','plans','blocks','route']:
-            d['graph'][name]=query_customer_graph(db,rep,cid,name,sim['effective'] if name=='plans' else now)['rows']
+            d['graph'][name]=trace("graph:"+name,query_customer_graph,db,rep,cid,name,sim['effective'] if name=='plans' else now)['rows']
         g=d['graph']
         if not g['profile'] or not g['blocks']: raise ValueError('Missing graph context')
         if any(r.get('required')=='true' for r in g['blocks']): d['decision']='SERVICE_FIRST'
@@ -91,7 +92,7 @@ def get_operation_status(db,actor,oid,version=1,lock=False):
                     where offer_id=%s and offer_version=%s"""+(' for update' if lock else ''),(oid,version)).fetchone()
     if not r or actor not in (r['customer_id'],r['details']['rep']): raise PermissionError('Offer access denied')
     if actor==r['details']['rep']: authorize(db,actor,r['customer_id'])
-    elif r['status'] in ('PENDING_REP_REVIEW','REP_REJECTED'): raise PermissionError('Not released')
+    elif r['status'] in ('PENDING_REP_REVIEW','REP_REJECTED','NEEDS_CLARIFICATION'): raise PermissionError('Not released')
     return r
 
 def _change(db,o,rep,ref,now):
@@ -120,9 +121,13 @@ def _case(db,o,c,now,reason,permission,dnc):
         db.execute("update retention_cases set do_not_contact=true,case_status='CONTACT_BLOCKED',requested_callback_at=null where customer_id=%s and case_status!='CLOSED'",(cid,))
     blocked=bool(db.execute('select 1 from contact_blocks where customer_id=%s',(cid,)).fetchone())
     status='CONTACT_BLOCKED' if blocked or permission=='DENIED' else ('OPEN' if permission=='ALLOWED' else 'WAITING_CONTACT_PERMISSION')
+    graph=query_customer_graph(db,o['details']['rep'],cid,'route',now)
+    candidates=sorted({row['rep'].rsplit('/',1)[-1] for row in graph['rows'] if row.get('rep')})
     route=db.execute("""select r.representative_id from retention_representatives r join service_representatives s using(representative_id,branch_id)
-        where r.active and s.active and r.skill='RETENTION' and r.branch_id=%s order by routing_priority,representative_id limit 1""",(c['branch_id'],)).fetchone()
+        where r.active and s.active and r.skill='RETENTION' and r.branch_id=%s and r.representative_id=any(%s) order by routing_priority,representative_id limit 1""",(c['branch_id'],candidates)).fetchone()
     rep=route['representative_id'] if route else None
+    db.execute("update offer_context set details=details || %s where offer_id=%s and offer_version=%s",
+               (Jsonb({'routing':dict(graph,selected=rep)}),oid,o['offer_version']))
     summary=f"{o['current_plan_id']} → {o['proposed_plan_id']}, {o['forecast_quantity']} units ({o['forecast_basis']}), ILS {o['estimated_monthly_savings_ils']} estimated saving. Customer declined."
     case=db.execute("""insert into retention_cases values(%s,%s,%s,%s,%s,%s,'CUSTOMER_DECLINED',%s,%s,%s,%s,%s,null,null,%s,%s,%s,%s) returning *""",
         ('RC-'+oid,cid,c['branch_id'],rep,oid,o['offer_version'],reason,status,permission,blocked,c['preferred_channel'],now,now,summary,o['details']['risk'])).fetchone()
@@ -133,11 +138,11 @@ def record_human_decision(db,actor,oid,decision,reason=None,permission='UNKNOWN'
     o=get_operation_status(db,actor,oid,version,True)
     cid=o['customer_id']; rep=o['details']['rep']
     role='REP' if actor==rep else 'CUSTOMER'
-    options={'REP':['REP_APPROVED','REP_REJECTED'],'CUSTOMER':['CUSTOMER_ACCEPTED','CUSTOMER_DECLINED']}
+    options={'REP':['REP_APPROVED','REP_REJECTED','NEEDS_CLARIFICATION'],'CUSTOMER':['CUSTOMER_ACCEPTED','CUSTOMER_DECLINED']}
     if decision not in options[role] or permission not in ('UNKNOWN','ALLOWED','DENIED'):
         raise PermissionError('Invalid decision for this identity')
     reason=(reason or '').strip() or None
-    if decision=='REP_REJECTED' and not reason: raise ValueError('Reason required')
+    if decision in ('REP_REJECTED','NEEDS_CLARIFICATION') and not reason: raise ValueError('Reason required')
     old=db.execute('select decision from human_decisions where offer_id=%s and offer_version=%s and actor_type=%s',(oid,version,role)).fetchone()
     if old:
         if old['decision']!=decision: raise ValueError('Decision already recorded')
@@ -167,7 +172,7 @@ def record_human_decision(db,actor,oid,decision,reason=None,permission='UNKNOWN'
     event(db,ref,decision,dict(offer_id=oid,version=version,actor=actor,decided_at=now))
     if decision=='CUSTOMER_ACCEPTED': state=_change(db,o,rep,ref,now)
     elif decision=='CUSTOMER_DECLINED': state=_case(db,o,c,now,reason,permission,dnc)
-    else: state='AWAITING_CUSTOMER' if decision=='REP_APPROVED' else 'REP_REJECTED'
+    else: state='AWAITING_CUSTOMER' if decision=='REP_APPROVED' else decision
     db.execute('update offers set status=%s where offer_id=%s and offer_version=%s',(state,oid,version))
     return state
 

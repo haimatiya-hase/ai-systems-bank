@@ -23,7 +23,7 @@ LABEL={'OFFER':'Ready for a representative to review','NO_SAVING':'No savings fo
 'CONTACT_BLOCKED':'Contact is restricted','SERVICE_FIRST':'Resolve the service request first','TERMS_BLOCKED':'Pricing and contract terms disagree',
 'INACTIVE':'Inactive account','CLARIFY':'More information needed','CHANGE_SCHEDULED':'Plan change scheduled for next month',
 'CUSTOMER_DECLINED':'Declined. Current plan retained and a retention case opened','AWAITING_CUSTOMER':'Awaiting customer decision',
-'REP_REJECTED':'Draft rejected by representative','EXPIRED':'Expired','PENDING_REP_REVIEW':'Awaiting representative review','NO_RESPONSE':'No response'}
+'NEEDS_CLARIFICATION':'Clarification required. Create a new offer after review','REP_REJECTED':'Draft rejected by representative','EXPIRED':'Expired','PENDING_REP_REVIEW':'Awaiting representative review','NO_RESPONSE':'No response'}
 def credentials():
     path=PRIVATE/'demo.tsv'
     if not path.exists():
@@ -54,7 +54,7 @@ def load(request:gr.Request):
               where r.active and r.skill='RETENTION' and r.representative_id=%s""",(who,)).fetchall()
         else:
             customers=[who]; queue=[]
-            offers=db.execute("""select * from offers where customer_id=%s and status not in ('REP_REJECTED','PENDING_REP_REVIEW')""",(who,)).fetchall()
+            offers=db.execute("""select * from offers where customer_id=%s and status not in ('REP_REJECTED','PENDING_REP_REVIEW','NEEDS_CLARIFICATION')""",(who,)).fetchall()
         ids=[(f"{r['customer_id']} · {r['product_id']} · {LABEL.get(r['status'],r['status'])} · {r['offer_id']}",r['offer_id']) for r in offers]
         inquiries=[r for r in db.execute('select customer_id,product_id from inquiries where customer_id=any(%s)',(customers,))]
     rep=who.startswith('R')
@@ -117,8 +117,14 @@ def show(oid,request:gr.Request):
     who=actor(request)
     is_rep=who==o['details']['rep'] and o['status']=='PENDING_REP_REVIEW'
     is_client=who==o['customer_id'] and o['status']=='AWAITING_CUSTOMER'
+    clarification = ""
+    if o['status']=='NEEDS_CLARIFICATION':
+        with connect() as db:
+            row=db.execute("select reason from human_decisions where offer_id=%s and offer_version=%s and decision='NEEDS_CLARIFICATION'",(oid,o['offer_version'])).fetchone()
+        if row:
+            clarification='<p>'+escape(row['reason'])+'</p>'
     terms=escape(o['details']['sources'][0]['text']).replace('\n','<br>')
-    return (f"""<div class="bank"><h1>{LABEL.get(o['status'],o['status'])}</h1>
+    return (f"""<div class="bank"><h1>{LABEL.get(o['status'],o['status'])}</h1>{clarification}
     <p><bdi>{o['customer_id']} · {o['product_id']} · {oid} / v{o['offer_version']}</bdi></p>
     <p>For {o['forecast_quantity']} monthly transactions based on <bdi>{o['forecast_basis']}</bdi> switching from <bdi>{o['current_plan_id']}</bdi>
     to <bdi>{o['proposed_plan_id']}</bdi> reduces costs from {o['current_cost_ils']} ₪ to {o['proposed_cost_ils']} ₪.</p>
@@ -131,8 +137,8 @@ def handler(code):
     async def apply(oid,shown,reason,permission,dnc,request:gr.Request):
         who=actor(request)
         if not oid or oid!=shown: raise gr.Error('Open an offer before deciding')
-        if code=='REP_REJECTED' and not (reason or '').strip():
-            raise gr.Error('A rejection reason is required')
+        if code in ('REP_REJECTED','NEEDS_CLARIFICATION') and not (reason or '').strip():
+            raise gr.Error('Reason required for rejection or clarification')
         if code=='NO_RESPONSE':
             with connect() as db: state=no_response(db,who,oid,NOW)
         else:
@@ -195,7 +201,7 @@ def build():
             offer=gr.HTML()
             create.click(draft,[state,cid,pid,quantity],[oid,state,decisions,create,message])
             with gr.Column(visible=False) as rep_panel:
-                rep_reason=gr.Textbox(label='Reason for rejection (required to reject)',rtl=False)
+                rep_reason=gr.Textbox(label='Reason for rejection or clarification',rtl=False)
                 with gr.Row():
                     accept_rep=gr.Button('Approve offer',variant='primary')
                     reject_rep=gr.Button('Reject draft')
@@ -209,10 +215,9 @@ def build():
                     reject_client=gr.Button('Decline offer')
             timeout=gr.Button('Close without response',visible=False)
             oid.change(show,oid,[offer,shown,rep_panel,client_panel,timeout])
-            for button,code,why in [(accept_rep,'REP_APPROVED',rep_reason),(reject_rep,'REP_REJECTED',rep_reason),
+            for button,code,why in [(clarify,'NEEDS_CLARIFICATION',rep_reason),(accept_rep,'REP_APPROVED',rep_reason),(reject_rep,'REP_REJECTED',rep_reason),
                                     (accept_client,'CUSTOMER_ACCEPTED',reason),(reject_client,'CUSTOMER_DECLINED',reason),(timeout,'NO_RESPONSE',rep_reason)]:
                 button.click(handler(code),[oid,shown,why,permission,dnc],[message,offer,shown,rep_panel,client_panel,timeout],api_name=code.lower())
-            clarify.click(lambda:'No approval recorded. Review the forecast before continuing.',outputs=message)
         with gr.Column(visible=False) as retention:
             gr.Markdown('### Retention queue')
             queue=gr.JSON(label='Assigned cases')

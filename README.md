@@ -11,6 +11,10 @@ Assignment 4 uses the infrastructure from Assignment 3. Start in `Bank4/` for th
 
 ## ליגת השירות בבנק | מטלה 3
 
+לכל מעריך מוגדרת רשימת מקרים בשרת ב־REVIEW_CASES. במערך ההדגמה judge משויך לכל 20 מקרי T01. ההרשאה נבדקת בכתיבה ומסננת קריאה במגשי השירות לפי קבוצה ומקרה. לאחר שינוי הקצאה יש להנפיק זהות חדשה ולהמתין לפקיעת הרשאות קודמות. מדד open_count כולל כל שירות שטרם נסגר. pending_approval_count הוא מספר השירותים הסגורים ללא הערכה מאושרת תקפה והוא כלול בספירת הסגורים. service_count סופר שירותים שנפתחו לכל נציג.
+
+גרסת main כוללת את שינויי הביקורת של לירי במטלות 3 ו־4. הראיות והארכיונים המקוריים מתייחסים לגרסאות המתויגות. להרצת כל מטלה השתמשו בסביבה נפרדת.
+
 [דוח](Report_HE.md) · [19 בדיקות קבלה](evidence.json) · [תוצאות להדגמה בלבד](team_service_results.jsonl)
 
 הפרויקט מבוסס על [סדנת המרצה](https://github.com/paulavrahami/kafka-python-lesson/tree/fe0271cdbbaa769a50a448cbe0f8aa450ca86b4e/iceberg_workshop). בגרסה זו מחברות הבנק הן 07 ו־08 ומחברת הלוח היא 10. קובצי הבנייה, תצורת Superset ואתחול PostgreSQL הותאמו מהסדנה. חבילת המקרים המקורית נמצאת ב־cases.json. כל המספרים, האנשים וההערכות הם נתוני הדגמה. אישור רשמי של הליגה שמור למרצה.
@@ -40,7 +44,7 @@ flowchart LR
 ```sh
 git clone https://github.com/haimatiya-hase/ai-systems-bank.git
 cd ai-systems-bank
-git switch --detach origin/bank3-openai
+git switch main
 ollama pull qwen3:14b
 ./start.sh
 ./run_demo.sh
@@ -106,7 +110,7 @@ docker compose exec -T jobmanager flink run -d -s SAVEPOINT_PATH -c League /tmp/
 
 ## תחומי ההגשה
 
-עץ התג assignment-3 מייצג את מטלה 3. בתג assignment-4 נכללות גם תשתית הבסיס ותיקיית Bank4. לא נמצאה היסטוריית Git מקומית של מטלות 1 ו־2 ולכן לא נוצרו עבורן תגיות משוערות. הרשאות גישה למאגר הפרטי הן באחריות בעלי המאגר.
+עץ התג assignment-3 מייצג את מטלה 3. בתג assignment-4 נכללות גם תשתית הבסיס ותיקיית Bank4. הרשאות גישה למאגר הפרטי הן באחריות בעלי המאגר.
 
 ## בדיקת OpenAI בענף bank3-openai
 
